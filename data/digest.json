@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "date": "2026-11-30",
-  "generatedAt": "2026-11-30T16:07:06.958Z",
+  "generatedAt": "2026-11-30T16:51:48.366Z",
   "timezone": "Europe/Moscow",
   "windowHours": 26,
   "sourcesChecked": 32,
@@ -11,20 +11,21 @@
     "failed": []
   },
   "status": "active",
-  "summary": "Автоматическая подборка собрана в резервном режиме. Проверьте релизы по ссылкам на первоисточники.",
+  "summary": "В окне дня обновились два ключевых пакета: Redux Toolkit получил значительные улучшения производительности и новые возможности, а Vite React Plugin rsc добавил поддержку nonce для CSS и исправил ряд ошибок. Оба релиза требуют проверки совместимости и обновления в проектах.",
   "items": [
     {
       "priority": "P1",
-      "title": "Redux Toolkit Releases: выпуск v2.16.0",
+      "title": "Redux Toolkit v2.16.0 – обновление Immer и улучшения RTK Query",
       "source": "Redux Toolkit Releases",
       "publishedAt": "2026-11-29T22:21:40Z",
-      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-      "audience": "Команды, использующие инструменты из экосистемы Redux Toolkit Releases.",
-      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+      "whyImportant": "Обновление Immer до 11.2.14 повышает производительность редьюсеров, а новые опции RTK Query улучшают управление кэшем и откат оптимистичных обновлений.",
+      "audience": "Frontend‑инженеры, работающие с Redux Toolkit",
+      "nextStep": "Обновить пакет до v2.16.0 и протестировать RTK Query в текущих сценариях.",
       "url": "https://github.com/reduxjs/redux-toolkit/releases/tag/v2.16.0",
       "tags": [
-        "redux",
-        "обновление"
+        "Redux Toolkit",
+        "RTK Query",
+        "Immer"
       ],
       "changeType": "major",
       "technologies": [
@@ -38,26 +39,29 @@
           "fixedVersion": null
         }
       ],
-      "risk": "low",
-      "effort": "minutes",
+      "risk": "unknown",
+      "effort": "days",
       "actionItems": [
-        "Проверить список изменений в первоисточнике.",
-        "Протестировать обновление в отдельной ветке."
+        "Проверить совместимость с текущим проектом",
+        "Обновить пакет до v2.16.0",
+        "Тестировать RTK Query после обновления"
       ],
-      "detailsConfidence": "inferred"
+      "detailsConfidence": "source"
     },
     {
       "priority": "P1",
-      "title": "Vite React Plugins: выпуск 0.5.40",
+      "title": "Vite React Plugin rsc v0.5.40 – новые опции и исправления",
       "source": "Vite React Plugins",
       "publishedAt": "2026-11-30T05:35:10Z",
-      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-      "audience": "Разработчики и команды, использующие React.",
-      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+      "whyImportant": "Добавлена возможность задавать nonce для CSS‑ссылок в SSR, улучшена работа с серверными ссылками и исправлены ошибки в сборке, что повышает безопасность и стабильность SSR‑приложений.",
+      "audience": "Frontend‑инженеры, использующие Vite и React SSR",
+      "nextStep": "Обновить пакеты до версии 0.5.40 и проверить SSR‑сборку с nonce.",
       "url": "https://github.com/vitejs/vite-plugin-react/releases/tag/plugin-rsc%400.5.40",
       "tags": [
-        "vite",
-        "обновление"
+        "Vite",
+        "React",
+        "SSR",
+        "rsc"
       ],
       "changeType": "major",
       "technologies": [
@@ -68,42 +72,31 @@
       "packages": [
         {
           "name": "@vitejs/plugin-react",
-          "releasedVersion": null,
+          "releasedVersion": "0.5.40",
           "affectedRange": null,
           "fixedVersion": null
         },
         {
           "name": "@vitejs/plugin-react-swc",
-          "releasedVersion": null,
+          "releasedVersion": "0.5.40",
           "affectedRange": null,
           "fixedVersion": null
         },
         {
           "name": "@vitejs/plugin-rsc",
-          "releasedVersion": null,
-          "affectedRange": null,
-          "fixedVersion": null
-        },
-        {
-          "name": "vite",
-          "releasedVersion": "0.5.40",
-          "affectedRange": null,
-          "fixedVersion": null
-        },
-        {
-          "name": "react",
           "releasedVersion": "0.5.40",
           "affectedRange": null,
           "fixedVersion": null
         }
       ],
-      "risk": "low",
-      "effort": "minutes",
+      "risk": "unknown",
+      "effort": "days",
       "actionItems": [
-        "Проверить список изменений в первоисточнике.",
-        "Протестировать обновление в отдельной ветке."
+        "Проверить работу rsc в текущем проекте",
+        "Обновить пакет до 0.5.40",
+        "Тестировать SSR с nonce"
       ],
-      "detailsConfidence": "inferred"
+      "detailsConfidence": "source"
     }
   ],
   "readLater": [
@@ -165,32 +158,6 @@
           "fixedVersion": null
         }
       ],
-      "risk": "low",
-      "effort": "minutes",
-      "actionItems": [
-        "Проверить список изменений в первоисточнике.",
-        "Протестировать обновление в отдельной ветке."
-      ],
-      "detailsConfidence": "inferred"
-    },
-    {
-      "priority": "P3",
-      "title": "Node.js Releases: выпуск 26.13.1",
-      "source": "Node.js Releases",
-      "publishedAt": "2026-11-11T16:44:25Z",
-      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-      "audience": "Команды, использующие инструменты из экосистемы Node.js Releases.",
-      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-      "url": "https://github.com/nodejs/node/releases/tag/v26.13.1",
-      "tags": [
-        "node.js",
-        "обновление"
-      ],
-      "changeType": "minor",
-      "technologies": [
-        "platform"
-      ],
-      "packages": [],
       "risk": "low",
       "effort": "minutes",
       "actionItems": [
