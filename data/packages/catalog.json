@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T01:56:00.577Z",
+  "generatedAt": "2026-12-01T23:06:23.315Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -1405,6 +1405,17 @@
         }
       ],
       "events": [
+        {
+          "id": "37dd4d348e3035",
+          "kind": "major",
+          "priority": 0,
+          "version": "0.5.41",
+          "title": "Vite React Plugins: выпуск 0.5.41",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-01T03:46:08Z",
+          "source": "Vite React Plugins",
+          "url": "https://github.com/vitejs/vite-plugin-react/releases/tag/plugin-rsc%400.5.41"
+        },
         {
           "id": "06878de0dc043f",
           "kind": "major",
@@ -6578,6 +6589,24 @@
       ],
       "advisories": [
         {
+          "ghsaId": "GHSA-qppr-rxr4-jjq2",
+          "cveId": "CVE-2026-140098",
+          "severity": "medium",
+          "cvss": null,
+          "title": "Уязвимость GHSA-qppr-rxr4-jjq2 в vite",
+          "summary": "Проверьте установленную версию vite и обновитесь до исправленного релиза, если она входит в затронутый диапазон.",
+          "publishedAt": "2026-12-01T19:02:48Z",
+          "updatedAt": "2026-12-01T19:02:49Z",
+          "url": "https://github.com/advisories/GHSA-qppr-rxr4-jjq2",
+          "vulnerabilities": [
+            {
+              "packageName": "vite",
+              "vulnerableRange": "= 8.4.0-beta.1",
+              "fixedVersion": null
+            }
+          ]
+        },
+        {
           "ghsaId": "GHSA-8g5g-mxqh-grgj",
           "cveId": "CVE-2026-118662",
           "severity": "medium",
@@ -7552,6 +7581,17 @@
       ],
       "events": [
         {
+          "id": "37dd4d348e3035",
+          "kind": "major",
+          "priority": 0,
+          "version": "0.5.41",
+          "title": "Vite React Plugins: выпуск 0.5.41",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-01T03:46:08Z",
+          "source": "Vite React Plugins",
+          "url": "https://github.com/vitejs/vite-plugin-react/releases/tag/plugin-rsc%400.5.41"
+        },
+        {
           "id": "b8e6d58ec1d240",
           "kind": "minor",
           "priority": "P2",
@@ -7869,17 +7909,6 @@
           "publishedAt": "2026-08-06T13:44:35Z",
           "source": "Vite Releases",
           "url": "https://github.com/vitejs/vite/releases/tag/v8.2.1"
-        },
-        {
-          "id": "6b6d73ce0958a6",
-          "kind": "patch",
-          "priority": "P3",
-          "version": null,
-          "title": "create-vite@9.1.2 – новый шаблон проекта",
-          "summary": "Новый шаблон облегчает создание новых проектов с последними настройками Vite.",
-          "publishedAt": "2026-07-30T12:03:27Z",
-          "source": "Vite Releases",
-          "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.1.2"
         }
       ]
     },
@@ -9232,6 +9261,144 @@
         }
       ],
       "advisories": [
+        {
+          "ghsaId": "GHSA-x8j4-g9rr-8j87",
+          "cveId": "CVE-2026-139998",
+          "severity": "high",
+          "cvss": null,
+          "title": "Уязвимость GHSA-x8j4-g9rr-8j87 в react-router",
+          "summary": "Проверьте установленную версию react-router и обновитесь до исправленного релиза, если она входит в затронутый диапазон.",
+          "publishedAt": "2026-12-01T18:28:24Z",
+          "updatedAt": "2026-12-01T18:28:26Z",
+          "url": "https://github.com/advisories/GHSA-x8j4-g9rr-8j87",
+          "vulnerabilities": [
+            {
+              "packageName": "react-router",
+              "vulnerableRange": ">= 6.0.0, < 7.18.3",
+              "fixedVersion": null
+            },
+            {
+              "packageName": "react-router",
+              "vulnerableRange": ">= 8.0.0, < 8.3.1",
+              "fixedVersion": null
+            }
+          ]
+        },
+        {
+          "ghsaId": "GHSA-8wpx-2pj4-ggvx",
+          "cveId": "CVE-2026-139999",
+          "severity": "medium",
+          "cvss": null,
+          "title": "Уязвимость GHSA-8wpx-2pj4-ggvx в react-router",
+          "summary": "Проверьте установленную версию react-router и обновитесь до исправленного релиза, если она входит в затронутый диапазон.",
+          "publishedAt": "2026-12-01T18:27:30Z",
+          "updatedAt": "2026-12-01T18:27:31Z",
+          "url": "https://github.com/advisories/GHSA-8wpx-2pj4-ggvx",
+          "vulnerabilities": [
+            {
+              "packageName": "react-router",
+              "vulnerableRange": ">= 7.12.0, < 7.18.3",
+              "fixedVersion": null
+            },
+            {
+              "packageName": "react-router",
+              "vulnerableRange": ">= 8.0.0, < 8.3.1",
+              "fixedVersion": null
+            }
+          ]
+        },
+        {
+          "ghsaId": "GHSA-7m2v-44vx-v55w",
+          "cveId": "CVE-2026-139997",
+          "severity": "medium",
+          "cvss": null,
+          "title": "Уязвимость GHSA-7m2v-44vx-v55w в react-router",
+          "summary": "Проверьте установленную версию react-router и обновитесь до исправленного релиза, если она входит в затронутый диапазон.",
+          "publishedAt": "2026-12-01T18:25:22Z",
+          "updatedAt": "2026-12-01T18:25:25Z",
+          "url": "https://github.com/advisories/GHSA-7m2v-44vx-v55w",
+          "vulnerabilities": [
+            {
+              "packageName": "react-router",
+              "vulnerableRange": ">= 6.4.0, < 7.18.3",
+              "fixedVersion": null
+            },
+            {
+              "packageName": "react-router",
+              "vulnerableRange": ">= 8.0.0, < 8.3.1",
+              "fixedVersion": null
+            }
+          ]
+        },
+        {
+          "ghsaId": "GHSA-2rq8-3rm6-2w8f",
+          "cveId": "CVE-2026-139995",
+          "severity": "high",
+          "cvss": 7.5,
+          "title": "Уязвимость GHSA-2rq8-3rm6-2w8f в react-router",
+          "summary": "Проверьте установленную версию react-router и обновитесь до исправленного релиза, если она входит в затронутый диапазон.",
+          "publishedAt": "2026-12-01T02:39:03Z",
+          "updatedAt": "2026-12-01T02:39:04Z",
+          "url": "https://github.com/advisories/GHSA-2rq8-3rm6-2w8f",
+          "vulnerabilities": [
+            {
+              "packageName": "react-router",
+              "vulnerableRange": ">= 7.0.0, < 7.18.5",
+              "fixedVersion": null
+            },
+            {
+              "packageName": "react-router",
+              "vulnerableRange": ">= 8.0.0, < 8.5.1",
+              "fixedVersion": null
+            }
+          ]
+        },
+        {
+          "ghsaId": "GHSA-qhgm-jj2j-75wj",
+          "cveId": "CVE-2026-139996",
+          "severity": "high",
+          "cvss": 7.4,
+          "title": "Уязвимость GHSA-qhgm-jj2j-75wj в react-router",
+          "summary": "Проверьте установленную версию react-router и обновитесь до исправленного релиза, если она входит в затронутый диапазон.",
+          "publishedAt": "2026-12-01T02:36:18Z",
+          "updatedAt": "2026-12-01T02:36:20Z",
+          "url": "https://github.com/advisories/GHSA-qhgm-jj2j-75wj",
+          "vulnerabilities": [
+            {
+              "packageName": "react-router",
+              "vulnerableRange": ">= 7.0.0, < 7.18.5",
+              "fixedVersion": null
+            },
+            {
+              "packageName": "react-router",
+              "vulnerableRange": ">= 8.0.0, < 8.5.1",
+              "fixedVersion": null
+            }
+          ]
+        },
+        {
+          "ghsaId": "GHSA-mjj8-rxh9-q8f5",
+          "cveId": "CVE-2026-139994",
+          "severity": "medium",
+          "cvss": 4.7,
+          "title": "Уязвимость GHSA-mjj8-rxh9-q8f5 в react-router",
+          "summary": "Проверьте установленную версию react-router и обновитесь до исправленного релиза, если она входит в затронутый диапазон.",
+          "publishedAt": "2026-12-01T02:31:25Z",
+          "updatedAt": "2026-12-01T02:31:26Z",
+          "url": "https://github.com/advisories/GHSA-mjj8-rxh9-q8f5",
+          "vulnerabilities": [
+            {
+              "packageName": "react-router",
+              "vulnerableRange": ">= 8.0.0, < 8.4.0",
+              "fixedVersion": null
+            },
+            {
+              "packageName": "react-router",
+              "vulnerableRange": ">= 7.11.0, < 7.18.4",
+              "fixedVersion": null
+            }
+          ]
+        },
         {
           "ghsaId": "GHSA-3cgp-3xvw-98x8",
           "cveId": "CVE-2025-59057",
@@ -12313,20 +12480,20 @@
         "storybook",
         "@storybook/react"
       ],
-      "latestVersion": "10.6.9",
-      "latestPublishedAt": "2026-11-25T07:53:34.663Z",
+      "latestVersion": "11.0.0",
+      "latestPublishedAt": "2026-12-01T15:23:53.064Z",
       "npmUrl": "https://www.npmjs.com/package/storybook",
       "repositoryUrl": "https://github.com/storybookjs/storybook",
       "packages": [
         {
           "name": "storybook",
-          "latestVersion": "10.6.9",
-          "latestPublishedAt": "2026-11-25T07:53:34.663Z",
+          "latestVersion": "11.0.0",
+          "latestPublishedAt": "2026-12-01T15:23:53.064Z",
           "npmUrl": "https://www.npmjs.com/package/storybook",
           "compatibility": [
             {
-              "range": ">=7.0.0 <=8.3.7",
-              "minVersion": "7.0.0",
+              "range": ">=8.0.0 <=8.3.7",
+              "minVersion": "8.0.0",
               "maxVersion": "8.3.7",
               "peerDependencies": {},
               "optionalPeers": [],
@@ -12334,9 +12501,9 @@
               "deprecated": null
             },
             {
-              "range": ">=8.4.0 <=10.6.9",
+              "range": ">=8.4.0 <=11.0.0",
               "minVersion": "8.4.0",
-              "maxVersion": "10.6.9",
+              "maxVersion": "11.0.0",
               "peerDependencies": {
                 "prettier": "^2 || ^3"
               },
@@ -12348,6 +12515,14 @@
             }
           ],
           "versions": [
+            {
+              "version": "11.0.0",
+              "publishedAt": "2026-12-01T15:23:53.064Z"
+            },
+            {
+              "version": "10.6.10",
+              "publishedAt": "2026-12-01T09:33:31.390Z"
+            },
             {
               "version": "10.6.9",
               "publishedAt": "2026-11-25T07:53:34.663Z"
@@ -13127,336 +13302,15 @@
             {
               "version": "8.0.0",
               "publishedAt": "2024-03-11T15:41:01.771Z"
-            },
-            {
-              "version": "7.6.24",
-              "publishedAt": "2026-03-06T11:10:23.401Z"
-            },
-            {
-              "version": "7.6.23",
-              "publishedAt": "2026-02-18T08:58:44.651Z"
-            },
-            {
-              "version": "7.6.22",
-              "publishedAt": "2026-02-17T12:22:54.744Z"
-            },
-            {
-              "version": "7.6.21",
-              "publishedAt": "2025-12-17T13:42:05.577Z"
-            },
-            {
-              "version": "7.6.20",
-              "publishedAt": "2024-06-24T11:51:26.572Z"
-            },
-            {
-              "version": "7.6.19",
-              "publishedAt": "2024-05-01T20:56:48.769Z"
-            },
-            {
-              "version": "7.6.18",
-              "publishedAt": "2024-04-23T14:13:19.254Z"
-            },
-            {
-              "version": "7.6.17",
-              "publishedAt": "2024-02-20T10:55:07.112Z"
-            },
-            {
-              "version": "7.6.16",
-              "publishedAt": "2024-02-15T13:23:15.520Z"
-            },
-            {
-              "version": "7.6.15",
-              "publishedAt": "2024-02-13T16:06:43.687Z"
-            },
-            {
-              "version": "7.6.14",
-              "publishedAt": "2024-02-10T20:24:16.557Z"
-            },
-            {
-              "version": "7.6.13",
-              "publishedAt": "2024-02-06T16:23:28.358Z"
-            },
-            {
-              "version": "7.6.12",
-              "publishedAt": "2024-01-31T14:51:35.992Z"
-            },
-            {
-              "version": "7.6.11",
-              "publishedAt": "2024-01-30T17:14:43.710Z"
-            },
-            {
-              "version": "7.6.10",
-              "publishedAt": "2024-01-18T16:22:54.742Z"
-            },
-            {
-              "version": "7.6.9",
-              "publishedAt": "2024-01-17T11:39:14.333Z"
-            },
-            {
-              "version": "7.6.8",
-              "publishedAt": "2024-01-12T13:11:01.154Z"
-            },
-            {
-              "version": "7.6.7",
-              "publishedAt": "2024-01-01T16:11:21.456Z"
-            },
-            {
-              "version": "7.6.6",
-              "publishedAt": "2023-12-19T13:44:26.284Z"
-            },
-            {
-              "version": "7.6.5",
-              "publishedAt": "2023-12-15T14:48:27.496Z"
-            },
-            {
-              "version": "7.6.4",
-              "publishedAt": "2023-12-07T13:45:08.962Z"
-            },
-            {
-              "version": "7.6.3",
-              "publishedAt": "2023-12-01T11:24:09.712Z"
-            },
-            {
-              "version": "7.6.2",
-              "publishedAt": "2023-11-30T16:52:09.981Z"
-            },
-            {
-              "version": "7.6.1",
-              "publishedAt": "2023-11-29T14:07:11.550Z"
-            },
-            {
-              "version": "7.6.0",
-              "publishedAt": "2023-11-28T11:20:31.087Z"
-            },
-            {
-              "version": "7.5.3",
-              "publishedAt": "2023-11-06T15:26:49.203Z"
-            },
-            {
-              "version": "7.5.2",
-              "publishedAt": "2023-10-30T10:13:56.522Z"
-            },
-            {
-              "version": "7.5.1",
-              "publishedAt": "2023-10-19T14:21:59.308Z"
-            },
-            {
-              "version": "7.5.0",
-              "publishedAt": "2023-10-17T13:44:55.461Z"
-            },
-            {
-              "version": "7.4.6",
-              "publishedAt": "2023-10-03T19:59:15.111Z"
-            },
-            {
-              "version": "7.4.5",
-              "publishedAt": "2023-09-24T19:38:33.328Z"
-            },
-            {
-              "version": "7.4.4",
-              "publishedAt": "2023-09-22T12:18:08.823Z"
-            },
-            {
-              "version": "7.4.3",
-              "publishedAt": "2023-09-20T12:53:12.578Z"
-            },
-            {
-              "version": "7.4.2",
-              "publishedAt": "2023-09-15T09:49:51.725Z"
-            },
-            {
-              "version": "7.4.1",
-              "publishedAt": "2023-09-11T12:23:06.306Z"
-            },
-            {
-              "version": "7.4.0",
-              "publishedAt": "2023-08-29T09:25:30.449Z"
-            },
-            {
-              "version": "7.3.2",
-              "publishedAt": "2023-08-18T14:21:32.012Z"
-            },
-            {
-              "version": "7.3.1",
-              "publishedAt": "2023-08-16T09:35:51.690Z"
-            },
-            {
-              "version": "7.3.0",
-              "publishedAt": "2023-08-15T12:33:17.361Z"
-            },
-            {
-              "version": "7.2.3",
-              "publishedAt": "2023-08-11T10:57:13.685Z"
-            },
-            {
-              "version": "7.2.2",
-              "publishedAt": "2023-08-09T14:08:40.077Z"
-            },
-            {
-              "version": "7.2.1",
-              "publishedAt": "2023-08-03T12:57:00.167Z"
-            },
-            {
-              "version": "7.2.0",
-              "publishedAt": "2023-08-01T11:05:11.530Z"
-            },
-            {
-              "version": "7.1.1",
-              "publishedAt": "2023-07-24T20:55:24.754Z"
-            },
-            {
-              "version": "7.1.0",
-              "publishedAt": "2023-07-18T09:35:35.921Z"
-            },
-            {
-              "version": "7.0.27",
-              "publishedAt": "2023-07-12T15:08:42.212Z"
-            },
-            {
-              "version": "7.0.26",
-              "publishedAt": "2023-07-05T09:41:15.872Z"
-            },
-            {
-              "version": "7.0.25",
-              "publishedAt": "2023-07-03T14:56:53.330Z"
-            },
-            {
-              "version": "7.0.24",
-              "publishedAt": "2023-06-27T13:14:43.692Z"
-            },
-            {
-              "version": "7.0.23",
-              "publishedAt": "2023-06-22T07:24:33.011Z"
-            },
-            {
-              "version": "7.0.22",
-              "publishedAt": "2023-06-17T11:05:40.344Z"
-            },
-            {
-              "version": "7.0.21",
-              "publishedAt": "2023-06-15T08:50:15.892Z"
-            },
-            {
-              "version": "7.0.20",
-              "publishedAt": "2023-06-08T03:18:04.418Z"
-            },
-            {
-              "version": "7.0.19",
-              "publishedAt": "2023-06-08T03:11:11.069Z"
-            },
-            {
-              "version": "7.0.18",
-              "publishedAt": "2023-05-26T16:10:01.055Z"
-            },
-            {
-              "version": "7.0.17",
-              "publishedAt": "2023-05-24T10:00:30.853Z"
-            },
-            {
-              "version": "7.0.16",
-              "publishedAt": "2023-05-24T09:49:02.240Z"
-            },
-            {
-              "version": "7.0.15",
-              "publishedAt": "2023-05-23T17:00:57.690Z"
-            },
-            {
-              "version": "7.0.14",
-              "publishedAt": "2023-05-23T07:51:20.196Z"
-            },
-            {
-              "version": "7.0.13",
-              "publishedAt": "2023-05-22T19:13:18.641Z"
-            },
-            {
-              "version": "7.0.12",
-              "publishedAt": "2023-05-15T15:48:53.209Z"
-            },
-            {
-              "version": "7.0.11",
-              "publishedAt": "2023-05-12T09:53:22.385Z"
-            },
-            {
-              "version": "7.0.10",
-              "publishedAt": "2023-05-09T16:15:26.178Z"
-            },
-            {
-              "version": "7.0.9",
-              "publishedAt": "2023-05-05T15:00:25.927Z"
-            },
-            {
-              "version": "7.0.8",
-              "publishedAt": "2023-05-03T09:57:48.320Z"
-            },
-            {
-              "version": "7.0.7",
-              "publishedAt": "2023-04-24T10:08:59.400Z"
-            },
-            {
-              "version": "7.0.6",
-              "publishedAt": "2023-04-18T16:48:14.801Z"
-            },
-            {
-              "version": "7.0.5",
-              "publishedAt": "2023-04-15T12:45:34.521Z"
-            },
-            {
-              "version": "7.0.4",
-              "publishedAt": "2023-04-12T12:49:52.379Z"
-            },
-            {
-              "version": "7.0.3",
-              "publishedAt": "2023-04-12T00:20:00.026Z"
-            },
-            {
-              "version": "7.0.2",
-              "publishedAt": "2023-04-03T12:47:19.300Z"
-            },
-            {
-              "version": "7.0.1",
-              "publishedAt": "2023-04-03T09:51:35.993Z"
-            },
-            {
-              "version": "7.0.0",
-              "publishedAt": "2023-03-31T13:37:53.361Z"
             }
           ]
         },
         {
           "name": "@storybook/react",
-          "latestVersion": "10.6.9",
-          "latestPublishedAt": "2026-11-25T07:43:06.440Z",
+          "latestVersion": "11.0.0",
+          "latestPublishedAt": "2026-12-01T15:17:06.923Z",
           "npmUrl": "https://www.npmjs.com/package/@storybook/react",
           "compatibility": [
-            {
-              "range": ">=7.0.0 <=7.0.27",
-              "minVersion": "7.0.0",
-              "maxVersion": "7.0.27",
-              "peerDependencies": {
-                "react": "^16.8.0 || ^17.0.0 || ^18.0.0",
-                "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0"
-              },
-              "optionalPeers": [
-                "typescript"
-              ],
-              "nodeRange": ">=16.0.0",
-              "deprecated": null
-            },
-            {
-              "range": ">=7.1.0 <=7.6.24",
-              "minVersion": "7.1.0",
-              "maxVersion": "7.6.24",
-              "peerDependencies": {
-                "react": "^16.8.0 || ^17.0.0 || ^18.0.0",
-                "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0",
-                "typescript": "*"
-              },
-              "optionalPeers": [
-                "typescript"
-              ],
-              "nodeRange": ">=16.0.0",
-              "deprecated": null
-            },
             {
               "range": ">=8.0.0 <=8.0.10",
               "minVersion": "8.0.0",
@@ -16238,9 +16092,47 @@
               ],
               "nodeRange": null,
               "deprecated": null
+            },
+            {
+              "range": "10.6.10",
+              "minVersion": "10.6.10",
+              "maxVersion": "10.6.10",
+              "peerDependencies": {
+                "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+                "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+                "storybook": "^10.6.10",
+                "typescript": ">= 4.9.x"
+              },
+              "optionalPeers": [
+                "typescript"
+              ],
+              "nodeRange": null,
+              "deprecated": null
+            },
+            {
+              "range": "11.0.0",
+              "minVersion": "11.0.0",
+              "maxVersion": "11.0.0",
+              "peerDependencies": {
+                "react": "^18.0.0 || ^19.0.0",
+                "react-dom": "^18.0.0 || ^19.0.0",
+                "storybook": "^11.0.0",
+                "typescript": "^5.9.0 || ^6.0.0 || ^7.0.0"
+              },
+              "optionalPeers": [],
+              "nodeRange": null,
+              "deprecated": null
             }
           ],
           "versions": [
+            {
+              "version": "11.0.0",
+              "publishedAt": "2026-12-01T15:17:06.923Z"
+            },
+            {
+              "version": "10.6.10",
+              "publishedAt": "2026-12-01T09:29:40.203Z"
+            },
             {
               "version": "10.6.9",
               "publishedAt": "2026-11-25T07:43:06.440Z"
@@ -17020,298 +16912,6 @@
             {
               "version": "8.0.0",
               "publishedAt": "2024-03-11T15:42:26.344Z"
-            },
-            {
-              "version": "7.6.24",
-              "publishedAt": "2026-03-06T11:11:16.386Z"
-            },
-            {
-              "version": "7.6.23",
-              "publishedAt": "2026-02-18T08:59:36.173Z"
-            },
-            {
-              "version": "7.6.22",
-              "publishedAt": "2026-02-17T12:23:46.196Z"
-            },
-            {
-              "version": "7.6.21",
-              "publishedAt": "2025-12-17T13:42:28.094Z"
-            },
-            {
-              "version": "7.6.20",
-              "publishedAt": "2024-06-24T11:51:49.360Z"
-            },
-            {
-              "version": "7.6.19",
-              "publishedAt": "2024-05-01T20:57:27.019Z"
-            },
-            {
-              "version": "7.6.18",
-              "publishedAt": "2024-04-23T12:58:04.302Z"
-            },
-            {
-              "version": "7.6.17",
-              "publishedAt": "2024-02-20T10:56:36.057Z"
-            },
-            {
-              "version": "7.6.16",
-              "publishedAt": "2024-02-15T13:25:10.609Z"
-            },
-            {
-              "version": "7.6.15",
-              "publishedAt": "2024-02-13T16:08:55.447Z"
-            },
-            {
-              "version": "7.6.14",
-              "publishedAt": "2024-02-10T20:25:27.005Z"
-            },
-            {
-              "version": "7.6.13",
-              "publishedAt": "2024-02-06T16:24:50.548Z"
-            },
-            {
-              "version": "7.6.12",
-              "publishedAt": "2024-01-31T14:52:57.255Z"
-            },
-            {
-              "version": "7.6.11",
-              "publishedAt": "2024-01-30T17:16:41.165Z"
-            },
-            {
-              "version": "7.6.10",
-              "publishedAt": "2024-01-18T16:24:06.565Z"
-            },
-            {
-              "version": "7.6.9",
-              "publishedAt": "2024-01-17T11:40:29.830Z"
-            },
-            {
-              "version": "7.6.8",
-              "publishedAt": "2024-01-12T13:12:31.737Z"
-            },
-            {
-              "version": "7.6.7",
-              "publishedAt": "2024-01-01T16:12:27.294Z"
-            },
-            {
-              "version": "7.6.6",
-              "publishedAt": "2023-12-19T13:45:31.060Z"
-            },
-            {
-              "version": "7.6.5",
-              "publishedAt": "2023-12-15T14:49:33.661Z"
-            },
-            {
-              "version": "7.6.4",
-              "publishedAt": "2023-12-07T13:46:30.788Z"
-            },
-            {
-              "version": "7.6.3",
-              "publishedAt": "2023-12-01T11:25:15.107Z"
-            },
-            {
-              "version": "7.6.2",
-              "publishedAt": "2023-11-30T16:53:22.846Z"
-            },
-            {
-              "version": "7.6.1",
-              "publishedAt": "2023-11-29T14:08:31.240Z"
-            },
-            {
-              "version": "7.6.0",
-              "publishedAt": "2023-11-28T11:21:43.500Z"
-            },
-            {
-              "version": "7.5.3",
-              "publishedAt": "2023-11-06T15:29:43.333Z"
-            },
-            {
-              "version": "7.5.2",
-              "publishedAt": "2023-10-30T10:17:32.320Z"
-            },
-            {
-              "version": "7.5.1",
-              "publishedAt": "2023-10-19T14:24:25.604Z"
-            },
-            {
-              "version": "7.5.0",
-              "publishedAt": "2023-10-17T13:47:29.571Z"
-            },
-            {
-              "version": "7.4.6",
-              "publishedAt": "2023-10-03T20:01:56.452Z"
-            },
-            {
-              "version": "7.4.5",
-              "publishedAt": "2023-09-24T19:41:02.767Z"
-            },
-            {
-              "version": "7.4.4",
-              "publishedAt": "2023-09-22T12:20:44.840Z"
-            },
-            {
-              "version": "7.4.3",
-              "publishedAt": "2023-09-20T12:57:09.248Z"
-            },
-            {
-              "version": "7.4.2",
-              "publishedAt": "2023-09-15T09:52:29.394Z"
-            },
-            {
-              "version": "7.4.1",
-              "publishedAt": "2023-09-11T12:27:22.514Z"
-            },
-            {
-              "version": "7.4.0",
-              "publishedAt": "2023-08-29T09:28:12.594Z"
-            },
-            {
-              "version": "7.3.2",
-              "publishedAt": "2023-08-18T14:24:07.569Z"
-            },
-            {
-              "version": "7.3.1",
-              "publishedAt": "2023-08-16T09:38:16.895Z"
-            },
-            {
-              "version": "7.3.0",
-              "publishedAt": "2023-08-15T12:36:17.924Z"
-            },
-            {
-              "version": "7.2.3",
-              "publishedAt": "2023-08-11T10:59:31.700Z"
-            },
-            {
-              "version": "7.2.2",
-              "publishedAt": "2023-08-09T14:10:50.889Z"
-            },
-            {
-              "version": "7.2.1",
-              "publishedAt": "2023-08-03T13:00:07.328Z"
-            },
-            {
-              "version": "7.2.0",
-              "publishedAt": "2023-08-01T11:07:38.699Z"
-            },
-            {
-              "version": "7.1.1",
-              "publishedAt": "2023-07-24T20:57:44.477Z"
-            },
-            {
-              "version": "7.1.0",
-              "publishedAt": "2023-07-18T09:38:10.457Z"
-            },
-            {
-              "version": "7.0.27",
-              "publishedAt": "2023-07-12T15:13:29.807Z"
-            },
-            {
-              "version": "7.0.26",
-              "publishedAt": "2023-07-05T09:44:02.244Z"
-            },
-            {
-              "version": "7.0.25",
-              "publishedAt": "2023-07-03T14:59:49.328Z"
-            },
-            {
-              "version": "7.0.24",
-              "publishedAt": "2023-06-27T13:17:40.669Z"
-            },
-            {
-              "version": "7.0.23",
-              "publishedAt": "2023-06-22T07:26:39.767Z"
-            },
-            {
-              "version": "7.0.22",
-              "publishedAt": "2023-06-17T11:07:47.649Z"
-            },
-            {
-              "version": "7.0.21",
-              "publishedAt": "2023-06-15T08:53:30.725Z"
-            },
-            {
-              "version": "7.0.20",
-              "publishedAt": "2023-06-08T03:17:41.487Z"
-            },
-            {
-              "version": "7.0.19",
-              "publishedAt": "2023-06-08T03:10:54.825Z"
-            },
-            {
-              "version": "7.0.18",
-              "publishedAt": "2023-05-26T16:09:46.581Z"
-            },
-            {
-              "version": "7.0.17",
-              "publishedAt": "2023-05-24T10:00:06.185Z"
-            },
-            {
-              "version": "7.0.16",
-              "publishedAt": "2023-05-24T09:48:46.100Z"
-            },
-            {
-              "version": "7.0.15",
-              "publishedAt": "2023-05-23T17:00:26.901Z"
-            },
-            {
-              "version": "7.0.14",
-              "publishedAt": "2023-05-23T07:51:00.262Z"
-            },
-            {
-              "version": "7.0.13",
-              "publishedAt": "2023-05-22T19:12:47.626Z"
-            },
-            {
-              "version": "7.0.12",
-              "publishedAt": "2023-05-15T15:48:36.673Z"
-            },
-            {
-              "version": "7.0.11",
-              "publishedAt": "2023-05-12T09:53:05.704Z"
-            },
-            {
-              "version": "7.0.10",
-              "publishedAt": "2023-05-09T16:15:06.893Z"
-            },
-            {
-              "version": "7.0.9",
-              "publishedAt": "2023-05-05T15:00:07.192Z"
-            },
-            {
-              "version": "7.0.8",
-              "publishedAt": "2023-05-03T09:57:31.516Z"
-            },
-            {
-              "version": "7.0.7",
-              "publishedAt": "2023-04-24T10:08:39.131Z"
-            },
-            {
-              "version": "7.0.6",
-              "publishedAt": "2023-04-18T16:47:50.653Z"
-            },
-            {
-              "version": "7.0.5",
-              "publishedAt": "2023-04-15T12:45:17.505Z"
-            },
-            {
-              "version": "7.0.4",
-              "publishedAt": "2023-04-12T12:49:32.586Z"
-            },
-            {
-              "version": "7.0.3",
-              "publishedAt": "2023-04-12T00:19:40.560Z"
-            },
-            {
-              "version": "7.0.2",
-              "publishedAt": "2023-04-03T12:46:53.772Z"
-            },
-            {
-              "version": "7.0.1",
-              "publishedAt": "2023-04-03T09:51:15.093Z"
-            },
-            {
-              "version": "7.0.0",
-              "publishedAt": "2023-03-31T13:37:37.354Z"
             }
           ]
         }
@@ -17446,6 +17046,28 @@
         }
       ],
       "events": [
+        {
+          "id": "ca894b4462a40d",
+          "kind": "minor",
+          "priority": 1,
+          "version": "11.0.0",
+          "title": "Storybook Releases: выпуск v11.0.0",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-01T15:15:50Z",
+          "source": "Storybook Releases",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.0"
+        },
+        {
+          "id": "1bf3ef3fd84c34",
+          "kind": "minor",
+          "priority": 2,
+          "version": "10.6.10",
+          "title": "Storybook Releases: выпуск v10.6.10",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-01T09:27:47Z",
+          "source": "Storybook Releases",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/v10.6.10"
+        },
         {
           "id": "0682ef7ecf7127",
           "kind": "minor",
