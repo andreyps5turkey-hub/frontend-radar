@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T16:51:48.366Z",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T01:55:53.728Z",
   "timezone": "Europe/Moscow",
   "windowHours": 26,
   "sourcesChecked": 32,
@@ -11,90 +11,61 @@
     "failed": []
   },
   "status": "active",
-  "summary": "В окне дня обновились два ключевых пакета: Redux Toolkit получил значительные улучшения производительности и новые возможности, а Vite React Plugin rsc добавил поддержку nonce для CSS и исправил ряд ошибок. Оба релиза требуют проверки совместимости и обновления в проектах.",
+  "summary": "В окне дня выпустились два LTS‑релиза Node.js: 24.23.0 «Krypton» и 26.14.0 «Lithium». Оба включают новые API и улучшения производительности, но не содержат критических исправлений безопасности.",
   "items": [
     {
       "priority": "P1",
-      "title": "Redux Toolkit v2.16.0 – обновление Immer и улучшения RTK Query",
-      "source": "Redux Toolkit Releases",
-      "publishedAt": "2026-11-29T22:21:40Z",
-      "whyImportant": "Обновление Immer до 11.2.14 повышает производительность редьюсеров, а новые опции RTK Query улучшают управление кэшем и откат оптимистичных обновлений.",
-      "audience": "Frontend‑инженеры, работающие с Redux Toolkit",
-      "nextStep": "Обновить пакет до v2.16.0 и протестировать RTK Query в текущих сценариях.",
-      "url": "https://github.com/reduxjs/redux-toolkit/releases/tag/v2.16.0",
+      "title": "Node.js 24.23.0 «Krypton» – LTS‑релиз с новыми API и улучшениями производительности",
+      "source": "Node.js Releases",
+      "publishedAt": "2026-11-30T23:07:40Z",
+      "whyImportant": "Добавлены новые методы Buffer, HTTP и perf_hooks, а также улучшена поддержка Alpine Linux.",
+      "audience": "Разработчики, использующие Node.js",
+      "nextStep": "Обновить до версии 24.23.0 и проверить совместимость новых API в проектах.",
+      "url": "https://github.com/nodejs/node/releases/tag/v24.23.0",
       "tags": [
-        "Redux Toolkit",
-        "RTK Query",
-        "Immer"
+        "Node.js",
+        "LTS",
+        "API",
+        "Performance"
       ],
-      "changeType": "major",
+      "changeType": "minor",
       "technologies": [
-        "redux"
+        "platform"
       ],
-      "packages": [
-        {
-          "name": "@reduxjs/toolkit",
-          "releasedVersion": "v2.16.0",
-          "affectedRange": null,
-          "fixedVersion": null
-        }
-      ],
+      "packages": [],
       "risk": "unknown",
       "effort": "days",
       "actionItems": [
-        "Проверить совместимость с текущим проектом",
-        "Обновить пакет до v2.16.0",
-        "Тестировать RTK Query после обновления"
+        "Проверить наличие совместимости с Buffer.stringLength() и Buffer.isLatin1",
+        "Обновить зависимости, использующие http.isValidHeaderName()"
       ],
       "detailsConfidence": "source"
     },
     {
       "priority": "P1",
-      "title": "Vite React Plugin rsc v0.5.40 – новые опции и исправления",
-      "source": "Vite React Plugins",
-      "publishedAt": "2026-11-30T05:35:10Z",
-      "whyImportant": "Добавлена возможность задавать nonce для CSS‑ссылок в SSR, улучшена работа с серверными ссылками и исправлены ошибки в сборке, что повышает безопасность и стабильность SSR‑приложений.",
-      "audience": "Frontend‑инженеры, использующие Vite и React SSR",
-      "nextStep": "Обновить пакеты до версии 0.5.40 и проверить SSR‑сборку с nonce.",
-      "url": "https://github.com/vitejs/vite-plugin-react/releases/tag/plugin-rsc%400.5.40",
+      "title": "Node.js 26.14.0 «Lithium» – LTS‑релиз с новыми возможностями child_process и fs",
+      "source": "Node.js Releases",
+      "publishedAt": "2026-11-30T23:07:33Z",
+      "whyImportant": "Введены новые свойства subprocess.timedOut и mkstemp(), а также улучшено парсирование HTTP‑тела.",
+      "audience": "Разработчики, работающие с child_process и файловой системой",
+      "nextStep": "Обновить до версии 26.14.0 и протестировать новые API в своих скриптах.",
+      "url": "https://github.com/nodejs/node/releases/tag/v26.14.0",
       "tags": [
-        "Vite",
-        "React",
-        "SSR",
-        "rsc"
+        "Node.js",
+        "LTS",
+        "child_process",
+        "fs"
       ],
-      "changeType": "major",
+      "changeType": "minor",
       "technologies": [
-        "vite",
-        "platform",
-        "react"
+        "platform"
       ],
-      "packages": [
-        {
-          "name": "@vitejs/plugin-react",
-          "releasedVersion": "0.5.40",
-          "affectedRange": null,
-          "fixedVersion": null
-        },
-        {
-          "name": "@vitejs/plugin-react-swc",
-          "releasedVersion": "0.5.40",
-          "affectedRange": null,
-          "fixedVersion": null
-        },
-        {
-          "name": "@vitejs/plugin-rsc",
-          "releasedVersion": "0.5.40",
-          "affectedRange": null,
-          "fixedVersion": null
-        }
-      ],
+      "packages": [],
       "risk": "unknown",
       "effort": "days",
       "actionItems": [
-        "Проверить работу rsc в текущем проекте",
-        "Обновить пакет до 0.5.40",
-        "Тестировать SSR с nonce"
+        "Проверить работу subprocess.timedOut в скриптах",
+        "Тестировать mkstemp() в проектах с временными файлами"
       ],
       "detailsConfidence": "source"
     }
