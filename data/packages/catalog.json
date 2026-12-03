@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:23:24.091Z",
+  "generatedAt": "2026-12-03T04:15:22.670Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -1406,15 +1406,15 @@
       ],
       "events": [
         {
-          "id": "37dd4d348e3035",
-          "kind": "major",
-          "priority": "P1",
-          "version": "0.5.41",
-          "title": "Vite React Plugins: выпуск 0.5.41",
+          "id": "1d9eac07d664cf",
+          "kind": "minor",
+          "priority": "P3",
+          "version": "6.3.1",
+          "title": "Vite React Plugins: выпуск 6.3.1",
           "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "publishedAt": "2026-12-01T03:46:08Z",
+          "publishedAt": "2026-12-02T07:41:13Z",
           "source": "Vite React Plugins",
-          "url": "https://github.com/vitejs/vite-plugin-react/releases/tag/plugin-rsc%400.5.41"
+          "url": "https://github.com/vitejs/vite-plugin-react/releases/tag/plugin-react%406.3.1"
         },
         {
           "id": "06878de0dc043f",
@@ -1656,15 +1656,15 @@
       "packageNames": [
         "next"
       ],
-      "latestVersion": "16.4.6",
-      "latestPublishedAt": "2026-11-09T20:33:38.821Z",
+      "latestVersion": "16.5.0",
+      "latestPublishedAt": "2026-12-02T16:09:24.187Z",
       "npmUrl": "https://www.npmjs.com/package/next",
       "repositoryUrl": "https://github.com/vercel/next.js",
       "packages": [
         {
           "name": "next",
-          "latestVersion": "16.4.6",
-          "latestPublishedAt": "2026-11-09T20:33:38.821Z",
+          "latestVersion": "16.5.0",
+          "latestPublishedAt": "2026-12-02T16:09:24.187Z",
           "npmUrl": "https://www.npmjs.com/package/next",
           "compatibility": [
             {
@@ -2064,9 +2064,9 @@
               "deprecated": "This version has a security vulnerability. Please upgrade to a patched version. See https://nextjs.org/blog/security-update-2025-12-11 for more details."
             },
             {
-              "range": ">=16.0.10 <=16.4.6",
+              "range": ">=16.0.10 <=16.5.0",
               "minVersion": "16.0.10",
-              "maxVersion": "16.4.6",
+              "maxVersion": "16.5.0",
               "peerDependencies": {
                 "react": "^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0",
                 "react-dom": "^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0"
@@ -2077,6 +2077,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "16.5.0",
+              "publishedAt": "2026-12-02T16:09:24.187Z"
+            },
             {
               "version": "16.4.6",
               "publishedAt": "2026-11-09T20:33:38.821Z"
@@ -5052,6 +5056,17 @@
       ],
       "events": [
         {
+          "id": "14bc7babfe2647",
+          "kind": "minor",
+          "priority": 2,
+          "version": "16.5.0",
+          "title": "Next.js Releases: выпуск v16.5.0",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-02T16:19:47Z",
+          "source": "Next.js Releases",
+          "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0"
+        },
+        {
           "id": "574294773d5b80",
           "kind": "minor",
           "priority": "P2",
@@ -5369,17 +5384,6 @@
           "publishedAt": "2026-09-30T16:14:15Z",
           "source": "Next.js Security",
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-39w2-rjm5-chcv"
-        },
-        {
-          "id": "71fd0f01ee51e2",
-          "kind": "minor",
-          "priority": "P1",
-          "version": "16.3.8",
-          "title": "Обновление Next.js v16.3.8: исправлены критические уязвимости и баги",
-          "summary": "Включает патчи для cache poisoning, SSRF и утечки информации.",
-          "publishedAt": "2026-09-30T16:13:46Z",
-          "source": "Next.js Releases",
-          "url": "https://github.com/vercel/next.js/releases/tag/v16.3.8"
         }
       ]
     },
@@ -5784,15 +5788,15 @@
       "packageNames": [
         "vite"
       ],
-      "latestVersion": "8.4.0",
-      "latestPublishedAt": "2026-11-26T10:59:36.131Z",
+      "latestVersion": "8.4.1",
+      "latestPublishedAt": "2026-12-02T03:26:07.850Z",
       "npmUrl": "https://www.npmjs.com/package/vite",
       "repositoryUrl": "https://github.com/vitejs/vite",
       "packages": [
         {
           "name": "vite",
-          "latestVersion": "8.4.0",
-          "latestPublishedAt": "2026-11-26T10:59:36.131Z",
+          "latestVersion": "8.4.1",
+          "latestPublishedAt": "2026-12-02T03:26:07.850Z",
           "npmUrl": "https://www.npmjs.com/package/vite",
           "compatibility": [
             {
@@ -5814,9 +5818,9 @@
               "deprecated": null
             },
             {
-              "range": ">=7.0.0 <=8.4.0",
+              "range": ">=7.0.0 <=8.4.1",
               "minVersion": "7.0.0",
-              "maxVersion": "8.4.0",
+              "maxVersion": "8.4.1",
               "peerDependencies": {},
               "optionalPeers": [],
               "nodeRange": "^20.19.0 || >=22.12.0",
@@ -5824,6 +5828,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "8.4.1",
+              "publishedAt": "2026-12-02T03:26:07.850Z"
+            },
             {
               "version": "8.4.0",
               "publishedAt": "2026-11-26T10:59:36.131Z"
@@ -7581,15 +7589,26 @@
       ],
       "events": [
         {
-          "id": "37dd4d348e3035",
-          "kind": "major",
-          "priority": "P1",
-          "version": "0.5.41",
-          "title": "Vite React Plugins: выпуск 0.5.41",
+          "id": "1d9eac07d664cf",
+          "kind": "minor",
+          "priority": "P3",
+          "version": "6.3.1",
+          "title": "Vite React Plugins: выпуск 6.3.1",
           "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "publishedAt": "2026-12-01T03:46:08Z",
+          "publishedAt": "2026-12-02T07:41:13Z",
           "source": "Vite React Plugins",
-          "url": "https://github.com/vitejs/vite-plugin-react/releases/tag/plugin-rsc%400.5.41"
+          "url": "https://github.com/vitejs/vite-plugin-react/releases/tag/plugin-react%406.3.1"
+        },
+        {
+          "id": "f2e46e92333c4c",
+          "kind": "major",
+          "priority": 0,
+          "version": "8.4.1",
+          "title": "Vite Releases: выпуск v8.4.1",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-02T03:21:59Z",
+          "source": "Vite Releases",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.4.1"
         },
         {
           "id": "b8e6d58ec1d240",
@@ -7898,17 +7917,6 @@
           "publishedAt": "2026-08-06T13:44:50Z",
           "source": "Vite Releases",
           "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.3"
-        },
-        {
-          "id": "91527ee1eafc31",
-          "kind": "minor",
-          "priority": "P3",
-          "version": "8.2.1",
-          "title": "Vite Releases: выпуск v8.2.1",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "publishedAt": "2026-08-06T13:44:35Z",
-          "source": "Vite Releases",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.2.1"
         }
       ]
     },
@@ -12480,15 +12488,15 @@
         "storybook",
         "@storybook/react"
       ],
-      "latestVersion": "11.0.0",
-      "latestPublishedAt": "2026-12-01T15:23:53.064Z",
+      "latestVersion": "11.0.1",
+      "latestPublishedAt": "2026-12-02T12:05:30.904Z",
       "npmUrl": "https://www.npmjs.com/package/storybook",
       "repositoryUrl": "https://github.com/storybookjs/storybook",
       "packages": [
         {
           "name": "storybook",
-          "latestVersion": "11.0.0",
-          "latestPublishedAt": "2026-12-01T15:23:53.064Z",
+          "latestVersion": "11.0.1",
+          "latestPublishedAt": "2026-12-02T12:05:30.904Z",
           "npmUrl": "https://www.npmjs.com/package/storybook",
           "compatibility": [
             {
@@ -12501,9 +12509,9 @@
               "deprecated": null
             },
             {
-              "range": ">=8.4.0 <=11.0.0",
+              "range": ">=8.4.0 <=11.0.1",
               "minVersion": "8.4.0",
-              "maxVersion": "11.0.0",
+              "maxVersion": "11.0.1",
               "peerDependencies": {
                 "prettier": "^2 || ^3"
               },
@@ -12515,6 +12523,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "11.0.1",
+              "publishedAt": "2026-12-02T12:05:30.904Z"
+            },
             {
               "version": "11.0.0",
               "publishedAt": "2026-12-01T15:23:53.064Z"
@@ -13307,8 +13319,8 @@
         },
         {
           "name": "@storybook/react",
-          "latestVersion": "11.0.0",
-          "latestPublishedAt": "2026-12-01T15:17:06.923Z",
+          "latestVersion": "11.0.1",
+          "latestPublishedAt": "2026-12-02T11:59:58.807Z",
           "npmUrl": "https://www.npmjs.com/package/@storybook/react",
           "compatibility": [
             {
@@ -16122,9 +16134,27 @@
               "optionalPeers": [],
               "nodeRange": null,
               "deprecated": null
+            },
+            {
+              "range": "11.0.1",
+              "minVersion": "11.0.1",
+              "maxVersion": "11.0.1",
+              "peerDependencies": {
+                "react": "^18.0.0 || ^19.0.0",
+                "react-dom": "^18.0.0 || ^19.0.0",
+                "storybook": "^11.0.1",
+                "typescript": "^5.9.0 || ^6.0.0 || ^7.0.0"
+              },
+              "optionalPeers": [],
+              "nodeRange": null,
+              "deprecated": null
             }
           ],
           "versions": [
+            {
+              "version": "11.0.1",
+              "publishedAt": "2026-12-02T11:59:58.807Z"
+            },
             {
               "version": "11.0.0",
               "publishedAt": "2026-12-01T15:17:06.923Z"
@@ -17046,6 +17076,17 @@
         }
       ],
       "events": [
+        {
+          "id": "74d88d5bd2ac88",
+          "kind": "minor",
+          "priority": "P3",
+          "version": "11.0.1",
+          "title": "Storybook Releases: выпуск v11.0.1",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-02T12:00:37Z",
+          "source": "Storybook Releases",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.1"
+        },
         {
           "id": "ca894b4462a40d",
           "kind": "minor",
