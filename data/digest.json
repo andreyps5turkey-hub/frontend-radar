@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T04:15:14.023Z",
+  "generatedAt": "2026-12-03T04:57:14.844Z",
   "timezone": "Europe/Moscow",
   "windowHours": 26,
   "sourcesChecked": 32,
@@ -11,30 +11,65 @@
     "failed": []
   },
   "status": "active",
-  "summary": "Автоматическая подборка собрана в резервном режиме. Проверьте релизы по ссылкам на первоисточники.",
+  "summary": "В окне дня отмечены обновления Vite, Puppeteer, Next.js, DOMPurify и Storybook. Основное внимание уделено развертыванию Puppeteer‑core v26.0.0 с критическими изменениями API. Остальные релизы – стабильные обновления без существенных изменений.",
   "items": [
     {
       "priority": "P1",
-      "title": "Vite Releases: выпуск v8.4.1",
-      "source": "Vite Releases",
-      "publishedAt": "2026-12-02T03:21:59Z",
-      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-      "audience": "Команды, использующие инструменты из экосистемы Vite Releases.",
-      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.1",
+      "title": "Puppeteer‑core v26.0.0: критические изменения API",
+      "source": "Puppeteer Releases",
+      "publishedAt": "2026-12-02T08:18:13Z",
+      "whyImportant": "Включены новые методы расширения API и изменения в обработке клавиатурных событий, что может нарушить существующие скрипты.",
+      "audience": "Разработчики, использующие Puppeteer‑core для автоматизации браузера",
+      "nextStep": "Проверить совместимость текущих тестов с новыми методами и обновить вызовы API.",
+      "url": "https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-core-v26.0.0",
       "tags": [
-        "vite",
-        "обновление"
+        "puppeteer",
+        "automation",
+        "breaking-change"
       ],
-      "changeType": "major",
+      "changeType": "breaking",
       "technologies": [
-        "vite",
         "platform"
       ],
       "packages": [
         {
+          "name": "puppeteer",
+          "releasedVersion": null,
+          "affectedRange": null,
+          "fixedVersion": null
+        }
+      ],
+      "risk": "unknown",
+      "effort": "days",
+      "actionItems": [
+        "Проверить наличие вызовов устаревших методов",
+        "Обновить скрипты с учётом новых API",
+        "Тестировать на совместимость с текущими версиями браузеров"
+      ],
+      "detailsConfidence": "source"
+    },
+    {
+      "priority": "P2",
+      "title": "Vite v8.4.1: обновления зависимостей и улучшения CSS-модулей",
+      "source": "Vite Releases",
+      "publishedAt": "2026-12-02T03:21:59Z",
+      "whyImportant": "Обновлены зависимости и добавлена поддержка размеров CSS‑модулей, что повышает стабильность сборки.",
+      "audience": "Разработчики, использующие Vite в проектах",
+      "nextStep": "Обновить Vite до версии 8.4.1 и проверить сборку.",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.1",
+      "tags": [
+        "vite",
+        "build",
+        "css"
+      ],
+      "changeType": "major",
+      "technologies": [
+        "vite"
+      ],
+      "packages": [
+        {
           "name": "vite",
-          "releasedVersion": "v8.4.1",
+          "releasedVersion": "8.4.1",
           "affectedRange": null,
           "fixedVersion": null
         },
@@ -45,93 +80,27 @@
           "fixedVersion": null
         }
       ],
-      "risk": "low",
-      "effort": "minutes",
+      "risk": "unknown",
+      "effort": "hours",
       "actionItems": [
-        "Проверить список изменений в первоисточнике.",
-        "Протестировать обновление в отдельной ветке."
+        "Обновить пакет vite до 8.4.1",
+        "Проверить сборку проекта на наличие ошибок"
       ],
-      "detailsConfidence": "inferred"
-    },
-    {
-      "priority": "P1",
-      "title": "Puppeteer Releases: выпуск v26.0.0",
-      "source": "Puppeteer Releases",
-      "publishedAt": "2026-12-02T08:18:13Z",
-      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-      "audience": "Команды, использующие инструменты из экосистемы Puppeteer Releases.",
-      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-      "url": "https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-core-v26.0.0",
-      "tags": [
-        "puppeteer",
-        "обновление"
-      ],
-      "changeType": "breaking",
-      "technologies": [
-        "platform"
-      ],
-      "packages": [
-        {
-          "name": "puppeteer",
-          "releasedVersion": "v26.0.0",
-          "affectedRange": null,
-          "fixedVersion": null
-        }
-      ],
-      "risk": "low",
-      "effort": "minutes",
-      "actionItems": [
-        "Проверить список изменений в первоисточнике.",
-        "Протестировать обновление в отдельной ветке."
-      ],
-      "detailsConfidence": "inferred"
+      "detailsConfidence": "source"
     },
     {
       "priority": "P2",
-      "title": "Next.js Releases: выпуск v16.5.0",
-      "source": "Next.js Releases",
-      "publishedAt": "2026-12-02T16:19:47Z",
-      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-      "audience": "Команды, которые поддерживают приложения на Next.js.",
-      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0",
-      "tags": [
-        "next.js",
-        "обновление"
-      ],
-      "changeType": "minor",
-      "technologies": [
-        "nextjs",
-        "react"
-      ],
-      "packages": [
-        {
-          "name": "next",
-          "releasedVersion": "v16.5.0",
-          "affectedRange": null,
-          "fixedVersion": null
-        }
-      ],
-      "risk": "low",
-      "effort": "minutes",
-      "actionItems": [
-        "Проверить список изменений в первоисточнике.",
-        "Протестировать обновление в отдельной ветке."
-      ],
-      "detailsConfidence": "inferred"
-    },
-    {
-      "priority": "P2",
-      "title": "DOMPurify Releases: выпуск 3.5.1",
+      "title": "DOMPurify 3.5.1: исправления и усиление безопасности",
       "source": "DOMPurify Releases",
       "publishedAt": "2026-12-02T11:04:59Z",
-      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-      "audience": "Команды, использующие инструменты из экосистемы DOMPurify Releases.",
-      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+      "whyImportant": "Исправлены ошибки в обработке DOM‑нод и улучшена защита при использовании IN_PLACE.",
+      "audience": "Разработчики, работающие с DOMPurify для очистки пользовательского ввода",
+      "nextStep": "Обновить DOMPurify до версии 3.5.1 и проверить работу очистки.",
       "url": "https://github.com/cure53/DOMPurify/releases/tag/3.5.1",
       "tags": [
         "dompurify",
-        "обновление"
+        "security",
+        "sanitization"
       ],
       "changeType": "minor",
       "technologies": [
@@ -145,61 +114,61 @@
           "fixedVersion": null
         }
       ],
-      "risk": "low",
-      "effort": "minutes",
+      "risk": "unknown",
+      "effort": "hours",
       "actionItems": [
-        "Проверить список изменений в первоисточнике.",
-        "Протестировать обновление в отдельной ветке."
+        "Обновить пакет dompurify до 3.5.1",
+        "Проверить корректность очистки DOM‑нод"
       ],
-      "detailsConfidence": "inferred"
+      "detailsConfidence": "source"
     },
     {
       "priority": "P2",
-      "title": "Puppeteer Releases: выпуск v26.0.0",
-      "source": "Puppeteer Releases",
-      "publishedAt": "2026-12-02T08:18:11Z",
-      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-      "audience": "Команды, использующие инструменты из экосистемы Puppeteer Releases.",
-      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-      "url": "https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-v26.0.0",
+      "title": "Next.js v16.5.0: обновление React и улучшения производительности",
+      "source": "Next.js Releases",
+      "publishedAt": "2026-12-02T16:19:47Z",
+      "whyImportant": "Обновлена React до последней версии и улучшена производительность сборки.",
+      "audience": "Разработчики, использующие Next.js",
+      "nextStep": "Обновить Next.js до 16.5.0 и проверить совместимость с текущим кодом.",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0",
       "tags": [
-        "puppeteer",
-        "обновление"
+        "nextjs",
+        "react",
+        "performance"
       ],
       "changeType": "minor",
       "technologies": [
-        "platform"
+        "react"
       ],
       "packages": [
         {
-          "name": "puppeteer",
-          "releasedVersion": "v26.0.0",
+          "name": "next",
+          "releasedVersion": "16.5.0",
           "affectedRange": null,
           "fixedVersion": null
         }
       ],
-      "risk": "low",
-      "effort": "minutes",
+      "risk": "unknown",
+      "effort": "hours",
       "actionItems": [
-        "Проверить список изменений в первоисточнике.",
-        "Протестировать обновление в отдельной ветке."
+        "Обновить пакет next до 16.5.0",
+        "Проверить сборку и работу страниц"
       ],
-      "detailsConfidence": "inferred"
-    }
-  ],
-  "readLater": [
+      "detailsConfidence": "source"
+    },
     {
       "priority": "P3",
-      "title": "Storybook Releases: выпуск v11.0.1",
+      "title": "Storybook v11.0.1: новые возможности для SolidJS",
       "source": "Storybook Releases",
       "publishedAt": "2026-12-02T12:00:37Z",
-      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-      "audience": "Команды, использующие инструменты из экосистемы Storybook Releases.",
-      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+      "whyImportant": "Добавлена поддержка SolidJS и улучшено создание CSF 4.",
+      "audience": "Разработчики, использующие Storybook для UI‑компонентов",
+      "nextStep": "Обновить Storybook до 11.0.1 и проверить интеграцию с SolidJS.",
       "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.1",
       "tags": [
         "storybook",
-        "обновление"
+        "solidjs",
+        "ui"
       ],
       "changeType": "minor",
       "technologies": [
@@ -208,7 +177,7 @@
       "packages": [
         {
           "name": "storybook",
-          "releasedVersion": "v11.0.1",
+          "releasedVersion": "11.0.1",
           "affectedRange": null,
           "fixedVersion": null
         },
@@ -219,104 +188,73 @@
           "fixedVersion": null
         }
       ],
-      "risk": "low",
+      "risk": "unknown",
       "effort": "minutes",
       "actionItems": [
-        "Проверить список изменений в первоисточнике.",
-        "Протестировать обновление в отдельной ветке."
+        "Обновить пакет storybook до 11.0.1",
+        "Проверить работу компонентов в SolidJS"
       ],
-      "detailsConfidence": "inferred"
-    },
+      "detailsConfidence": "source"
+    }
+  ],
+  "readLater": [
     {
       "priority": "P3",
-      "title": "Vite React Plugins: выпуск 6.3.1",
-      "source": "Vite React Plugins",
-      "publishedAt": "2026-12-02T07:41:13Z",
-      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-      "audience": "Разработчики и команды, использующие React.",
-      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-      "url": "https://github.com/vitejs/vite-plugin-react/releases/tag/plugin-react%406.3.1",
+      "title": "Puppeteer v26.0.0: синхронизация зависимостей",
+      "source": "Puppeteer Releases",
+      "publishedAt": "2026-12-02T08:18:11Z",
+      "whyImportant": "Обновлены внутренние зависимости, что может повлиять на совместимость с браузерами.",
+      "audience": "Разработчики, использующие Puppeteer",
+      "nextStep": "Проверить совместимость после обновления.",
+      "url": "https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-v26.0.0",
       "tags": [
-        "vite",
-        "обновление"
+        "puppeteer",
+        "dependencies"
       ],
       "changeType": "minor",
       "technologies": [
-        "vite",
+        "platform"
+      ],
+      "packages": [
+        {
+          "name": "puppeteer",
+          "releasedVersion": "26.0.0",
+          "affectedRange": null,
+          "fixedVersion": null
+        }
+      ],
+      "risk": "unknown",
+      "effort": "minutes",
+      "actionItems": [
+        "Проверить работу скриптов после обновления"
+      ],
+      "detailsConfidence": "source"
+    },
+    {
+      "priority": "P3",
+      "title": "This Week in React #308: обзор новостей",
+      "source": "This Week in React",
+      "publishedAt": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "whyImportant": "Сводка новостей о Next.js, Storybook, безопасности и новых фичах.",
+      "audience": "Frontend‑инженеры, следящие за трендами",
+      "nextStep": "Прочитать дайджест для обновления знаний.",
+      "url": "https://thisweekinreact.com/newsletter/308",
+      "tags": [
+        "react",
+        "newsletter",
+        "trends"
+      ],
+      "changeType": "guide",
+      "technologies": [
         "react"
       ],
-      "packages": [
-        {
-          "name": "@vitejs/plugin-react",
-          "releasedVersion": null,
-          "affectedRange": null,
-          "fixedVersion": null
-        },
-        {
-          "name": "@vitejs/plugin-react-swc",
-          "releasedVersion": null,
-          "affectedRange": null,
-          "fixedVersion": null
-        },
-        {
-          "name": "@vitejs/plugin-rsc",
-          "releasedVersion": null,
-          "affectedRange": null,
-          "fixedVersion": null
-        },
-        {
-          "name": "vite",
-          "releasedVersion": "6.3.1",
-          "affectedRange": null,
-          "fixedVersion": null
-        },
-        {
-          "name": "react",
-          "releasedVersion": "6.3.1",
-          "affectedRange": null,
-          "fixedVersion": null
-        }
-      ],
-      "risk": "low",
+      "packages": [],
+      "risk": "unknown",
       "effort": "minutes",
       "actionItems": [
-        "Проверить список изменений в первоисточнике.",
-        "Протестировать обновление в отдельной ветке."
+        "Прочитать дайджест"
       ],
-      "detailsConfidence": "inferred"
-    },
-    {
-      "priority": "P3",
-      "title": "Stylelint Releases: выпуск 18.2.0",
-      "source": "Stylelint Releases",
-      "publishedAt": "2026-12-02T11:07:33Z",
-      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-      "audience": "Команды, использующие инструменты из экосистемы Stylelint Releases.",
-      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-      "url": "https://github.com/stylelint/stylelint/releases/tag/18.2.0",
-      "tags": [
-        "stylelint",
-        "обновление"
-      ],
-      "changeType": "minor",
-      "technologies": [
-        "quality"
-      ],
-      "packages": [
-        {
-          "name": "stylelint",
-          "releasedVersion": "18.2.0",
-          "affectedRange": null,
-          "fixedVersion": null
-        }
-      ],
-      "risk": "low",
-      "effort": "minutes",
-      "actionItems": [
-        "Проверить список изменений в первоисточнике.",
-        "Протестировать обновление в отдельной ветке."
-      ],
-      "detailsConfidence": "inferred"
+      "detailsConfidence": "source"
     }
   ]
 }
