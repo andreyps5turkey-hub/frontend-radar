@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T04:57:22.925Z",
+  "generatedAt": "2026-12-04T05:31:59.394Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -1405,17 +1405,6 @@
         }
       ],
       "events": [
-        {
-          "id": "1d9eac07d664cf",
-          "kind": "minor",
-          "priority": "P3",
-          "version": "6.3.1",
-          "title": "Vite React Plugins: выпуск 6.3.1",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "publishedAt": "2026-12-02T07:41:13Z",
-          "source": "Vite React Plugins",
-          "url": "https://github.com/vitejs/vite-plugin-react/releases/tag/plugin-react%406.3.1"
-        },
         {
           "id": "06878de0dc043f",
           "kind": "major",
@@ -7589,17 +7578,6 @@
       ],
       "events": [
         {
-          "id": "1d9eac07d664cf",
-          "kind": "minor",
-          "priority": "P3",
-          "version": "6.3.1",
-          "title": "Vite React Plugins: выпуск 6.3.1",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "publishedAt": "2026-12-02T07:41:13Z",
-          "source": "Vite React Plugins",
-          "url": "https://github.com/vitejs/vite-plugin-react/releases/tag/plugin-react%406.3.1"
-        },
-        {
           "id": "f2e46e92333c4c",
           "kind": "major",
           "priority": "P2",
@@ -7917,6 +7895,17 @@
           "publishedAt": "2026-08-06T13:44:50Z",
           "source": "Vite Releases",
           "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.3"
+        },
+        {
+          "id": "91527ee1eafc31",
+          "kind": "minor",
+          "priority": "P3",
+          "version": "8.2.1",
+          "title": "Vite Releases: выпуск v8.2.1",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-08-06T13:44:35Z",
+          "source": "Vite Releases",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.2.1"
         }
       ]
     },
@@ -12488,15 +12477,15 @@
         "storybook",
         "@storybook/react"
       ],
-      "latestVersion": "11.0.1",
-      "latestPublishedAt": "2026-12-02T12:05:30.904Z",
+      "latestVersion": "11.0.2",
+      "latestPublishedAt": "2026-12-03T13:03:31.590Z",
       "npmUrl": "https://www.npmjs.com/package/storybook",
       "repositoryUrl": "https://github.com/storybookjs/storybook",
       "packages": [
         {
           "name": "storybook",
-          "latestVersion": "11.0.1",
-          "latestPublishedAt": "2026-12-02T12:05:30.904Z",
+          "latestVersion": "11.0.2",
+          "latestPublishedAt": "2026-12-03T13:03:31.590Z",
           "npmUrl": "https://www.npmjs.com/package/storybook",
           "compatibility": [
             {
@@ -12509,9 +12498,9 @@
               "deprecated": null
             },
             {
-              "range": ">=8.4.0 <=11.0.1",
+              "range": ">=8.4.0 <=11.0.2",
               "minVersion": "8.4.0",
-              "maxVersion": "11.0.1",
+              "maxVersion": "11.0.2",
               "peerDependencies": {
                 "prettier": "^2 || ^3"
               },
@@ -12523,6 +12512,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "11.0.2",
+              "publishedAt": "2026-12-03T13:03:31.590Z"
+            },
             {
               "version": "11.0.1",
               "publishedAt": "2026-12-02T12:05:30.904Z"
@@ -13319,8 +13312,8 @@
         },
         {
           "name": "@storybook/react",
-          "latestVersion": "11.0.1",
-          "latestPublishedAt": "2026-12-02T11:59:58.807Z",
+          "latestVersion": "11.0.2",
+          "latestPublishedAt": "2026-12-03T12:57:43.767Z",
           "npmUrl": "https://www.npmjs.com/package/@storybook/react",
           "compatibility": [
             {
@@ -16148,9 +16141,27 @@
               "optionalPeers": [],
               "nodeRange": null,
               "deprecated": null
+            },
+            {
+              "range": "11.0.2",
+              "minVersion": "11.0.2",
+              "maxVersion": "11.0.2",
+              "peerDependencies": {
+                "react": "^18.0.0 || ^19.0.0",
+                "react-dom": "^18.0.0 || ^19.0.0",
+                "storybook": "^11.0.2",
+                "typescript": "^5.9.0 || ^6.0.0 || ^7.0.0"
+              },
+              "optionalPeers": [],
+              "nodeRange": null,
+              "deprecated": null
             }
           ],
           "versions": [
+            {
+              "version": "11.0.2",
+              "publishedAt": "2026-12-03T12:57:43.767Z"
+            },
             {
               "version": "11.0.1",
               "publishedAt": "2026-12-02T11:59:58.807Z"
@@ -17076,6 +17087,17 @@
         }
       ],
       "events": [
+        {
+          "id": "388c2654a88e45",
+          "kind": "major",
+          "priority": 0,
+          "version": "11.0.2",
+          "title": "Storybook Releases: выпуск v11.0.2",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-03T12:57:38Z",
+          "source": "Storybook Releases",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.2"
+        },
         {
           "id": "74d88d5bd2ac88",
           "kind": "minor",
@@ -18104,15 +18126,15 @@
       "packageNames": [
         "prettier"
       ],
-      "latestVersion": "3.10.1",
-      "latestPublishedAt": "2026-11-12T07:06:22.298Z",
+      "latestVersion": "3.10.2",
+      "latestPublishedAt": "2026-12-03T08:35:33.572Z",
       "npmUrl": "https://www.npmjs.com/package/prettier",
       "repositoryUrl": "https://github.com/prettier/prettier",
       "packages": [
         {
           "name": "prettier",
-          "latestVersion": "3.10.1",
-          "latestPublishedAt": "2026-11-12T07:06:22.298Z",
+          "latestVersion": "3.10.2",
+          "latestPublishedAt": "2026-12-03T08:35:33.572Z",
           "npmUrl": "https://www.npmjs.com/package/prettier",
           "compatibility": [
             {
@@ -18143,9 +18165,9 @@
               "deprecated": null
             },
             {
-              "range": ">=3.0.0 <=3.10.1",
+              "range": ">=3.0.0 <=3.10.2",
               "minVersion": "3.0.0",
-              "maxVersion": "3.10.1",
+              "maxVersion": "3.10.2",
               "peerDependencies": {},
               "optionalPeers": [],
               "nodeRange": ">=14",
@@ -18153,6 +18175,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "3.10.2",
+              "publishedAt": "2026-12-03T08:35:33.572Z"
+            },
             {
               "version": "3.10.1",
               "publishedAt": "2026-11-12T07:06:22.298Z"
@@ -18842,6 +18868,17 @@
       ],
       "advisories": [],
       "events": [
+        {
+          "id": "caa4e3a6516321",
+          "kind": "minor",
+          "priority": "P3",
+          "version": "3.10.2",
+          "title": "Prettier Releases: выпуск 3.10.2",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-03T08:37:46Z",
+          "source": "Prettier Releases",
+          "url": "https://github.com/prettier/prettier/releases/tag/3.10.2"
+        },
         {
           "id": "d3c8fed52929fb",
           "kind": "minor",
