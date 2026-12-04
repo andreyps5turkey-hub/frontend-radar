@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T05:31:59.394Z",
+  "generatedAt": "2026-12-04T05:55:10.017Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -17089,11 +17089,11 @@
       "events": [
         {
           "id": "388c2654a88e45",
-          "kind": "major",
-          "priority": 0,
+          "kind": "minor",
+          "priority": "P2",
           "version": "11.0.2",
-          "title": "Storybook Releases: выпуск v11.0.2",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "title": "Storybook 11.0.2: улучшения для Vite и Vitest",
+          "summary": "Новые оптимизации ускоряют сборку и работу Storybook в проектах на Vite, а также упрощают тестирование с Vitest.",
           "publishedAt": "2026-12-03T12:57:38Z",
           "source": "Storybook Releases",
           "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.2"
