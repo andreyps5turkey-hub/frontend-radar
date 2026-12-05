@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T05:55:10.017Z",
+  "generatedAt": "2026-12-05T13:42:48.519Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -5703,6 +5703,17 @@
       "advisories": [],
       "events": [
         {
+          "id": "3240ed185883d6",
+          "kind": "minor",
+          "priority": 0,
+          "version": "7.1",
+          "title": "TypeScript Blog: выпуск 7.1",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "Fri, 04 Dec 2026 18:47:44 +0000",
+          "source": "TypeScript Blog",
+          "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/"
+        },
+        {
           "id": "128e7339383c7f",
           "kind": "minor",
           "priority": "P3",
@@ -10417,15 +10428,15 @@
       "packageNames": [
         "@tanstack/react-query"
       ],
-      "latestVersion": "5.108.4",
-      "latestPublishedAt": "2026-11-23T13:20:10.775Z",
+      "latestVersion": "5.108.5",
+      "latestPublishedAt": "2026-12-05T12:00:41.182Z",
       "npmUrl": "https://www.npmjs.com/package/@tanstack/react-query",
       "repositoryUrl": "https://github.com/TanStack/query",
       "packages": [
         {
           "name": "@tanstack/react-query",
-          "latestVersion": "5.108.4",
-          "latestPublishedAt": "2026-11-23T13:20:10.775Z",
+          "latestVersion": "5.108.5",
+          "latestPublishedAt": "2026-12-05T12:00:41.182Z",
           "npmUrl": "https://www.npmjs.com/package/@tanstack/react-query",
           "compatibility": [
             {
@@ -10482,9 +10493,9 @@
               "deprecated": null
             },
             {
-              "range": ">=5.52.1 <=5.108.4",
+              "range": ">=5.52.1 <=5.108.5",
               "minVersion": "5.52.1",
-              "maxVersion": "5.108.4",
+              "maxVersion": "5.108.5",
               "peerDependencies": {
                 "react": "^18 || ^19"
               },
@@ -10494,6 +10505,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "5.108.5",
+              "publishedAt": "2026-12-05T12:00:41.182Z"
+            },
             {
               "version": "5.108.4",
               "publishedAt": "2026-11-23T13:20:10.775Z"
