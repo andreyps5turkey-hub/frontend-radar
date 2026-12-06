@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-06T15:38:01.851Z",
+  "updatedAt": "2026-12-06T20:27:36.929Z",
   "issues": [
     {
       "schemaVersion": 2,
       "date": "2026-12-06",
-      "generatedAt": "2026-12-06T15:38:01.851Z",
+      "generatedAt": "2026-12-06T20:27:36.929Z",
       "timezone": "Europe/Moscow",
       "windowHours": 26,
       "sourcesChecked": 32,
