@@ -1,7 +1,180 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-06T20:27:36.929Z",
+  "updatedAt": "2026-12-07T16:11:06.493Z",
   "issues": [
+    {
+      "schemaVersion": 2,
+      "date": "2026-12-07",
+      "generatedAt": "2026-12-07T16:11:06.493Z",
+      "timezone": "Europe/Moscow",
+      "windowHours": 26,
+      "sourcesChecked": 32,
+      "sourceHealth": {
+        "attempted": 32,
+        "succeeded": 32,
+        "failed": []
+      },
+      "status": "active",
+      "summary": "Сегодня в мире фронтенда обновились Next.js и Storybook. Ниже — самые важные релизы и что с ними делать.",
+      "items": [
+        {
+          "priority": "P2",
+          "title": "Next.js v16.5.1 – исправления и улучшения",
+          "source": "Next.js Releases",
+          "publishedAt": "2026-12-07T11:56:17Z",
+          "whyImportant": "Обновление содержит исправления ошибок и небольшие улучшения производительности, которые могут повысить стабильность вашего приложения.",
+          "audience": "Разработчики, использующие Next.js",
+          "nextStep": "Проверьте совместимость с текущей версией, обновите пакет и запустите тесты.",
+          "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
+          "tags": [
+            "Next.js",
+            "обновление",
+            "производительность"
+          ],
+          "changeType": "minor",
+          "technologies": [
+            "nextjs"
+          ],
+          "packages": [
+            {
+              "name": "next",
+              "releasedVersion": "v16.5.1",
+              "affectedRange": null,
+              "fixedVersion": null
+            }
+          ],
+          "risk": "unknown",
+          "effort": "hours",
+          "actionItems": [
+            "Обновить пакет next до v16.5.1",
+            "Запустить тесты CI"
+          ],
+          "detailsConfidence": "source"
+        },
+        {
+          "priority": "P2",
+          "title": "Storybook v11.0.3 – ускорение dev‑сервера и улучшения документации",
+          "source": "Storybook Releases",
+          "publishedAt": "2026-12-07T12:06:13Z",
+          "whyImportant": "Новые патчи значительно ускоряют перезапуск dev‑сервера и улучшают работу с документацией, что повышает продуктивность команды.",
+          "audience": "Команды, использующие Storybook",
+          "nextStep": "Обновите Storybook до v11.0.3 и проверьте, что dev‑сервер запускается быстрее.",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.3",
+          "tags": [
+            "Storybook",
+            "ускорение",
+            "документация"
+          ],
+          "changeType": "minor",
+          "technologies": [
+            "storybook"
+          ],
+          "packages": [
+            {
+              "name": "storybook",
+              "releasedVersion": "v11.0.3",
+              "affectedRange": null,
+              "fixedVersion": null
+            },
+            {
+              "name": "@storybook/react",
+              "releasedVersion": "v11.0.3",
+              "affectedRange": null,
+              "fixedVersion": null
+            }
+          ],
+          "risk": "unknown",
+          "effort": "hours",
+          "actionItems": [
+            "Обновить пакеты storybook и @storybook/react до v11.0.3",
+            "Проверить работу dev‑сервера"
+          ],
+          "detailsConfidence": "source"
+        }
+      ],
+      "readLater": [
+        {
+          "priority": "P3",
+          "title": "Storybook QA Plan – тестовый триггер для workflow",
+          "source": "Storybook Releases",
+          "publishedAt": "2026-12-07T09:50:23Z",
+          "whyImportant": "Публикация содержит тестовый триггер для QA‑планов, полезен для тех, кто разрабатывает собственные тестовые пайплайны.",
+          "audience": "Разработчики, работающие с CI/CD",
+          "nextStep": "Изучите пример и примените в своих пайплайнах.",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/qa-plan-try%2F11.0.2-from-11.0.0",
+          "tags": [
+            "Storybook",
+            "QA",
+            "CI"
+          ],
+          "changeType": "minor",
+          "technologies": [
+            "storybook"
+          ],
+          "packages": [
+            {
+              "name": "storybook",
+              "releasedVersion": null,
+              "affectedRange": null,
+              "fixedVersion": null
+            },
+            {
+              "name": "@storybook/react",
+              "releasedVersion": null,
+              "affectedRange": null,
+              "fixedVersion": null
+            }
+          ],
+          "risk": "unknown",
+          "effort": "minutes",
+          "actionItems": [
+            "Прочитать описание триггера",
+            "Проверить его в тестовой среде"
+          ],
+          "detailsConfidence": "source"
+        },
+        {
+          "priority": "P3",
+          "title": "Storybook QA Plan – тестовый триггер для workflow (вариант 11.1)",
+          "source": "Storybook Releases",
+          "publishedAt": "2026-12-07T09:11:49Z",
+          "whyImportant": "Аналогичен предыдущему, но для версии 11.1, полезен для тех, кто обновляется до 11.1.",
+          "audience": "Разработчики, работающие с CI/CD",
+          "nextStep": "Сравнить изменения с предыдущей версией и применить в пайплайне.",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/qa-plan-try%2F11.1",
+          "tags": [
+            "Storybook",
+            "QA",
+            "CI"
+          ],
+          "changeType": "minor",
+          "technologies": [
+            "storybook"
+          ],
+          "packages": [
+            {
+              "name": "storybook",
+              "releasedVersion": null,
+              "affectedRange": null,
+              "fixedVersion": null
+            },
+            {
+              "name": "@storybook/react",
+              "releasedVersion": null,
+              "affectedRange": null,
+              "fixedVersion": null
+            }
+          ],
+          "risk": "unknown",
+          "effort": "minutes",
+          "actionItems": [
+            "Сравнить diff с 11.0.2",
+            "Внедрить в CI"
+          ],
+          "detailsConfidence": "source"
+        }
+      ]
+    },
     {
       "schemaVersion": 2,
       "date": "2026-12-06",

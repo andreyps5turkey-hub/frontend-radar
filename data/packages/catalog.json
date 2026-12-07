@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T20:27:45.088Z",
+  "generatedAt": "2026-12-07T16:11:13.680Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -1645,15 +1645,15 @@
       "packageNames": [
         "next"
       ],
-      "latestVersion": "16.5.0",
-      "latestPublishedAt": "2026-12-02T16:09:24.187Z",
+      "latestVersion": "16.5.1",
+      "latestPublishedAt": "2026-12-07T13:04:29.195Z",
       "npmUrl": "https://www.npmjs.com/package/next",
       "repositoryUrl": "https://github.com/vercel/next.js",
       "packages": [
         {
           "name": "next",
-          "latestVersion": "16.5.0",
-          "latestPublishedAt": "2026-12-02T16:09:24.187Z",
+          "latestVersion": "16.5.1",
+          "latestPublishedAt": "2026-12-07T13:04:29.195Z",
           "npmUrl": "https://www.npmjs.com/package/next",
           "compatibility": [
             {
@@ -2053,9 +2053,9 @@
               "deprecated": "This version has a security vulnerability. Please upgrade to a patched version. See https://nextjs.org/blog/security-update-2025-12-11 for more details."
             },
             {
-              "range": ">=16.0.10 <=16.5.0",
+              "range": ">=16.0.10 <=16.5.1",
               "minVersion": "16.0.10",
-              "maxVersion": "16.5.0",
+              "maxVersion": "16.5.1",
               "peerDependencies": {
                 "react": "^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0",
                 "react-dom": "^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0"
@@ -2066,6 +2066,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "16.5.1",
+              "publishedAt": "2026-12-07T13:04:29.195Z"
+            },
             {
               "version": "16.5.0",
               "publishedAt": "2026-12-02T16:09:24.187Z"
@@ -5045,6 +5049,17 @@
       ],
       "events": [
         {
+          "id": "64493b894a5ccf",
+          "kind": "minor",
+          "priority": "P2",
+          "version": "16.5.1",
+          "title": "Next.js v16.5.1 – исправления и улучшения",
+          "summary": "Обновление содержит исправления ошибок и небольшие улучшения производительности, которые могут повысить стабильность вашего приложения.",
+          "publishedAt": "2026-12-07T11:56:17Z",
+          "source": "Next.js Releases",
+          "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1"
+        },
+        {
           "id": "14bc7babfe2647",
           "kind": "minor",
           "priority": "P2",
@@ -5362,17 +5377,6 @@
           "publishedAt": "2026-09-30T16:14:19Z",
           "source": "Next.js Security",
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-mcj8-r9mp-w47p"
-        },
-        {
-          "id": "0dc0696426bd66",
-          "kind": "security",
-          "priority": "P3",
-          "version": null,
-          "title": "Разглашение информации в dev‑сервере Next.js",
-          "summary": "Dev‑сервер открывает эндпоинт Model Context Protocol без проверки источника, позволяя злоумышленнику читать чувствительные данные проекта.",
-          "publishedAt": "2026-09-30T16:14:15Z",
-          "source": "Next.js Security",
-          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-39w2-rjm5-chcv"
         }
       ]
     },
@@ -12496,15 +12500,15 @@
         "storybook",
         "@storybook/react"
       ],
-      "latestVersion": "11.0.2",
-      "latestPublishedAt": "2026-12-03T13:03:31.590Z",
+      "latestVersion": "11.0.3",
+      "latestPublishedAt": "2026-12-07T12:12:10.101Z",
       "npmUrl": "https://www.npmjs.com/package/storybook",
       "repositoryUrl": "https://github.com/storybookjs/storybook",
       "packages": [
         {
           "name": "storybook",
-          "latestVersion": "11.0.2",
-          "latestPublishedAt": "2026-12-03T13:03:31.590Z",
+          "latestVersion": "11.0.3",
+          "latestPublishedAt": "2026-12-07T12:12:10.101Z",
           "npmUrl": "https://www.npmjs.com/package/storybook",
           "compatibility": [
             {
@@ -12517,9 +12521,9 @@
               "deprecated": null
             },
             {
-              "range": ">=8.4.0 <=11.0.2",
+              "range": ">=8.4.0 <=11.0.3",
               "minVersion": "8.4.0",
-              "maxVersion": "11.0.2",
+              "maxVersion": "11.0.3",
               "peerDependencies": {
                 "prettier": "^2 || ^3"
               },
@@ -12531,6 +12535,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "11.0.3",
+              "publishedAt": "2026-12-07T12:12:10.101Z"
+            },
             {
               "version": "11.0.2",
               "publishedAt": "2026-12-03T13:03:31.590Z"
@@ -13331,8 +13339,8 @@
         },
         {
           "name": "@storybook/react",
-          "latestVersion": "11.0.2",
-          "latestPublishedAt": "2026-12-03T12:57:43.767Z",
+          "latestVersion": "11.0.3",
+          "latestPublishedAt": "2026-12-07T12:05:50.332Z",
           "npmUrl": "https://www.npmjs.com/package/@storybook/react",
           "compatibility": [
             {
@@ -16174,9 +16182,27 @@
               "optionalPeers": [],
               "nodeRange": null,
               "deprecated": null
+            },
+            {
+              "range": "11.0.3",
+              "minVersion": "11.0.3",
+              "maxVersion": "11.0.3",
+              "peerDependencies": {
+                "react": "^18.0.0 || ^19.0.0",
+                "react-dom": "^18.0.0 || ^19.0.0",
+                "storybook": "^11.0.3",
+                "typescript": "^5.9.0 || ^6.0.0 || ^7.0.0"
+              },
+              "optionalPeers": [],
+              "nodeRange": null,
+              "deprecated": null
             }
           ],
           "versions": [
+            {
+              "version": "11.0.3",
+              "publishedAt": "2026-12-07T12:05:50.332Z"
+            },
             {
               "version": "11.0.2",
               "publishedAt": "2026-12-03T12:57:43.767Z"
@@ -17106,6 +17132,39 @@
         }
       ],
       "events": [
+        {
+          "id": "5b0729e3a4f12b",
+          "kind": "minor",
+          "priority": "P2",
+          "version": "11.0.3",
+          "title": "Storybook v11.0.3 – ускорение dev‑сервера и улучшения документации",
+          "summary": "Новые патчи значительно ускоряют перезапуск dev‑сервера и улучшают работу с документацией, что повышает продуктивность команды.",
+          "publishedAt": "2026-12-07T12:06:13Z",
+          "source": "Storybook Releases",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.3"
+        },
+        {
+          "id": "1db6a368221e67",
+          "kind": "minor",
+          "priority": "P3",
+          "version": null,
+          "title": "Storybook QA Plan – тестовый триггер для workflow",
+          "summary": "Публикация содержит тестовый триггер для QA‑планов, полезен для тех, кто разрабатывает собственные тестовые пайплайны.",
+          "publishedAt": "2026-12-07T09:50:23Z",
+          "source": "Storybook Releases",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/qa-plan-try%2F11.0.2-from-11.0.0"
+        },
+        {
+          "id": "96ce535f3f4d12",
+          "kind": "minor",
+          "priority": "P3",
+          "version": "11.1",
+          "title": "Storybook QA Plan – тестовый триггер для workflow (вариант 11.1)",
+          "summary": "Аналогичен предыдущему, но для версии 11.1, полезен для тех, кто обновляется до 11.1.",
+          "publishedAt": "2026-12-07T09:11:49Z",
+          "source": "Storybook Releases",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/qa-plan-try%2F11.1"
+        },
         {
           "id": "388c2654a88e45",
           "kind": "minor",
