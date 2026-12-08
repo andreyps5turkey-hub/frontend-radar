@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T16:11:06.493Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T01:57:06.304Z",
   "timezone": "Europe/Moscow",
   "windowHours": 26,
   "sourcesChecked": 32,
@@ -11,70 +11,36 @@
     "failed": []
   },
   "status": "active",
-  "summary": "Сегодня в мире фронтенда обновились Next.js и Storybook. Ниже — самые важные релизы и что с ними делать.",
+  "summary": "В окне дня выпущена новая версия typescript-eslint v8.75.0 с улучшениями правил и исправлениями.",
   "items": [
     {
       "priority": "P2",
-      "title": "Next.js v16.5.1 – исправления и улучшения",
-      "source": "Next.js Releases",
-      "publishedAt": "2026-12-07T11:56:17Z",
-      "whyImportant": "Обновление содержит исправления ошибок и небольшие улучшения производительности, которые могут повысить стабильность вашего приложения.",
-      "audience": "Разработчики, использующие Next.js",
-      "nextStep": "Проверьте совместимость с текущей версией, обновите пакет и запустите тесты.",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
+      "title": "Обновление typescript-eslint до версии 8.75.0",
+      "source": "typescript-eslint Releases",
+      "publishedAt": "2026-12-07T17:04:03Z",
+      "whyImportant": "Включены новые предложения по удалению неиспользуемых типов и интерфейсов, а также исправлены проблемы с тестированием правил и сопоставлением имён файлов.",
+      "audience": "Разработчики, использующие eslint-plugin и typescript-estree",
+      "nextStep": "Обновите пакет typescript-eslint до версии 8.75.0 и проверьте конфигурацию eslint.",
+      "url": "https://github.com/typescript-eslint/typescript-eslint/releases/tag/v8.75.0",
       "tags": [
-        "Next.js",
-        "обновление",
-        "производительность"
+        "eslint",
+        "typescript",
+        "linter"
       ],
       "changeType": "minor",
       "technologies": [
-        "nextjs"
+        "typescript"
       ],
       "packages": [
         {
-          "name": "next",
-          "releasedVersion": "v16.5.1",
-          "affectedRange": null,
-          "fixedVersion": null
-        }
-      ],
-      "risk": "unknown",
-      "effort": "hours",
-      "actionItems": [
-        "Обновить пакет next до v16.5.1",
-        "Запустить тесты CI"
-      ],
-      "detailsConfidence": "source"
-    },
-    {
-      "priority": "P2",
-      "title": "Storybook v11.0.3 – ускорение dev‑сервера и улучшения документации",
-      "source": "Storybook Releases",
-      "publishedAt": "2026-12-07T12:06:13Z",
-      "whyImportant": "Новые патчи значительно ускоряют перезапуск dev‑сервера и улучшают работу с документацией, что повышает продуктивность команды.",
-      "audience": "Команды, использующие Storybook",
-      "nextStep": "Обновите Storybook до v11.0.3 и проверьте, что dev‑сервер запускается быстрее.",
-      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.3",
-      "tags": [
-        "Storybook",
-        "ускорение",
-        "документация"
-      ],
-      "changeType": "minor",
-      "technologies": [
-        "storybook"
-      ],
-      "packages": [
-        {
-          "name": "storybook",
-          "releasedVersion": "v11.0.3",
+          "name": "typescript-eslint",
+          "releasedVersion": "8.75.0",
           "affectedRange": null,
           "fixedVersion": null
         },
         {
-          "name": "@storybook/react",
-          "releasedVersion": "v11.0.3",
+          "name": "@typescript-eslint/parser",
+          "releasedVersion": "8.75.0",
           "affectedRange": null,
           "fixedVersion": null
         }
@@ -82,8 +48,9 @@
       "risk": "unknown",
       "effort": "hours",
       "actionItems": [
-        "Обновить пакеты storybook и @storybook/react до v11.0.3",
-        "Проверить работу dev‑сервера"
+        "Проверить совместимость с текущими правилами eslint",
+        "Обновить зависимость в package.json",
+        "Запустить тесты"
       ],
       "detailsConfidence": "source"
     }

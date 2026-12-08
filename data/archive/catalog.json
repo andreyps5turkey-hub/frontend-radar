@@ -1,7 +1,147 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-07T16:11:06.493Z",
+  "updatedAt": "2026-12-08T01:57:06.304Z",
   "issues": [
+    {
+      "schemaVersion": 2,
+      "date": "2026-12-08",
+      "generatedAt": "2026-12-08T01:57:06.304Z",
+      "timezone": "Europe/Moscow",
+      "windowHours": 26,
+      "sourcesChecked": 32,
+      "sourceHealth": {
+        "attempted": 32,
+        "succeeded": 32,
+        "failed": []
+      },
+      "status": "active",
+      "summary": "В окне дня выпущена новая версия typescript-eslint v8.75.0 с улучшениями правил и исправлениями.",
+      "items": [
+        {
+          "priority": "P2",
+          "title": "Обновление typescript-eslint до версии 8.75.0",
+          "source": "typescript-eslint Releases",
+          "publishedAt": "2026-12-07T17:04:03Z",
+          "whyImportant": "Включены новые предложения по удалению неиспользуемых типов и интерфейсов, а также исправлены проблемы с тестированием правил и сопоставлением имён файлов.",
+          "audience": "Разработчики, использующие eslint-plugin и typescript-estree",
+          "nextStep": "Обновите пакет typescript-eslint до версии 8.75.0 и проверьте конфигурацию eslint.",
+          "url": "https://github.com/typescript-eslint/typescript-eslint/releases/tag/v8.75.0",
+          "tags": [
+            "eslint",
+            "typescript",
+            "linter"
+          ],
+          "changeType": "minor",
+          "technologies": [
+            "typescript"
+          ],
+          "packages": [
+            {
+              "name": "typescript-eslint",
+              "releasedVersion": "8.75.0",
+              "affectedRange": null,
+              "fixedVersion": null
+            },
+            {
+              "name": "@typescript-eslint/parser",
+              "releasedVersion": "8.75.0",
+              "affectedRange": null,
+              "fixedVersion": null
+            }
+          ],
+          "risk": "unknown",
+          "effort": "hours",
+          "actionItems": [
+            "Проверить совместимость с текущими правилами eslint",
+            "Обновить зависимость в package.json",
+            "Запустить тесты"
+          ],
+          "detailsConfidence": "source"
+        }
+      ],
+      "readLater": [
+        {
+          "priority": "P3",
+          "title": "Storybook QA Plan – тестовый триггер для workflow",
+          "source": "Storybook Releases",
+          "publishedAt": "2026-12-07T09:50:23Z",
+          "whyImportant": "Публикация содержит тестовый триггер для QA‑планов, полезен для тех, кто разрабатывает собственные тестовые пайплайны.",
+          "audience": "Разработчики, работающие с CI/CD",
+          "nextStep": "Изучите пример и примените в своих пайплайнах.",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/qa-plan-try%2F11.0.2-from-11.0.0",
+          "tags": [
+            "Storybook",
+            "QA",
+            "CI"
+          ],
+          "changeType": "minor",
+          "technologies": [
+            "storybook"
+          ],
+          "packages": [
+            {
+              "name": "storybook",
+              "releasedVersion": null,
+              "affectedRange": null,
+              "fixedVersion": null
+            },
+            {
+              "name": "@storybook/react",
+              "releasedVersion": null,
+              "affectedRange": null,
+              "fixedVersion": null
+            }
+          ],
+          "risk": "unknown",
+          "effort": "minutes",
+          "actionItems": [
+            "Прочитать описание триггера",
+            "Проверить его в тестовой среде"
+          ],
+          "detailsConfidence": "source"
+        },
+        {
+          "priority": "P3",
+          "title": "Storybook QA Plan – тестовый триггер для workflow (вариант 11.1)",
+          "source": "Storybook Releases",
+          "publishedAt": "2026-12-07T09:11:49Z",
+          "whyImportant": "Аналогичен предыдущему, но для версии 11.1, полезен для тех, кто обновляется до 11.1.",
+          "audience": "Разработчики, работающие с CI/CD",
+          "nextStep": "Сравнить изменения с предыдущей версией и применить в пайплайне.",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/qa-plan-try%2F11.1",
+          "tags": [
+            "Storybook",
+            "QA",
+            "CI"
+          ],
+          "changeType": "minor",
+          "technologies": [
+            "storybook"
+          ],
+          "packages": [
+            {
+              "name": "storybook",
+              "releasedVersion": null,
+              "affectedRange": null,
+              "fixedVersion": null
+            },
+            {
+              "name": "@storybook/react",
+              "releasedVersion": null,
+              "affectedRange": null,
+              "fixedVersion": null
+            }
+          ],
+          "risk": "unknown",
+          "effort": "minutes",
+          "actionItems": [
+            "Сравнить diff с 11.0.2",
+            "Внедрить в CI"
+          ],
+          "detailsConfidence": "source"
+        }
+      ]
+    },
     {
       "schemaVersion": 2,
       "date": "2026-12-07",
