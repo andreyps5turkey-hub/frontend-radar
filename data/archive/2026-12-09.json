@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T18:55:12.382Z",
+  "timezone": "Europe/Moscow",
+  "windowHours": 26,
+  "sourcesChecked": 32,
+  "sourceHealth": {
+    "attempted": 32,
+    "succeeded": 32,
+    "failed": []
+  },
+  "status": "active",
+  "summary": "Сегодня в окне релизов Node.js выпущены три LTS‑версии с критическими исправлениями безопасности. Обновления включают патчи для http2, TLS и криптографии, которые могут быть удалённо эксплуатируемыми. Установите последние версии, чтобы защитить ваши сервисы.",
+  "items": [
+    {
+      "priority": "P0",
+      "title": "Node.js v26.15.0 «Lithium» – критический патч безопасности",
+      "source": "Node.js Releases",
+      "publishedAt": "2026-12-09T08:56:45Z",
+      "whyImportant": "Исправлены несколько CVE, включая уязвимости в http2 и TLS, которые позволяют удалённому исполнению кода.",
+      "audience": "Разработчики и DevOps, использующие Node.js",
+      "nextStep": "Обновить до v26.15.0 и проверить совместимость приложений.",
+      "url": "https://github.com/nodejs/node/releases/tag/v26.15.0",
+      "tags": [
+        "Node.js",
+        "LTS",
+        "security"
+      ],
+      "changeType": "security",
+      "technologies": [
+        "platform"
+      ],
+      "packages": [],
+      "risk": "unknown",
+      "effort": "hours",
+      "actionItems": [
+        "Проверить наличие зависимостей, требующих обновления",
+        "Запустить тесты после обновления",
+        "Проверить логи на наличие ошибок"
+      ],
+      "detailsConfidence": "source"
+    },
+    {
+      "priority": "P0",
+      "title": "Node.js v24.24.0 «Krypton» – критический патч безопасности",
+      "source": "Node.js Releases",
+      "publishedAt": "2026-12-09T08:56:39Z",
+      "whyImportant": "Патчи для http2, TLS и криптографии устраняют уязвимости, позволяющие удалённому исполнению кода.",
+      "audience": "Разработчики и DevOps, использующие Node.js",
+      "nextStep": "Обновить до v24.24.0 и проверить совместимость приложений.",
+      "url": "https://github.com/nodejs/node/releases/tag/v24.24.0",
+      "tags": [
+        "Node.js",
+        "LTS",
+        "security"
+      ],
+      "changeType": "security",
+      "technologies": [
+        "platform"
+      ],
+      "packages": [],
+      "risk": "unknown",
+      "effort": "hours",
+      "actionItems": [
+        "Проверить наличие зависимостей, требующих обновления",
+        "Запустить тесты после обновления",
+        "Проверить логи на наличие ошибок"
+      ],
+      "detailsConfidence": "source"
+    }
+  ],
+  "readLater": [
+    {
+      "priority": "P1",
+      "title": "Node.js v22.24.0 «Jod» – критический патч безопасности",
+      "source": "Node.js Releases",
+      "publishedAt": "2026-12-09T08:56:33Z",
+      "whyImportant": "Патчи для http2, TLS и криптографии устраняют уязвимости, позволяющие удалённому исполнению кода.",
+      "audience": "Разработчики и DevOps, использующие Node.js",
+      "nextStep": "Обновить до v22.24.0 и проверить совместимость приложений.",
+      "url": "https://github.com/nodejs/node/releases/tag/v22.24.0",
+      "tags": [
+        "Node.js",
+        "LTS",
+        "security"
+      ],
+      "changeType": "security",
+      "technologies": [
+        "platform"
+      ],
+      "packages": [],
+      "risk": "unknown",
+      "effort": "minutes",
+      "actionItems": [
+        "Проверить наличие зависимостей, требующих обновления",
+        "Запустить тесты после обновления",
+        "Проверить логи на наличие ошибок"
+      ],
+      "detailsConfidence": "source"
+    },
+    {
+      "priority": "P3",
+      "title": "Vite Releases: выпуск v8.4.2",
+      "source": "Vite Releases",
+      "publishedAt": "2026-12-08T07:59:37Z",
+      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+      "audience": "Команды, использующие инструменты из экосистемы Vite Releases.",
+      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
+      "tags": [
+        "vite",
+        "обновление"
+      ],
+      "changeType": "major",
+      "technologies": [
+        "vite"
+      ],
+      "packages": [
+        {
+          "name": "vite",
+          "releasedVersion": "v8.4.2",
+          "affectedRange": null,
+          "fixedVersion": null
+        },
+        {
+          "name": "@vitejs/plugin-legacy",
+          "releasedVersion": null,
+          "affectedRange": null,
+          "fixedVersion": null
+        }
+      ],
+      "risk": "low",
+      "effort": "minutes",
+      "actionItems": [
+        "Проверить список изменений в первоисточнике.",
+        "Протестировать обновление в отдельной ветке."
+      ],
+      "detailsConfidence": "inferred"
+    }
+  ]
+}

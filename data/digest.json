@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T01:57:06.304Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T18:55:12.382Z",
   "timezone": "Europe/Moscow",
   "windowHours": 26,
   "sourcesChecked": 32,
@@ -11,130 +11,132 @@
     "failed": []
   },
   "status": "active",
-  "summary": "В окне дня выпущена новая версия typescript-eslint v8.75.0 с улучшениями правил и исправлениями.",
+  "summary": "Сегодня в окне релизов Node.js выпущены три LTS‑версии с критическими исправлениями безопасности. Обновления включают патчи для http2, TLS и криптографии, которые могут быть удалённо эксплуатируемыми. Установите последние версии, чтобы защитить ваши сервисы.",
   "items": [
     {
-      "priority": "P2",
-      "title": "Обновление typescript-eslint до версии 8.75.0",
-      "source": "typescript-eslint Releases",
-      "publishedAt": "2026-12-07T17:04:03Z",
-      "whyImportant": "Включены новые предложения по удалению неиспользуемых типов и интерфейсов, а также исправлены проблемы с тестированием правил и сопоставлением имён файлов.",
-      "audience": "Разработчики, использующие eslint-plugin и typescript-estree",
-      "nextStep": "Обновите пакет typescript-eslint до версии 8.75.0 и проверьте конфигурацию eslint.",
-      "url": "https://github.com/typescript-eslint/typescript-eslint/releases/tag/v8.75.0",
+      "priority": "P0",
+      "title": "Node.js v26.15.0 «Lithium» – критический патч безопасности",
+      "source": "Node.js Releases",
+      "publishedAt": "2026-12-09T08:56:45Z",
+      "whyImportant": "Исправлены несколько CVE, включая уязвимости в http2 и TLS, которые позволяют удалённому исполнению кода.",
+      "audience": "Разработчики и DevOps, использующие Node.js",
+      "nextStep": "Обновить до v26.15.0 и проверить совместимость приложений.",
+      "url": "https://github.com/nodejs/node/releases/tag/v26.15.0",
       "tags": [
-        "eslint",
-        "typescript",
-        "linter"
+        "Node.js",
+        "LTS",
+        "security"
       ],
-      "changeType": "minor",
+      "changeType": "security",
       "technologies": [
-        "typescript"
+        "platform"
       ],
-      "packages": [
-        {
-          "name": "typescript-eslint",
-          "releasedVersion": "8.75.0",
-          "affectedRange": null,
-          "fixedVersion": null
-        },
-        {
-          "name": "@typescript-eslint/parser",
-          "releasedVersion": "8.75.0",
-          "affectedRange": null,
-          "fixedVersion": null
-        }
-      ],
+      "packages": [],
       "risk": "unknown",
       "effort": "hours",
       "actionItems": [
-        "Проверить совместимость с текущими правилами eslint",
-        "Обновить зависимость в package.json",
-        "Запустить тесты"
+        "Проверить наличие зависимостей, требующих обновления",
+        "Запустить тесты после обновления",
+        "Проверить логи на наличие ошибок"
+      ],
+      "detailsConfidence": "source"
+    },
+    {
+      "priority": "P0",
+      "title": "Node.js v24.24.0 «Krypton» – критический патч безопасности",
+      "source": "Node.js Releases",
+      "publishedAt": "2026-12-09T08:56:39Z",
+      "whyImportant": "Патчи для http2, TLS и криптографии устраняют уязвимости, позволяющие удалённому исполнению кода.",
+      "audience": "Разработчики и DevOps, использующие Node.js",
+      "nextStep": "Обновить до v24.24.0 и проверить совместимость приложений.",
+      "url": "https://github.com/nodejs/node/releases/tag/v24.24.0",
+      "tags": [
+        "Node.js",
+        "LTS",
+        "security"
+      ],
+      "changeType": "security",
+      "technologies": [
+        "platform"
+      ],
+      "packages": [],
+      "risk": "unknown",
+      "effort": "hours",
+      "actionItems": [
+        "Проверить наличие зависимостей, требующих обновления",
+        "Запустить тесты после обновления",
+        "Проверить логи на наличие ошибок"
       ],
       "detailsConfidence": "source"
     }
   ],
   "readLater": [
     {
-      "priority": "P3",
-      "title": "Storybook QA Plan – тестовый триггер для workflow",
-      "source": "Storybook Releases",
-      "publishedAt": "2026-12-07T09:50:23Z",
-      "whyImportant": "Публикация содержит тестовый триггер для QA‑планов, полезен для тех, кто разрабатывает собственные тестовые пайплайны.",
-      "audience": "Разработчики, работающие с CI/CD",
-      "nextStep": "Изучите пример и примените в своих пайплайнах.",
-      "url": "https://github.com/storybookjs/storybook/releases/tag/qa-plan-try%2F11.0.2-from-11.0.0",
+      "priority": "P1",
+      "title": "Node.js v22.24.0 «Jod» – критический патч безопасности",
+      "source": "Node.js Releases",
+      "publishedAt": "2026-12-09T08:56:33Z",
+      "whyImportant": "Патчи для http2, TLS и криптографии устраняют уязвимости, позволяющие удалённому исполнению кода.",
+      "audience": "Разработчики и DevOps, использующие Node.js",
+      "nextStep": "Обновить до v22.24.0 и проверить совместимость приложений.",
+      "url": "https://github.com/nodejs/node/releases/tag/v22.24.0",
       "tags": [
-        "Storybook",
-        "QA",
-        "CI"
+        "Node.js",
+        "LTS",
+        "security"
       ],
-      "changeType": "minor",
+      "changeType": "security",
       "technologies": [
-        "storybook"
+        "platform"
       ],
-      "packages": [
-        {
-          "name": "storybook",
-          "releasedVersion": null,
-          "affectedRange": null,
-          "fixedVersion": null
-        },
-        {
-          "name": "@storybook/react",
-          "releasedVersion": null,
-          "affectedRange": null,
-          "fixedVersion": null
-        }
-      ],
+      "packages": [],
       "risk": "unknown",
       "effort": "minutes",
       "actionItems": [
-        "Прочитать описание триггера",
-        "Проверить его в тестовой среде"
+        "Проверить наличие зависимостей, требующих обновления",
+        "Запустить тесты после обновления",
+        "Проверить логи на наличие ошибок"
       ],
       "detailsConfidence": "source"
     },
     {
       "priority": "P3",
-      "title": "Storybook QA Plan – тестовый триггер для workflow (вариант 11.1)",
-      "source": "Storybook Releases",
-      "publishedAt": "2026-12-07T09:11:49Z",
-      "whyImportant": "Аналогичен предыдущему, но для версии 11.1, полезен для тех, кто обновляется до 11.1.",
-      "audience": "Разработчики, работающие с CI/CD",
-      "nextStep": "Сравнить изменения с предыдущей версией и применить в пайплайне.",
-      "url": "https://github.com/storybookjs/storybook/releases/tag/qa-plan-try%2F11.1",
+      "title": "Vite Releases: выпуск v8.4.2",
+      "source": "Vite Releases",
+      "publishedAt": "2026-12-08T07:59:37Z",
+      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+      "audience": "Команды, использующие инструменты из экосистемы Vite Releases.",
+      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
       "tags": [
-        "Storybook",
-        "QA",
-        "CI"
+        "vite",
+        "обновление"
       ],
-      "changeType": "minor",
+      "changeType": "major",
       "technologies": [
-        "storybook"
+        "vite"
       ],
       "packages": [
         {
-          "name": "storybook",
-          "releasedVersion": null,
+          "name": "vite",
+          "releasedVersion": "v8.4.2",
           "affectedRange": null,
           "fixedVersion": null
         },
         {
-          "name": "@storybook/react",
+          "name": "@vitejs/plugin-legacy",
           "releasedVersion": null,
           "affectedRange": null,
           "fixedVersion": null
         }
       ],
-      "risk": "unknown",
+      "risk": "low",
       "effort": "minutes",
       "actionItems": [
-        "Сравнить diff с 11.0.2",
-        "Внедрить в CI"
+        "Проверить список изменений в первоисточнике.",
+        "Протестировать обновление в отдельной ветке."
       ],
-      "detailsConfidence": "source"
+      "detailsConfidence": "inferred"
     }
   ]
 }

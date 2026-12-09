@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T01:57:15.448Z",
+  "generatedAt": "2026-12-09T18:55:19.277Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -5792,15 +5792,15 @@
       "packageNames": [
         "vite"
       ],
-      "latestVersion": "8.4.1",
-      "latestPublishedAt": "2026-12-02T03:26:07.850Z",
+      "latestVersion": "8.4.2",
+      "latestPublishedAt": "2026-12-08T08:02:45.290Z",
       "npmUrl": "https://www.npmjs.com/package/vite",
       "repositoryUrl": "https://github.com/vitejs/vite",
       "packages": [
         {
           "name": "vite",
-          "latestVersion": "8.4.1",
-          "latestPublishedAt": "2026-12-02T03:26:07.850Z",
+          "latestVersion": "8.4.2",
+          "latestPublishedAt": "2026-12-08T08:02:45.290Z",
           "npmUrl": "https://www.npmjs.com/package/vite",
           "compatibility": [
             {
@@ -5822,9 +5822,9 @@
               "deprecated": null
             },
             {
-              "range": ">=7.0.0 <=8.4.1",
+              "range": ">=7.0.0 <=8.4.2",
               "minVersion": "7.0.0",
-              "maxVersion": "8.4.1",
+              "maxVersion": "8.4.2",
               "peerDependencies": {},
               "optionalPeers": [],
               "nodeRange": "^20.19.0 || >=22.12.0",
@@ -5832,6 +5832,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "8.4.2",
+              "publishedAt": "2026-12-08T08:02:45.290Z"
+            },
             {
               "version": "8.4.1",
               "publishedAt": "2026-12-02T03:26:07.850Z"
@@ -7593,6 +7597,17 @@
       ],
       "events": [
         {
+          "id": "27278bc47ba303",
+          "kind": "major",
+          "priority": "P3",
+          "version": "8.4.2",
+          "title": "Vite Releases: выпуск v8.4.2",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-08T07:59:37Z",
+          "source": "Vite Releases",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2"
+        },
+        {
           "id": "f2e46e92333c4c",
           "kind": "major",
           "priority": "P2",
@@ -7910,17 +7925,6 @@
           "publishedAt": "2026-08-06T13:44:50Z",
           "source": "Vite Releases",
           "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.3"
-        },
-        {
-          "id": "91527ee1eafc31",
-          "kind": "minor",
-          "priority": "P3",
-          "version": "8.2.1",
-          "title": "Vite Releases: выпуск v8.2.1",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "publishedAt": "2026-08-06T13:44:35Z",
-          "source": "Vite Releases",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.2.1"
         }
       ]
     },
@@ -10432,15 +10436,15 @@
       "packageNames": [
         "@tanstack/react-query"
       ],
-      "latestVersion": "5.108.6",
-      "latestPublishedAt": "2026-12-06T10:27:50.033Z",
+      "latestVersion": "5.108.7",
+      "latestPublishedAt": "2026-12-08T08:32:09.611Z",
       "npmUrl": "https://www.npmjs.com/package/@tanstack/react-query",
       "repositoryUrl": "https://github.com/TanStack/query",
       "packages": [
         {
           "name": "@tanstack/react-query",
-          "latestVersion": "5.108.6",
-          "latestPublishedAt": "2026-12-06T10:27:50.033Z",
+          "latestVersion": "5.108.7",
+          "latestPublishedAt": "2026-12-08T08:32:09.611Z",
           "npmUrl": "https://www.npmjs.com/package/@tanstack/react-query",
           "compatibility": [
             {
@@ -10497,9 +10501,9 @@
               "deprecated": null
             },
             {
-              "range": ">=5.52.1 <=5.108.6",
+              "range": ">=5.52.1 <=5.108.7",
               "minVersion": "5.52.1",
-              "maxVersion": "5.108.6",
+              "maxVersion": "5.108.7",
               "peerDependencies": {
                 "react": "^18 || ^19"
               },
@@ -10509,6 +10513,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "5.108.7",
+              "publishedAt": "2026-12-08T08:32:09.611Z"
+            },
             {
               "version": "5.108.6",
               "publishedAt": "2026-12-06T10:27:50.033Z"
