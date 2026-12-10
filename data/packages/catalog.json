@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T02:57:42.222Z",
+  "generatedAt": "2026-12-10T22:38:24.503Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -7597,6 +7597,17 @@
       ],
       "events": [
         {
+          "id": "687b83e9dd844d",
+          "kind": "major",
+          "priority": "P2",
+          "version": "8.2.5",
+          "title": "Vite plugin‑legacy 8.2.5 – обновление зависимостей и улучшения производительности",
+          "summary": "Обновлены все не‑мажорные зависимости, что повышает стабильность сборки и снижает риск уязвимостей.",
+          "publishedAt": "2026-12-10T10:31:33Z",
+          "source": "Vite Releases",
+          "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.5"
+        },
+        {
           "id": "27278bc47ba303",
           "kind": "major",
           "priority": "P3",
@@ -7914,17 +7925,6 @@
           "publishedAt": "2026-08-20T04:08:13Z",
           "source": "Vite Releases",
           "url": "https://github.com/vitejs/vite/releases/tag/v8.2.2"
-        },
-        {
-          "id": "9f5fd8db21c416",
-          "kind": "patch",
-          "priority": "P3",
-          "version": null,
-          "title": "plugin-legacy@8.2.3 – обновление плагина Vite",
-          "summary": "Плагин обеспечивает совместимость старых проектов с новыми версиями Vite.",
-          "publishedAt": "2026-08-06T13:44:50Z",
-          "source": "Vite Releases",
-          "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.3"
         }
       ]
     },
@@ -12534,15 +12534,15 @@
         "storybook",
         "@storybook/react"
       ],
-      "latestVersion": "11.0.3",
-      "latestPublishedAt": "2026-12-07T12:12:10.101Z",
+      "latestVersion": "11.0.4",
+      "latestPublishedAt": "2026-12-10T14:19:41.465Z",
       "npmUrl": "https://www.npmjs.com/package/storybook",
       "repositoryUrl": "https://github.com/storybookjs/storybook",
       "packages": [
         {
           "name": "storybook",
-          "latestVersion": "11.0.3",
-          "latestPublishedAt": "2026-12-07T12:12:10.101Z",
+          "latestVersion": "11.0.4",
+          "latestPublishedAt": "2026-12-10T14:19:41.465Z",
           "npmUrl": "https://www.npmjs.com/package/storybook",
           "compatibility": [
             {
@@ -12555,9 +12555,9 @@
               "deprecated": null
             },
             {
-              "range": ">=8.4.0 <=11.0.3",
+              "range": ">=8.4.0 <=11.0.4",
               "minVersion": "8.4.0",
-              "maxVersion": "11.0.3",
+              "maxVersion": "11.0.4",
               "peerDependencies": {
                 "prettier": "^2 || ^3"
               },
@@ -12569,6 +12569,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "11.0.4",
+              "publishedAt": "2026-12-10T14:19:41.465Z"
+            },
             {
               "version": "11.0.3",
               "publishedAt": "2026-12-07T12:12:10.101Z"
@@ -13373,8 +13377,8 @@
         },
         {
           "name": "@storybook/react",
-          "latestVersion": "11.0.3",
-          "latestPublishedAt": "2026-12-07T12:05:50.332Z",
+          "latestVersion": "11.0.4",
+          "latestPublishedAt": "2026-12-10T14:14:45.931Z",
           "npmUrl": "https://www.npmjs.com/package/@storybook/react",
           "compatibility": [
             {
@@ -16230,9 +16234,27 @@
               "optionalPeers": [],
               "nodeRange": null,
               "deprecated": null
+            },
+            {
+              "range": "11.0.4",
+              "minVersion": "11.0.4",
+              "maxVersion": "11.0.4",
+              "peerDependencies": {
+                "react": "^18.0.0 || ^19.0.0",
+                "react-dom": "^18.0.0 || ^19.0.0",
+                "storybook": "^11.0.4",
+                "typescript": "^5.9.0 || ^6.0.0 || ^7.0.0"
+              },
+              "optionalPeers": [],
+              "nodeRange": null,
+              "deprecated": null
             }
           ],
           "versions": [
+            {
+              "version": "11.0.4",
+              "publishedAt": "2026-12-10T14:14:45.931Z"
+            },
             {
               "version": "11.0.3",
               "publishedAt": "2026-12-07T12:05:50.332Z"
@@ -17166,6 +17188,17 @@
         }
       ],
       "events": [
+        {
+          "id": "f1823b5cb5d147",
+          "kind": "minor",
+          "priority": "P3",
+          "version": "11.0.4",
+          "title": "Storybook 11.0.4 – патч с исправлениями багов и улучшениями в тестах",
+          "summary": "Выполнено исправление багов в тестах и улучшения в работе с CSS‑переходами, что повышает надёжность тестов.",
+          "publishedAt": "2026-12-10T14:12:06Z",
+          "source": "Storybook Releases",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.4"
+        },
         {
           "id": "5b0729e3a4f12b",
           "kind": "minor",
