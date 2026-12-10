@@ -1,7 +1,137 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T18:55:12.382Z",
+  "updatedAt": "2026-12-10T02:57:28.622Z",
   "issues": [
+    {
+      "schemaVersion": 2,
+      "date": "2026-12-10",
+      "generatedAt": "2026-12-10T02:57:28.622Z",
+      "timezone": "Europe/Moscow",
+      "windowHours": 26,
+      "sourcesChecked": 32,
+      "sourceHealth": {
+        "attempted": 32,
+        "succeeded": 32,
+        "failed": []
+      },
+      "status": "active",
+      "summary": "Сегодня в окне публикаций появилось обновление React Router версии 8.5.4, которое содержит исправления и улучшения. В остальном ничего существенного не произошло.",
+      "items": [
+        {
+          "priority": "P1",
+          "title": "React Router v8.5.4 – обновление",
+          "source": "React Router Releases",
+          "publishedAt": "2026-12-09T19:23:43Z",
+          "whyImportant": "Выпущена новая версия с исправлениями и улучшениями, которые могут повлиять на стабильность и совместимость вашего приложения.",
+          "audience": "Разработчики, использующие React Router",
+          "nextStep": "Проверьте совместимость вашего проекта с новой версией и обновите зависимости.",
+          "url": "https://github.com/remix-run/react-router/releases/tag/react-router%408.5.4",
+          "tags": [
+            "React",
+            "Router"
+          ],
+          "changeType": "minor",
+          "technologies": [
+            "router",
+            "react"
+          ],
+          "packages": [
+            {
+              "name": "react-router",
+              "releasedVersion": null,
+              "affectedRange": null,
+              "fixedVersion": null
+            },
+            {
+              "name": "react-router-dom",
+              "releasedVersion": null,
+              "affectedRange": null,
+              "fixedVersion": null
+            }
+          ],
+          "risk": "unknown",
+          "effort": "days",
+          "actionItems": [
+            "Проверить совместимость проекта с v8.5.4",
+            "Обновить зависимости до новой версии",
+            "Тестировать маршрутизацию после обновления"
+          ],
+          "detailsConfidence": "source"
+        }
+      ],
+      "readLater": [
+        {
+          "priority": "P3",
+          "title": "Создание проекта с React Router v8.5.4",
+          "source": "React Router Releases",
+          "publishedAt": "2026-12-09T19:21:57Z",
+          "whyImportant": "Новый шаблон позволяет быстро начать работу с последней версией React Router.",
+          "audience": "Начинающие и опытные разработчики",
+          "nextStep": "Скопировать шаблон и настроить проект.",
+          "url": "https://github.com/remix-run/react-router/releases/tag/create-react-router%408.5.4",
+          "tags": [
+            "React",
+            "Router",
+            "Шаблон"
+          ],
+          "changeType": "minor",
+          "technologies": [
+            "router",
+            "react"
+          ],
+          "packages": [
+            {
+              "name": "react-router",
+              "releasedVersion": null,
+              "affectedRange": null,
+              "fixedVersion": null
+            },
+            {
+              "name": "react-router-dom",
+              "releasedVersion": null,
+              "affectedRange": null,
+              "fixedVersion": null
+            }
+          ],
+          "risk": "unknown",
+          "effort": "minutes",
+          "actionItems": [
+            "Скопировать шаблон проекта",
+            "Настроить зависимости",
+            "Запустить пример"
+          ],
+          "detailsConfidence": "source"
+        },
+        {
+          "priority": "P3",
+          "title": "Node.js v22.24.0 «Jod» – критический патч безопасности",
+          "source": "Node.js Releases",
+          "publishedAt": "2026-12-09T08:56:33Z",
+          "whyImportant": "Патчи для http2, TLS и криптографии устраняют уязвимости, позволяющие удалённому исполнению кода.",
+          "audience": "Разработчики и DevOps, использующие Node.js",
+          "nextStep": "Обновить до v22.24.0 и проверить совместимость приложений.",
+          "url": "https://github.com/nodejs/node/releases/tag/v22.24.0",
+          "tags": [
+            "Node.js",
+            "LTS",
+            "security"
+          ],
+          "changeType": "security",
+          "technologies": [
+            "platform"
+          ],
+          "packages": [],
+          "risk": "unknown",
+          "effort": "minutes",
+          "actionItems": [
+            "Проверить наличие зависимостей, требующих обновления",
+            "Запустить тесты после обновления",
+            "Проверить логи на наличие ошибок"
+          ],
+          "detailsConfidence": "source"
+        }
+      ]
+    },
     {
       "schemaVersion": 2,
       "date": "2026-12-09",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T18:55:19.277Z",
+  "generatedAt": "2026-12-10T02:57:42.222Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -7936,15 +7936,15 @@
         "react-router",
         "react-router-dom"
       ],
-      "latestVersion": "8.5.3",
-      "latestPublishedAt": "2026-11-24T18:39:52.093Z",
+      "latestVersion": "8.5.4",
+      "latestPublishedAt": "2026-12-09T19:28:14.228Z",
       "npmUrl": "https://www.npmjs.com/package/react-router",
       "repositoryUrl": "https://github.com/remix-run/react-router",
       "packages": [
         {
           "name": "react-router",
-          "latestVersion": "8.5.3",
-          "latestPublishedAt": "2026-11-24T18:39:52.093Z",
+          "latestVersion": "8.5.4",
+          "latestPublishedAt": "2026-12-09T19:28:14.228Z",
           "npmUrl": "https://www.npmjs.com/package/react-router",
           "compatibility": [
             {
@@ -8006,9 +8006,9 @@
               "deprecated": null
             },
             {
-              "range": ">=8.0.0 <=8.5.3",
+              "range": ">=8.0.0 <=8.5.4",
               "minVersion": "8.0.0",
-              "maxVersion": "8.5.3",
+              "maxVersion": "8.5.4",
               "peerDependencies": {
                 "react": ">=19.2.7",
                 "react-dom": ">=19.2.7"
@@ -8021,6 +8021,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "8.5.4",
+              "publishedAt": "2026-12-09T19:28:14.228Z"
+            },
             {
               "version": "8.5.3",
               "publishedAt": "2026-11-24T18:39:52.093Z"
@@ -9797,6 +9801,28 @@
         }
       ],
       "events": [
+        {
+          "id": "6c00d637685c72",
+          "kind": "minor",
+          "priority": "P1",
+          "version": "8.5.4",
+          "title": "React Router v8.5.4 – обновление",
+          "summary": "Выпущена новая версия с исправлениями и улучшениями, которые могут повлиять на стабильность и совместимость вашего приложения.",
+          "publishedAt": "2026-12-09T19:23:43Z",
+          "source": "React Router Releases",
+          "url": "https://github.com/remix-run/react-router/releases/tag/react-router%408.5.4"
+        },
+        {
+          "id": "6dbac13b8828ff",
+          "kind": "minor",
+          "priority": "P3",
+          "version": "8.5.4",
+          "title": "Создание проекта с React Router v8.5.4",
+          "summary": "Новый шаблон позволяет быстро начать работу с последней версией React Router.",
+          "publishedAt": "2026-12-09T19:21:57Z",
+          "source": "React Router Releases",
+          "url": "https://github.com/remix-run/react-router/releases/tag/create-react-router%408.5.4"
+        },
         {
           "id": "c197064b09b326",
           "kind": "minor",
