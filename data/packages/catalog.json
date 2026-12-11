@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:38:24.503Z",
+  "generatedAt": "2026-12-11T21:21:51.585Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -12534,15 +12534,15 @@
         "storybook",
         "@storybook/react"
       ],
-      "latestVersion": "11.0.4",
-      "latestPublishedAt": "2026-12-10T14:19:41.465Z",
+      "latestVersion": "11.0.5",
+      "latestPublishedAt": "2026-12-11T10:44:51.687Z",
       "npmUrl": "https://www.npmjs.com/package/storybook",
       "repositoryUrl": "https://github.com/storybookjs/storybook",
       "packages": [
         {
           "name": "storybook",
-          "latestVersion": "11.0.4",
-          "latestPublishedAt": "2026-12-10T14:19:41.465Z",
+          "latestVersion": "11.0.5",
+          "latestPublishedAt": "2026-12-11T10:44:51.687Z",
           "npmUrl": "https://www.npmjs.com/package/storybook",
           "compatibility": [
             {
@@ -12555,9 +12555,9 @@
               "deprecated": null
             },
             {
-              "range": ">=8.4.0 <=11.0.4",
+              "range": ">=8.4.0 <=11.0.5",
               "minVersion": "8.4.0",
-              "maxVersion": "11.0.4",
+              "maxVersion": "11.0.5",
               "peerDependencies": {
                 "prettier": "^2 || ^3"
               },
@@ -12569,6 +12569,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "11.0.5",
+              "publishedAt": "2026-12-11T10:44:51.687Z"
+            },
             {
               "version": "11.0.4",
               "publishedAt": "2026-12-10T14:19:41.465Z"
@@ -13377,8 +13381,8 @@
         },
         {
           "name": "@storybook/react",
-          "latestVersion": "11.0.4",
-          "latestPublishedAt": "2026-12-10T14:14:45.931Z",
+          "latestVersion": "11.0.5",
+          "latestPublishedAt": "2026-12-11T10:39:37.618Z",
           "npmUrl": "https://www.npmjs.com/package/@storybook/react",
           "compatibility": [
             {
@@ -16248,9 +16252,27 @@
               "optionalPeers": [],
               "nodeRange": null,
               "deprecated": null
+            },
+            {
+              "range": "11.0.5",
+              "minVersion": "11.0.5",
+              "maxVersion": "11.0.5",
+              "peerDependencies": {
+                "react": "^18.0.0 || ^19.0.0",
+                "react-dom": "^18.0.0 || ^19.0.0",
+                "storybook": "^11.0.5",
+                "typescript": "^5.9.0 || ^6.0.0 || ^7.0.0"
+              },
+              "optionalPeers": [],
+              "nodeRange": null,
+              "deprecated": null
             }
           ],
           "versions": [
+            {
+              "version": "11.0.5",
+              "publishedAt": "2026-12-11T10:39:37.618Z"
+            },
             {
               "version": "11.0.4",
               "publishedAt": "2026-12-10T14:14:45.931Z"
@@ -17189,6 +17211,17 @@
       ],
       "events": [
         {
+          "id": "e7460f509b896b",
+          "kind": "major",
+          "priority": "P2",
+          "version": "11.0.5",
+          "title": "Storybook v11.0.5 – автоматическое обновление параметра viewport.defaultViewport",
+          "summary": "Добавлена автоматическая миграция удалённого параметра, что избавит от ручного исправления конфигураций.",
+          "publishedAt": "2026-12-11T14:54:25Z",
+          "source": "Storybook Releases",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.5"
+        },
+        {
           "id": "f1823b5cb5d147",
           "kind": "minor",
           "priority": "P3",
@@ -17439,15 +17472,15 @@
       "packageNames": [
         "eslint"
       ],
-      "latestVersion": "10.16.0",
-      "latestPublishedAt": "2026-11-27T16:23:21.440Z",
+      "latestVersion": "10.17.0",
+      "latestPublishedAt": "2026-12-11T19:40:36.107Z",
       "npmUrl": "https://www.npmjs.com/package/eslint",
       "repositoryUrl": "https://github.com/eslint/eslint",
       "packages": [
         {
           "name": "eslint",
-          "latestVersion": "10.16.0",
-          "latestPublishedAt": "2026-11-27T16:23:21.440Z",
+          "latestVersion": "10.17.0",
+          "latestPublishedAt": "2026-12-11T19:40:36.107Z",
           "npmUrl": "https://www.npmjs.com/package/eslint",
           "compatibility": [
             {
@@ -17478,9 +17511,9 @@
               "deprecated": "This version is no longer supported. Please see https://eslint.org/version-support for other options."
             },
             {
-              "range": ">=10.0.0 <=10.16.0",
+              "range": ">=10.0.0 <=10.17.0",
               "minVersion": "10.0.0",
-              "maxVersion": "10.16.0",
+              "maxVersion": "10.17.0",
               "peerDependencies": {},
               "optionalPeers": [],
               "nodeRange": "^20.19.0 || ^22.13.0 || >=24",
@@ -17488,6 +17521,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "10.17.0",
+              "publishedAt": "2026-12-11T19:40:36.107Z"
+            },
             {
               "version": "10.16.0",
               "publishedAt": "2026-11-27T16:23:21.440Z"
@@ -18185,6 +18222,17 @@
       ],
       "advisories": [],
       "events": [
+        {
+          "id": "6871c1a41001df",
+          "kind": "minor",
+          "priority": "P2",
+          "version": "10.17.0",
+          "title": "ESLint v10.17.0 – улучшения автокоррекции и поддержка символов Астраль",
+          "summary": "Новые правила и исправления повышают надёжность автокоррекции и расширяют поддержку Unicode.",
+          "publishedAt": "2026-12-11T19:36:35Z",
+          "source": "ESLint Releases",
+          "url": "https://github.com/eslint/eslint/releases/tag/v10.17.0"
+        },
         {
           "id": "a6481d332c49b2",
           "kind": "minor",

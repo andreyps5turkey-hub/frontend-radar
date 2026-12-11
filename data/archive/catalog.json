@@ -1,7 +1,169 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-10T22:38:16.458Z",
+  "updatedAt": "2026-12-11T21:21:39.661Z",
   "issues": [
+    {
+      "schemaVersion": 2,
+      "date": "2026-12-12",
+      "generatedAt": "2026-12-11T21:21:39.661Z",
+      "timezone": "Europe/Moscow",
+      "windowHours": 26,
+      "sourcesChecked": 32,
+      "sourceHealth": {
+        "attempted": 32,
+        "succeeded": 32,
+        "failed": []
+      },
+      "status": "active",
+      "summary": "В окне дня опубликованы обновления Storybook и ESLint. Ниже детали.",
+      "items": [
+        {
+          "priority": "P2",
+          "title": "Storybook v11.0.5 – автоматическое обновление параметра viewport.defaultViewport",
+          "source": "Storybook Releases",
+          "publishedAt": "2026-12-11T14:54:25Z",
+          "whyImportant": "Добавлена автоматическая миграция удалённого параметра, что избавит от ручного исправления конфигураций.",
+          "audience": "Разработчики, использующие Storybook",
+          "nextStep": "Проверьте, что ваш проект корректно мигрирует и обновите Storybook до версии 11.0.5.",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.5",
+          "tags": [
+            "Storybook",
+            "CLI",
+            "автоматическая миграция"
+          ],
+          "changeType": "breaking",
+          "technologies": [
+            "storybook",
+            "react"
+          ],
+          "packages": [
+            {
+              "name": "storybook",
+              "releasedVersion": "v11.0.5",
+              "affectedRange": null,
+              "fixedVersion": null
+            },
+            {
+              "name": "@storybook/react",
+              "releasedVersion": "v11.0.5",
+              "affectedRange": null,
+              "fixedVersion": null
+            }
+          ],
+          "risk": "unknown",
+          "effort": "hours",
+          "actionItems": [
+            "Проверить наличие параметра viewport.defaultViewport в конфигурации",
+            "Обновить Storybook до v11.0.5"
+          ],
+          "detailsConfidence": "source"
+        },
+        {
+          "priority": "P2",
+          "title": "ESLint v10.17.0 – улучшения автокоррекции и поддержка символов Астраль",
+          "source": "ESLint Releases",
+          "publishedAt": "2026-12-11T19:36:35Z",
+          "whyImportant": "Новые правила и исправления повышают надёжность автокоррекции и расширяют поддержку Unicode.",
+          "audience": "Разработчики, использующие ESLint",
+          "nextStep": "Обновите ESLint до версии 10.17.0 и проверьте, что автокоррекция работает как ожидается.",
+          "url": "https://github.com/eslint/eslint/releases/tag/v10.17.0",
+          "tags": [
+            "ESLint",
+            "автокоррекция",
+            "Unicode"
+          ],
+          "changeType": "minor",
+          "technologies": [
+            "quality"
+          ],
+          "packages": [
+            {
+              "name": "eslint",
+              "releasedVersion": "v10.17.0",
+              "affectedRange": null,
+              "fixedVersion": null
+            }
+          ],
+          "risk": "unknown",
+          "effort": "hours",
+          "actionItems": [
+            "Обновить ESLint до v10.17.0",
+            "Проверить автокоррекцию в проекте"
+          ],
+          "detailsConfidence": "source"
+        }
+      ],
+      "readLater": [
+        {
+          "priority": "P3",
+          "title": "React Status – топ инструментов и запусков 2026",
+          "source": "React Status",
+          "publishedAt": "Fri, 11 Dec 2026 00:00:00 +0000",
+          "whyImportant": "Обзор ключевых инструментов и релизов React за 2026 год, полезен для планирования развития проектов.",
+          "audience": "Frontend‑инженеры, интересующиеся экосистемой React",
+          "nextStep": "Прочитать digest, чтобы не пропустить важные обновления.",
+          "url": "https://react.statuscode.com/issues/501",
+          "tags": [
+            "React",
+            "обзор",
+            "инструменты"
+          ],
+          "changeType": "guide",
+          "technologies": [
+            "react"
+          ],
+          "packages": [],
+          "risk": "unknown",
+          "effort": "minutes",
+          "actionItems": [
+            "Перейти по ссылке и ознакомиться с digest"
+          ],
+          "detailsConfidence": "source"
+        },
+        {
+          "priority": "P3",
+          "title": "Создание проекта с React Router v8.5.4",
+          "source": "React Router Releases",
+          "publishedAt": "2026-12-09T19:21:57Z",
+          "whyImportant": "Новый шаблон позволяет быстро начать работу с последней версией React Router.",
+          "audience": "Начинающие и опытные разработчики",
+          "nextStep": "Скопировать шаблон и настроить проект.",
+          "url": "https://github.com/remix-run/react-router/releases/tag/create-react-router%408.5.4",
+          "tags": [
+            "React",
+            "Router",
+            "Шаблон"
+          ],
+          "changeType": "minor",
+          "technologies": [
+            "router",
+            "react"
+          ],
+          "packages": [
+            {
+              "name": "react-router",
+              "releasedVersion": null,
+              "affectedRange": null,
+              "fixedVersion": null
+            },
+            {
+              "name": "react-router-dom",
+              "releasedVersion": null,
+              "affectedRange": null,
+              "fixedVersion": null
+            }
+          ],
+          "risk": "unknown",
+          "effort": "minutes",
+          "actionItems": [
+            "Скопировать шаблон проекта",
+            "Настроить зависимости",
+            "Запустить пример"
+          ],
+          "detailsConfidence": "source"
+        }
+      ]
+    },
     {
       "schemaVersion": 2,
       "date": "2026-12-11",
