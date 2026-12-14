@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:30:39.421Z",
+  "generatedAt": "2026-12-14T03:45:20.246Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -18319,15 +18319,15 @@
       "packageNames": [
         "prettier"
       ],
-      "latestVersion": "3.10.2",
-      "latestPublishedAt": "2026-12-03T08:35:33.572Z",
+      "latestVersion": "3.10.3",
+      "latestPublishedAt": "2026-12-14T03:00:08.820Z",
       "npmUrl": "https://www.npmjs.com/package/prettier",
       "repositoryUrl": "https://github.com/prettier/prettier",
       "packages": [
         {
           "name": "prettier",
-          "latestVersion": "3.10.2",
-          "latestPublishedAt": "2026-12-03T08:35:33.572Z",
+          "latestVersion": "3.10.3",
+          "latestPublishedAt": "2026-12-14T03:00:08.820Z",
           "npmUrl": "https://www.npmjs.com/package/prettier",
           "compatibility": [
             {
@@ -18358,9 +18358,9 @@
               "deprecated": null
             },
             {
-              "range": ">=3.0.0 <=3.10.2",
+              "range": ">=3.0.0 <=3.10.3",
               "minVersion": "3.0.0",
-              "maxVersion": "3.10.2",
+              "maxVersion": "3.10.3",
               "peerDependencies": {},
               "optionalPeers": [],
               "nodeRange": ">=14",
@@ -18368,6 +18368,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "3.10.3",
+              "publishedAt": "2026-12-14T03:00:08.820Z"
+            },
             {
               "version": "3.10.2",
               "publishedAt": "2026-12-03T08:35:33.572Z"
@@ -19061,6 +19065,17 @@
       ],
       "advisories": [],
       "events": [
+        {
+          "id": "1f10871ddfe253",
+          "kind": "minor",
+          "priority": "P3",
+          "version": "3.10.3",
+          "title": "Prettier Releases: выпуск 3.10.3",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-14T03:01:21Z",
+          "source": "Prettier Releases",
+          "url": "https://github.com/prettier/prettier/releases/tag/3.10.3"
+        },
         {
           "id": "caa4e3a6516321",
           "kind": "minor",
