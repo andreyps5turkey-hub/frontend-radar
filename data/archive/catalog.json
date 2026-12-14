@@ -1,7 +1,182 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T03:45:12.996Z",
+  "updatedAt": "2026-12-14T21:31:51.438Z",
   "issues": [
+    {
+      "schemaVersion": 2,
+      "date": "2026-12-15",
+      "generatedAt": "2026-12-14T21:31:51.438Z",
+      "timezone": "Europe/Moscow",
+      "windowHours": 26,
+      "sourcesChecked": 32,
+      "sourceHealth": {
+        "attempted": 32,
+        "succeeded": 32,
+        "failed": []
+      },
+      "status": "active",
+      "summary": "В течение дня выпустили обновления Vite, включающие исправления и улучшения сборки.",
+      "items": [
+        {
+          "actionItems": [
+            "Проверьте совместимость с текущими плагинами",
+            "Обновите зависимость в package.json",
+            "Запустите сборку и убедитесь в отсутствии ошибок"
+          ],
+          "audience": "Разработчики, использующие Vite",
+          "changeType": "minor",
+          "detailsConfidence": "source",
+          "effort": "hours",
+          "nextStep": "Обновите Vite до версии 8.4.3 и проверьте сборку вашего проекта.",
+          "packages": [
+            {
+              "affectedRange": null,
+              "fixedVersion": null,
+              "name": "vite",
+              "releasedVersion": "v8.4.3"
+            },
+            {
+              "affectedRange": null,
+              "fixedVersion": null,
+              "name": "@vitejs/plugin-legacy",
+              "releasedVersion": null
+            }
+          ],
+          "priority": "P2",
+          "publishedAt": "2026-12-14T09:25:25Z",
+          "risk": "unknown",
+          "source": "Vite Releases",
+          "tags": [
+            "vite",
+            "rolldown",
+            "plugin-legacy"
+          ],
+          "technologies": [
+            "vite"
+          ],
+          "title": "Обновление Vite до версии 8.4.3",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.4.3",
+          "whyImportant": "Включены исправления ошибок сборки и улучшения работы с Rolldown, что повышает стабильность и производительность проектов на Vite."
+        },
+        {
+          "actionItems": [
+            "Обновите create-vite в devDependencies",
+            "Пересоздайте проект с новым шаблоном",
+            "Проверьте корректность сборки"
+          ],
+          "audience": "Разработчики, создающие новые проекты с Vite",
+          "changeType": "major",
+          "detailsConfidence": "source",
+          "effort": "hours",
+          "nextStep": "Обновите create-vite до версии 9.4.1 и пересоздайте шаблоны проекта.",
+          "packages": [
+            {
+              "affectedRange": null,
+              "fixedVersion": null,
+              "name": "vite",
+              "releasedVersion": null
+            },
+            {
+              "affectedRange": null,
+              "fixedVersion": null,
+              "name": "@vitejs/plugin-legacy",
+              "releasedVersion": null
+            }
+          ],
+          "priority": "P2",
+          "publishedAt": "2026-12-14T09:25:00Z",
+          "risk": "unknown",
+          "source": "Vite Releases",
+          "tags": [
+            "vite",
+            "rolldown",
+            "plugin-legacy"
+          ],
+          "technologies": [
+            "vite"
+          ],
+          "title": "Обновление create-vite до версии 9.4.1",
+          "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.1",
+          "whyImportant": "Новые версии зависимостей и исправления типов повышают надёжность генерации проектов Svelte и совместимость с последними версиями Rolldown."
+        }
+      ],
+      "readLater": [
+        {
+          "priority": "P3",
+          "title": "Prettier Releases: выпуск 3.10.3",
+          "source": "Prettier Releases",
+          "publishedAt": "2026-12-14T03:01:21Z",
+          "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "audience": "Команды, использующие инструменты из экосистемы Prettier Releases.",
+          "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+          "url": "https://github.com/prettier/prettier/releases/tag/3.10.3",
+          "tags": [
+            "prettier",
+            "обновление"
+          ],
+          "changeType": "minor",
+          "technologies": [
+            "quality",
+            "platform"
+          ],
+          "packages": [
+            {
+              "name": "prettier",
+              "releasedVersion": "3.10.3",
+              "affectedRange": null,
+              "fixedVersion": null
+            }
+          ],
+          "risk": "low",
+          "effort": "minutes",
+          "actionItems": [
+            "Проверить список изменений в первоисточнике.",
+            "Протестировать обновление в отдельной ветке."
+          ],
+          "detailsConfidence": "inferred"
+        },
+        {
+          "priority": "P3",
+          "title": "Новый материал от React Status",
+          "source": "React Status",
+          "publishedAt": "Fri, 20 Nov 2026 00:00:00 +0000",
+          "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "audience": "Разработчики и команды, использующие React.",
+          "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+          "url": "https://react.statuscode.com/issues/498",
+          "tags": [
+            "react",
+            "обновление"
+          ],
+          "changeType": "breaking",
+          "technologies": [
+            "nextjs",
+            "react"
+          ],
+          "packages": [
+            {
+              "name": "next",
+              "releasedVersion": null,
+              "affectedRange": null,
+              "fixedVersion": null
+            },
+            {
+              "name": "react",
+              "releasedVersion": null,
+              "affectedRange": null,
+              "fixedVersion": null
+            }
+          ],
+          "risk": "low",
+          "effort": "minutes",
+          "actionItems": [
+            "Проверить список изменений в первоисточнике.",
+            "Протестировать обновление в отдельной ветке."
+          ],
+          "detailsConfidence": "inferred"
+        }
+      ]
+    },
     {
       "schemaVersion": 2,
       "date": "2026-12-14",

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T03:45:12.996Z",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-14T21:31:51.438Z",
   "timezone": "Europe/Moscow",
   "windowHours": 26,
   "sourcesChecked": 32,
@@ -10,9 +10,92 @@
     "succeeded": 32,
     "failed": []
   },
-  "status": "quiet",
-  "summary": "Значимых новых событий не найдено. Подборка для чтения собрана в резервном режиме.",
-  "items": [],
+  "status": "active",
+  "summary": "В течение дня выпустили обновления Vite, включающие исправления и улучшения сборки.",
+  "items": [
+    {
+      "actionItems": [
+        "Проверьте совместимость с текущими плагинами",
+        "Обновите зависимость в package.json",
+        "Запустите сборку и убедитесь в отсутствии ошибок"
+      ],
+      "audience": "Разработчики, использующие Vite",
+      "changeType": "minor",
+      "detailsConfidence": "source",
+      "effort": "hours",
+      "nextStep": "Обновите Vite до версии 8.4.3 и проверьте сборку вашего проекта.",
+      "packages": [
+        {
+          "affectedRange": null,
+          "fixedVersion": null,
+          "name": "vite",
+          "releasedVersion": "v8.4.3"
+        },
+        {
+          "affectedRange": null,
+          "fixedVersion": null,
+          "name": "@vitejs/plugin-legacy",
+          "releasedVersion": null
+        }
+      ],
+      "priority": "P2",
+      "publishedAt": "2026-12-14T09:25:25Z",
+      "risk": "unknown",
+      "source": "Vite Releases",
+      "tags": [
+        "vite",
+        "rolldown",
+        "plugin-legacy"
+      ],
+      "technologies": [
+        "vite"
+      ],
+      "title": "Обновление Vite до версии 8.4.3",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.3",
+      "whyImportant": "Включены исправления ошибок сборки и улучшения работы с Rolldown, что повышает стабильность и производительность проектов на Vite."
+    },
+    {
+      "actionItems": [
+        "Обновите create-vite в devDependencies",
+        "Пересоздайте проект с новым шаблоном",
+        "Проверьте корректность сборки"
+      ],
+      "audience": "Разработчики, создающие новые проекты с Vite",
+      "changeType": "major",
+      "detailsConfidence": "source",
+      "effort": "hours",
+      "nextStep": "Обновите create-vite до версии 9.4.1 и пересоздайте шаблоны проекта.",
+      "packages": [
+        {
+          "affectedRange": null,
+          "fixedVersion": null,
+          "name": "vite",
+          "releasedVersion": null
+        },
+        {
+          "affectedRange": null,
+          "fixedVersion": null,
+          "name": "@vitejs/plugin-legacy",
+          "releasedVersion": null
+        }
+      ],
+      "priority": "P2",
+      "publishedAt": "2026-12-14T09:25:00Z",
+      "risk": "unknown",
+      "source": "Vite Releases",
+      "tags": [
+        "vite",
+        "rolldown",
+        "plugin-legacy"
+      ],
+      "technologies": [
+        "vite"
+      ],
+      "title": "Обновление create-vite до версии 9.4.1",
+      "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.1",
+      "whyImportant": "Новые версии зависимостей и исправления типов повышают надёжность генерации проектов Svelte и совместимость с последними версиями Rolldown."
+    }
+  ],
   "readLater": [
     {
       "priority": "P3",
@@ -80,32 +163,6 @@
           "fixedVersion": null
         }
       ],
-      "risk": "low",
-      "effort": "minutes",
-      "actionItems": [
-        "Проверить список изменений в первоисточнике.",
-        "Протестировать обновление в отдельной ветке."
-      ],
-      "detailsConfidence": "inferred"
-    },
-    {
-      "priority": "P3",
-      "title": "Node.js Releases: выпуск 26.15.0",
-      "source": "Node.js Releases",
-      "publishedAt": "2026-12-09T08:56:45Z",
-      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-      "audience": "Команды, использующие инструменты из экосистемы Node.js Releases.",
-      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-      "url": "https://github.com/nodejs/node/releases/tag/v26.15.0",
-      "tags": [
-        "node.js",
-        "обновление"
-      ],
-      "changeType": "minor",
-      "technologies": [
-        "platform"
-      ],
-      "packages": [],
       "risk": "low",
       "effort": "minutes",
       "actionItems": [

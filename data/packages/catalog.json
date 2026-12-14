@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T03:45:20.246Z",
+  "generatedAt": "2026-12-14T21:31:58.418Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -5792,15 +5792,15 @@
       "packageNames": [
         "vite"
       ],
-      "latestVersion": "8.4.2",
-      "latestPublishedAt": "2026-12-08T08:02:45.290Z",
+      "latestVersion": "8.4.3",
+      "latestPublishedAt": "2026-12-14T09:25:51.959Z",
       "npmUrl": "https://www.npmjs.com/package/vite",
       "repositoryUrl": "https://github.com/vitejs/vite",
       "packages": [
         {
           "name": "vite",
-          "latestVersion": "8.4.2",
-          "latestPublishedAt": "2026-12-08T08:02:45.290Z",
+          "latestVersion": "8.4.3",
+          "latestPublishedAt": "2026-12-14T09:25:51.959Z",
           "npmUrl": "https://www.npmjs.com/package/vite",
           "compatibility": [
             {
@@ -5822,9 +5822,9 @@
               "deprecated": null
             },
             {
-              "range": ">=7.0.0 <=8.4.2",
+              "range": ">=7.0.0 <=8.4.3",
               "minVersion": "7.0.0",
-              "maxVersion": "8.4.2",
+              "maxVersion": "8.4.3",
               "peerDependencies": {},
               "optionalPeers": [],
               "nodeRange": "^20.19.0 || >=22.12.0",
@@ -5832,6 +5832,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "8.4.3",
+              "publishedAt": "2026-12-14T09:25:51.959Z"
+            },
             {
               "version": "8.4.2",
               "publishedAt": "2026-12-08T08:02:45.290Z"
@@ -7597,6 +7601,28 @@
       ],
       "events": [
         {
+          "id": "0a9532d1de2d55",
+          "kind": "minor",
+          "priority": "P2",
+          "version": "8.4.3",
+          "title": "Обновление Vite до версии 8.4.3",
+          "summary": "Включены исправления ошибок сборки и улучшения работы с Rolldown, что повышает стабильность и производительность проектов на Vite.",
+          "publishedAt": "2026-12-14T09:25:25Z",
+          "source": "Vite Releases",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.4.3"
+        },
+        {
+          "id": "72ce71a4d199e3",
+          "kind": "major",
+          "priority": "P2",
+          "version": "9.4.1",
+          "title": "Обновление create-vite до версии 9.4.1",
+          "summary": "Новые версии зависимостей и исправления типов повышают надёжность генерации проектов Svelte и совместимость с последними версиями Rolldown.",
+          "publishedAt": "2026-12-14T09:25:00Z",
+          "source": "Vite Releases",
+          "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.1"
+        },
+        {
           "id": "687b83e9dd844d",
           "kind": "major",
           "priority": "P2",
@@ -7903,28 +7929,6 @@
           "publishedAt": "2026-09-10T11:25:16Z",
           "source": "Vite Releases",
           "url": "https://github.com/vitejs/vite/releases/tag/v8.3.0"
-        },
-        {
-          "id": "9891f0c478befb",
-          "kind": "major",
-          "priority": "P3",
-          "version": "9.2.0",
-          "title": "Vite Releases: выпуск 9.2.0",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "publishedAt": "2026-08-24T04:58:55Z",
-          "source": "Vite Releases",
-          "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.2.0"
-        },
-        {
-          "id": "b2265837e4df0a",
-          "kind": "patch",
-          "priority": "P3",
-          "version": "8.2.2",
-          "title": "Vite v8.2.2 – обновление зависимостей",
-          "summary": "Обновление пакета может содержать исправления и улучшения производительности.",
-          "publishedAt": "2026-08-20T04:08:13Z",
-          "source": "Vite Releases",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.2.2"
         }
       ]
     },
