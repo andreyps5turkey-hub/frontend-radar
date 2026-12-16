@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T01:06:46.287Z",
+  "generatedAt": "2026-12-16T21:01:06.074Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -1405,6 +1405,17 @@
         }
       ],
       "events": [
+        {
+          "id": "e2ee4973c82d1b",
+          "kind": "patch",
+          "priority": 0,
+          "version": null,
+          "title": "Новый материал от This Week in React",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
+          "source": "This Week in React",
+          "url": "https://thisweekinreact.com/newsletter/310"
+        },
         {
           "id": "06878de0dc043f",
           "kind": "major",
@@ -5057,6 +5068,17 @@
       ],
       "events": [
         {
+          "id": "e2ee4973c82d1b",
+          "kind": "patch",
+          "priority": 0,
+          "version": null,
+          "title": "Новый материал от This Week in React",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
+          "source": "This Week in React",
+          "url": "https://thisweekinreact.com/newsletter/310"
+        },
+        {
           "id": "ce8d48e78457d2",
           "kind": "security",
           "priority": "P2",
@@ -5068,34 +5090,45 @@
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-ccxq-p9j9-rxm5"
         },
         {
-          "id": "724d6cd190b55a",
-          "kind": "security",
-          "priority": "P0",
+          "id": "0026da07462ea3",
+          "kind": "patch",
+          "priority": 1,
           "version": null,
-          "title": "XSS через предзагрузку ссылок в Next.js App Router",
-          "summary": "Вредоносный скрипт может выполниться в контексте приложения без взаимодействия пользователя.",
+          "title": "Новый материал от Next.js Security",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-15T21:24:15Z",
+          "source": "Next.js Security",
+          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-v3w4-h9c5-whmh"
+        },
+        {
+          "id": "724d6cd190b55a",
+          "kind": "major",
+          "priority": "P3",
+          "version": null,
+          "title": "Новый материал от Next.js Security",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
           "publishedAt": "2026-12-15T21:24:14Z",
           "source": "Next.js Security",
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-v7pf-f7p7-pj9g"
         },
         {
           "id": "e141ad21908545",
-          "kind": "security",
-          "priority": "P0",
+          "kind": "minor",
+          "priority": "P3",
           "version": null,
-          "title": "Отказ в обслуживании из-за обработки PNG в self‑hosted Next.js",
-          "summary": "Обработчик изображений может исчерпать память и завершить процесс, что приводит к DoS.",
+          "title": "Новый материал от Next.js Security",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
           "publishedAt": "2026-12-15T21:24:12Z",
           "source": "Next.js Security",
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-7v27-pfr2-q832"
         },
         {
           "id": "bd640ab65a2580",
-          "kind": "security",
-          "priority": "P0",
+          "kind": "major",
+          "priority": "P3",
           "version": null,
-          "title": "Отказ в обслуживании из-за TIFF в Next.js Image Optimization",
-          "summary": "Крафтед TIFF приводит к завершению процесса из‑за OOM, создавая DoS.",
+          "title": "Новый материал от Next.js Security",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
           "publishedAt": "2026-12-15T21:24:11Z",
           "source": "Next.js Security",
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-8887-pcm3-cj28"
@@ -5110,6 +5143,17 @@
           "publishedAt": "2026-12-15T21:24:09Z",
           "source": "Next.js Security",
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-88fg-wmqf-r2vf"
+        },
+        {
+          "id": "73e8946bd6fa2c",
+          "kind": "patch",
+          "priority": 2,
+          "version": null,
+          "title": "Новый материал от Next.js Security",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-15T21:24:08Z",
+          "source": "Next.js Security",
+          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-rq6j-fh97-5944"
         },
         {
           "id": "c624c68f631d44",
@@ -5352,39 +5396,6 @@
           "publishedAt": "2026-10-14T17:47:59Z",
           "source": "Next.js Releases",
           "url": "https://github.com/vercel/next.js/releases/tag/v16.4.1"
-        },
-        {
-          "id": "026847ce922130",
-          "kind": "minor",
-          "priority": "P3",
-          "version": "15.5.28",
-          "title": "Next.js Releases: выпуск v15.5.28",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "publishedAt": "2026-10-14T17:47:49Z",
-          "source": "Next.js Releases",
-          "url": "https://github.com/vercel/next.js/releases/tag/v15.5.28"
-        },
-        {
-          "id": "6a6c21c31cbdde",
-          "kind": "patch",
-          "priority": "P3",
-          "version": null,
-          "title": "Новый материал от Next.js Security",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "publishedAt": "2026-10-14T17:47:43Z",
-          "source": "Next.js Security",
-          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-p3m5-59mp-jv5r"
-        },
-        {
-          "id": "96f8dc86080b8d",
-          "kind": "security",
-          "priority": "P0",
-          "version": null,
-          "title": "Уязвимость RCE в функциях use cache, возвращающих typed arrays",
-          "summary": "Позволяет удалённому исполнению кода в приложениях, использующих App Router и Cache Component.",
-          "publishedAt": "2026-10-14T17:47:07Z",
-          "source": "Next.js Security",
-          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-673q-mjm6-r5xr"
         }
       ]
     },
@@ -6620,6 +6631,44 @@
         }
       ],
       "advisories": [
+        {
+          "ghsaId": "GHSA-p4f5-76q4-ffq7",
+          "cveId": "CVE-2026-140097",
+          "severity": "critical",
+          "cvss": null,
+          "title": "Уязвимость GHSA-p4f5-76q4-ffq7 в vite",
+          "summary": "Проверьте установленную версию vite и обновитесь до исправленного релиза, если она входит в затронутый диапазон.",
+          "publishedAt": "2026-12-16T17:26:37Z",
+          "updatedAt": "2026-12-16T17:26:42Z",
+          "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
+          "vulnerabilities": [
+            {
+              "packageName": "vite",
+              "vulnerableRange": ">= 8.3.0, < 8.3.7",
+              "fixedVersion": null
+            },
+            {
+              "packageName": "vite",
+              "vulnerableRange": ">= 8.2.0, < 8.2.5",
+              "fixedVersion": null
+            },
+            {
+              "packageName": "vite",
+              "vulnerableRange": ">= 8.0.0, < 8.1.7",
+              "fixedVersion": null
+            },
+            {
+              "packageName": "vite",
+              "vulnerableRange": ">= 7.0.0, < 7.3.8",
+              "fixedVersion": null
+            },
+            {
+              "packageName": "vite",
+              "vulnerableRange": ">= 4.0.0, < 6.4.6",
+              "fixedVersion": null
+            }
+          ]
+        },
         {
           "ghsaId": "GHSA-qppr-rxr4-jjq2",
           "cveId": "CVE-2026-140098",
@@ -7952,15 +8001,15 @@
         "react-router",
         "react-router-dom"
       ],
-      "latestVersion": "8.5.4",
-      "latestPublishedAt": "2026-12-09T19:28:14.228Z",
+      "latestVersion": "8.5.5",
+      "latestPublishedAt": "2026-12-16T17:30:58.195Z",
       "npmUrl": "https://www.npmjs.com/package/react-router",
       "repositoryUrl": "https://github.com/remix-run/react-router",
       "packages": [
         {
           "name": "react-router",
-          "latestVersion": "8.5.4",
-          "latestPublishedAt": "2026-12-09T19:28:14.228Z",
+          "latestVersion": "8.5.5",
+          "latestPublishedAt": "2026-12-16T17:30:58.195Z",
           "npmUrl": "https://www.npmjs.com/package/react-router",
           "compatibility": [
             {
@@ -8008,9 +8057,9 @@
               "deprecated": null
             },
             {
-              "range": ">=7.0.0 <=7.18.7",
+              "range": ">=7.0.0 <=7.18.8",
               "minVersion": "7.0.0",
-              "maxVersion": "7.18.7",
+              "maxVersion": "7.18.8",
               "peerDependencies": {
                 "react": ">=18",
                 "react-dom": ">=18"
@@ -8022,9 +8071,9 @@
               "deprecated": null
             },
             {
-              "range": ">=8.0.0 <=8.5.4",
+              "range": ">=8.0.0 <=8.5.5",
               "minVersion": "8.0.0",
-              "maxVersion": "8.5.4",
+              "maxVersion": "8.5.5",
               "peerDependencies": {
                 "react": ">=19.2.7",
                 "react-dom": ">=19.2.7"
@@ -8037,6 +8086,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "8.5.5",
+              "publishedAt": "2026-12-16T17:30:58.195Z"
+            },
             {
               "version": "8.5.4",
               "publishedAt": "2026-12-09T19:28:14.228Z"
@@ -8084,6 +8137,10 @@
             {
               "version": "8.0.0",
               "publishedAt": "2026-06-17T19:19:11.383Z"
+            },
+            {
+              "version": "7.18.8",
+              "publishedAt": "2026-12-16T17:23:10.491Z"
             },
             {
               "version": "7.18.7",
@@ -8633,8 +8690,8 @@
         },
         {
           "name": "react-router-dom",
-          "latestVersion": "7.18.7",
-          "latestPublishedAt": "2026-11-24T18:02:11.155Z",
+          "latestVersion": "7.18.8",
+          "latestPublishedAt": "2026-12-16T17:22:51.232Z",
           "npmUrl": "https://www.npmjs.com/package/react-router-dom",
           "compatibility": [
             {
@@ -8696,9 +8753,9 @@
               "deprecated": null
             },
             {
-              "range": ">=7.0.0 <=7.18.7",
+              "range": ">=7.0.0 <=7.18.8",
               "minVersion": "7.0.0",
-              "maxVersion": "7.18.7",
+              "maxVersion": "7.18.8",
               "peerDependencies": {
                 "react": ">=18",
                 "react-dom": ">=18"
@@ -8709,6 +8766,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "7.18.8",
+              "publishedAt": "2026-12-16T17:22:51.232Z"
+            },
             {
               "version": "7.18.7",
               "publishedAt": "2026-11-24T18:02:11.155Z"
@@ -9817,6 +9878,28 @@
         }
       ],
       "events": [
+        {
+          "id": "46167b3f439456",
+          "kind": "minor",
+          "priority": 3,
+          "version": "8.5.5",
+          "title": "React Router Releases: выпуск v8.5.5",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-16T17:28:27Z",
+          "source": "React Router Releases",
+          "url": "https://github.com/remix-run/react-router/releases/tag/react-router%408.5.5"
+        },
+        {
+          "id": "b128b7f44ea6f9",
+          "kind": "minor",
+          "priority": 4,
+          "version": "7.18.8",
+          "title": "React Router Releases: выпуск v7.18.8",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-16T17:20:52Z",
+          "source": "React Router Releases",
+          "url": "https://github.com/remix-run/react-router/releases/tag/react-router%407.18.8"
+        },
         {
           "id": "6c00d637685c72",
           "kind": "minor",
@@ -12550,15 +12633,15 @@
         "storybook",
         "@storybook/react"
       ],
-      "latestVersion": "11.0.6",
-      "latestPublishedAt": "2026-12-15T10:21:20.268Z",
+      "latestVersion": "11.0.7",
+      "latestPublishedAt": "2026-12-16T15:57:08.503Z",
       "npmUrl": "https://www.npmjs.com/package/storybook",
       "repositoryUrl": "https://github.com/storybookjs/storybook",
       "packages": [
         {
           "name": "storybook",
-          "latestVersion": "11.0.6",
-          "latestPublishedAt": "2026-12-15T10:21:20.268Z",
+          "latestVersion": "11.0.7",
+          "latestPublishedAt": "2026-12-16T15:57:08.503Z",
           "npmUrl": "https://www.npmjs.com/package/storybook",
           "compatibility": [
             {
@@ -12571,9 +12654,9 @@
               "deprecated": null
             },
             {
-              "range": ">=8.4.0 <=11.0.6",
+              "range": ">=8.4.0 <=11.0.7",
               "minVersion": "8.4.0",
-              "maxVersion": "11.0.6",
+              "maxVersion": "11.0.7",
               "peerDependencies": {
                 "prettier": "^2 || ^3"
               },
@@ -12585,6 +12668,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "11.0.7",
+              "publishedAt": "2026-12-16T15:57:08.503Z"
+            },
             {
               "version": "11.0.6",
               "publishedAt": "2026-12-15T10:21:20.268Z"
@@ -13401,8 +13488,8 @@
         },
         {
           "name": "@storybook/react",
-          "latestVersion": "11.0.6",
-          "latestPublishedAt": "2026-12-15T10:14:37.352Z",
+          "latestVersion": "11.0.7",
+          "latestPublishedAt": "2026-12-16T15:49:26.192Z",
           "npmUrl": "https://www.npmjs.com/package/@storybook/react",
           "compatibility": [
             {
@@ -16300,9 +16387,27 @@
               "optionalPeers": [],
               "nodeRange": null,
               "deprecated": null
+            },
+            {
+              "range": "11.0.7",
+              "minVersion": "11.0.7",
+              "maxVersion": "11.0.7",
+              "peerDependencies": {
+                "react": "^18.0.0 || ^19.0.0",
+                "react-dom": "^18.0.0 || ^19.0.0",
+                "storybook": "^11.0.7",
+                "typescript": "^5.9.0 || ^6.0.0 || ^7.0.0"
+              },
+              "optionalPeers": [],
+              "nodeRange": null,
+              "deprecated": null
             }
           ],
           "versions": [
+            {
+              "version": "11.0.7",
+              "publishedAt": "2026-12-16T15:49:26.192Z"
+            },
             {
               "version": "11.0.6",
               "publishedAt": "2026-12-15T10:14:37.352Z"
