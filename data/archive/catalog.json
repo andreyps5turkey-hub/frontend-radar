@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-16T00:42:10.166Z",
+  "updatedAt": "2026-12-16T01:06:34.634Z",
   "issues": [
     {
       "schemaVersion": 2,
       "date": "2026-12-16",
-      "generatedAt": "2026-12-16T00:42:10.166Z",
+      "generatedAt": "2026-12-16T01:06:34.634Z",
       "timezone": "Europe/Moscow",
       "windowHours": 26,
       "sourcesChecked": 32,
@@ -15,22 +15,23 @@
         "failed": []
       },
       "status": "active",
-      "summary": "Автоматическая подборка собрана в резервном режиме. Проверьте релизы по ссылкам на первоисточники.",
+      "summary": "Сегодня в окне публикаций обнаружено несколько критических уязвимостей в Next.js, а также релиз, исправляющий их. Важно обновить зависимость до версии 16.5.2 и проверить собственные обработчики. Также стоит изучить детали раскрытия платформенных токенов.",
       "items": [
         {
-          "priority": "P2",
-          "title": "Новый материал от Next.js Security",
+          "priority": "P0",
+          "title": "Отказ в обслуживании из-за обработки PNG в self‑hosted Next.js",
           "source": "Next.js Security",
           "publishedAt": "2026-12-15T21:24:12Z",
-          "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "audience": "Команды, которые поддерживают приложения на Next.js.",
-          "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+          "whyImportant": "Обработчик изображений может исчерпать память и завершить процесс, что приводит к DoS.",
+          "audience": "Разработчики, использующие self‑hosted Next.js",
+          "nextStep": "Проверить, что в `images.remotePatterns` не разрешены внешние источники, и обновить до версии 16.5.2.",
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-7v27-pfr2-q832",
           "tags": [
-            "next.js",
-            "безопасность"
+            "DoS",
+            "Next.js",
+            "image-optimization"
           ],
-          "changeType": "minor",
+          "changeType": "security",
           "technologies": [
             "nextjs"
           ],
@@ -42,28 +43,30 @@
               "fixedVersion": null
             }
           ],
-          "risk": "low",
-          "effort": "minutes",
+          "risk": "unknown",
+          "effort": "hours",
           "actionItems": [
-            "Проверить список изменений в первоисточнике.",
-            "Протестировать обновление в отдельной ветке."
+            "Проверить конфигурацию images.remotePatterns",
+            "Обновить next до 16.5.2",
+            "Тестировать обработку PNG"
           ],
-          "detailsConfidence": "inferred"
+          "detailsConfidence": "source"
         },
         {
-          "priority": "P1",
-          "title": "Новый материал от Next.js Security",
+          "priority": "P0",
+          "title": "Отказ в обслуживании из-за TIFF в Next.js Image Optimization",
           "source": "Next.js Security",
           "publishedAt": "2026-12-15T21:24:11Z",
-          "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "audience": "Команды, которые поддерживают приложения на Next.js.",
-          "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+          "whyImportant": "Крафтед TIFF приводит к завершению процесса из‑за OOM, создавая DoS.",
+          "audience": "Разработчики, использующие self‑hosted Next.js",
+          "nextStep": "Ограничить типы изображений, которые обрабатываются, и обновить до версии 16.5.2.",
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-8887-pcm3-cj28",
           "tags": [
-            "next.js",
-            "безопасность"
+            "DoS",
+            "Next.js",
+            "image-optimization"
           ],
-          "changeType": "breaking",
+          "changeType": "security",
           "technologies": [
             "nextjs"
           ],
@@ -75,28 +78,30 @@
               "fixedVersion": null
             }
           ],
-          "risk": "low",
-          "effort": "minutes",
+          "risk": "unknown",
+          "effort": "hours",
           "actionItems": [
-            "Проверить список изменений в первоисточнике.",
-            "Протестировать обновление в отдельной ветке."
+            "Ограничить MIME‑типы в images.remotePatterns",
+            "Обновить next до 16.5.2",
+            "Проверить обработку TIFF"
           ],
-          "detailsConfidence": "inferred"
+          "detailsConfidence": "source"
         },
         {
-          "priority": "P1",
-          "title": "Новый материал от Next.js Security",
+          "priority": "P0",
+          "title": "XSS через предзагрузку ссылок в Next.js App Router",
           "source": "Next.js Security",
           "publishedAt": "2026-12-15T21:24:14Z",
-          "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "audience": "Команды, которые поддерживают приложения на Next.js.",
-          "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+          "whyImportant": "Вредоносный скрипт может выполниться в контексте приложения без взаимодействия пользователя.",
+          "audience": "Разработчики Next.js App Router",
+          "nextStep": "Убедиться, что href не зависит от пользовательского ввода без проверки, и обновить до версии 16.5.2.",
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-v7pf-f7p7-pj9g",
           "tags": [
-            "next.js",
-            "безопасность"
+            "XSS",
+            "Next.js",
+            "App Router"
           ],
-          "changeType": "breaking",
+          "changeType": "security",
           "technologies": [
             "nextjs"
           ],
@@ -108,59 +113,98 @@
               "fixedVersion": null
             }
           ],
-          "risk": "low",
-          "effort": "minutes",
+          "risk": "unknown",
+          "effort": "hours",
           "actionItems": [
-            "Проверить список изменений в первоисточнике.",
-            "Протестировать обновление в отдельной ветке."
+            "Проверить все ссылки на наличие пользовательского ввода",
+            "Обновить next до 16.5.2",
+            "Проверить работу роутера"
           ],
-          "detailsConfidence": "inferred"
+          "detailsConfidence": "source"
+        },
+        {
+          "priority": "P0",
+          "title": "DoS из‑за HEAD‑запросов к стриминговым Route Handlers",
+          "source": "Next.js Security",
+          "publishedAt": "2026-12-15T21:24:09Z",
+          "whyImportant": "Неправильная обработка HEAD приводит к накоплению памяти и завершению процесса.",
+          "audience": "Разработчики, использующие Route Handlers",
+          "nextStep": "Добавить обработку HEAD или отключить его для стриминговых эндпоинтов, обновить до 16.5.2.",
+          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-88fg-wmqf-r2vf",
+          "tags": [
+            "DoS",
+            "Next.js",
+            "Route Handlers"
+          ],
+          "changeType": "security",
+          "technologies": [
+            "nextjs"
+          ],
+          "packages": [
+            {
+              "name": "next",
+              "releasedVersion": null,
+              "affectedRange": null,
+              "fixedVersion": null
+            }
+          ],
+          "risk": "unknown",
+          "effort": "hours",
+          "actionItems": [
+            "Добавить обработку HEAD в Route Handlers",
+            "Обновить next до 16.5.2",
+            "Проверить потоковые ответы"
+          ],
+          "detailsConfidence": "source"
+        },
+        {
+          "priority": "P0",
+          "title": "Раскрытие платформенных токенов через цепочки перенаправлений Server Action",
+          "source": "Next.js Security",
+          "publishedAt": "2026-12-15T21:24:07Z",
+          "whyImportant": "Внешний сервер может получить токены платформы, что открывает возможности к кражам и подмене кэша.",
+          "audience": "Разработчики, использующие Server Actions",
+          "nextStep": "Ограничить перенаправления в Server Actions и обновить до версии 16.5.2.",
+          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-4f2j-f7g9-g3gf",
+          "tags": [
+            "Credential Disclosure",
+            "Next.js",
+            "Server Actions"
+          ],
+          "changeType": "security",
+          "technologies": [
+            "nextjs"
+          ],
+          "packages": [
+            {
+              "name": "next",
+              "releasedVersion": null,
+              "affectedRange": null,
+              "fixedVersion": null
+            }
+          ],
+          "risk": "unknown",
+          "effort": "hours",
+          "actionItems": [
+            "Проверить все Server Action перенаправления",
+            "Обновить next до 16.5.2",
+            "Ограничить доступ к токенам"
+          ],
+          "detailsConfidence": "source"
         },
         {
           "priority": "P1",
-          "title": "Новый материал от Next.js Security",
-          "source": "Next.js Security",
-          "publishedAt": "2026-12-15T21:24:09Z",
-          "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "audience": "Команды, которые поддерживают приложения на Next.js.",
-          "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-88fg-wmqf-r2vf",
-          "tags": [
-            "next.js",
-            "безопасность"
-          ],
-          "changeType": "breaking",
-          "technologies": [
-            "nextjs"
-          ],
-          "packages": [
-            {
-              "name": "next",
-              "releasedVersion": null,
-              "affectedRange": null,
-              "fixedVersion": null
-            }
-          ],
-          "risk": "low",
-          "effort": "minutes",
-          "actionItems": [
-            "Проверить список изменений в первоисточнике.",
-            "Протестировать обновление в отдельной ветке."
-          ],
-          "detailsConfidence": "inferred"
-        },
-        {
-          "priority": "P2",
-          "title": "Next.js Releases: выпуск v16.5.2",
+          "title": "Релиз v16.5.2 – исправления критических уязвимостей Next.js",
           "source": "Next.js Releases",
           "publishedAt": "2026-12-15T21:23:41Z",
-          "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "audience": "Команды, которые поддерживают приложения на Next.js.",
-          "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+          "whyImportant": "Включает патчи для DoS, XSS и раскрытия токенов, критически важных для безопасности.",
+          "audience": "Все пользователи Next.js",
+          "nextStep": "Обновить зависимость next до версии 16.5.2 и проверить совместимость.",
           "url": "https://github.com/vercel/next.js/releases/tag/v16.5.2",
           "tags": [
-            "next.js",
-            "обновление"
+            "Release",
+            "Next.js",
+            "Security Fixes"
           ],
           "changeType": "minor",
           "technologies": [
@@ -169,101 +213,37 @@
           "packages": [
             {
               "name": "next",
-              "releasedVersion": "v16.5.2",
+              "releasedVersion": "16.5.2",
               "affectedRange": null,
-              "fixedVersion": null
+              "fixedVersion": "16.5.2"
             }
           ],
-          "risk": "low",
-          "effort": "minutes",
+          "risk": "unknown",
+          "effort": "days",
           "actionItems": [
-            "Проверить список изменений в первоисточнике.",
-            "Протестировать обновление в отдельной ветке."
+            "Обновить next до 16.5.2",
+            "Проверить логику обработки изображений",
+            "Тестировать маршруты с Server Actions"
           ],
-          "detailsConfidence": "inferred"
+          "detailsConfidence": "source"
         }
       ],
       "readLater": [
         {
-          "priority": "P3",
-          "title": "Next.js Releases: выпуск v15.5.31",
-          "source": "Next.js Releases",
-          "publishedAt": "2026-12-15T21:23:41Z",
-          "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "audience": "Команды, которые поддерживают приложения на Next.js.",
-          "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-          "url": "https://github.com/vercel/next.js/releases/tag/v15.5.31",
-          "tags": [
-            "next.js",
-            "обновление"
-          ],
-          "changeType": "minor",
-          "technologies": [
-            "nextjs"
-          ],
-          "packages": [
-            {
-              "name": "next",
-              "releasedVersion": "v15.5.31",
-              "affectedRange": null,
-              "fixedVersion": null
-            }
-          ],
-          "risk": "low",
-          "effort": "minutes",
-          "actionItems": [
-            "Проверить список изменений в первоисточнике.",
-            "Протестировать обновление в отдельной ветке."
-          ],
-          "detailsConfidence": "inferred"
-        },
-        {
-          "priority": "P3",
-          "title": "Новый материал от Next.js Security",
-          "source": "Next.js Security",
-          "publishedAt": "2026-12-15T21:24:07Z",
-          "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "audience": "Команды, которые поддерживают приложения на Next.js.",
-          "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-4f2j-f7g9-g3gf",
-          "tags": [
-            "next.js",
-            "безопасность"
-          ],
-          "changeType": "minor",
-          "technologies": [
-            "nextjs"
-          ],
-          "packages": [
-            {
-              "name": "next",
-              "releasedVersion": null,
-              "affectedRange": null,
-              "fixedVersion": null
-            }
-          ],
-          "risk": "low",
-          "effort": "minutes",
-          "actionItems": [
-            "Проверить список изменений в первоисточнике.",
-            "Протестировать обновление в отдельной ветке."
-          ],
-          "detailsConfidence": "inferred"
-        },
-        {
-          "priority": "P3",
-          "title": "Новый материал от Next.js Security",
+          "priority": "P2",
+          "title": "Турбопак доверяет уязвимым CA при загрузке шрифтов",
           "source": "Next.js Security",
           "publishedAt": "2026-12-15T21:24:17Z",
-          "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "audience": "Команды, которые поддерживают приложения на Next.js.",
-          "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+          "whyImportant": "Может позволить атакующему подменить стили и шрифты в приложении.",
+          "audience": "Разработчики, использующие next/font/google",
+          "nextStep": "Проверить, что в продакшене не используется устаревший Turbopack, и обновить до версии 16.5.2.",
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-ccxq-p9j9-rxm5",
           "tags": [
-            "next.js",
-            "безопасность"
+            "Security Advisory",
+            "Next.js",
+            "Turbopack"
           ],
-          "changeType": "tooling",
+          "changeType": "security",
           "technologies": [
             "nextjs",
             "platform"
@@ -276,13 +256,48 @@
               "fixedVersion": null
             }
           ],
-          "risk": "low",
+          "risk": "unknown",
           "effort": "minutes",
           "actionItems": [
-            "Проверить список изменений в первоисточнике.",
-            "Протестировать обновление в отдельной ветке."
+            "Проверить конфигурацию next/font/google",
+            "Обновить next до 16.5.2",
+            "Проверить сертификаты при загрузке шрифтов"
           ],
-          "detailsConfidence": "inferred"
+          "detailsConfidence": "source"
+        },
+        {
+          "priority": "P2",
+          "title": "Релиз v15.5.31 – патчи для критических уязвимостей Next.js",
+          "source": "Next.js Releases",
+          "publishedAt": "2026-12-15T21:23:41Z",
+          "whyImportant": "Содержит исправления для DoS и XSS, но не включает последние патчи.",
+          "audience": "Пользователи Next.js 15.x",
+          "nextStep": "Планировать обновление до 16.5.2 для полной защиты.",
+          "url": "https://github.com/vercel/next.js/releases/tag/v15.5.31",
+          "tags": [
+            "Release",
+            "Next.js",
+            "Security Fixes"
+          ],
+          "changeType": "minor",
+          "technologies": [
+            "nextjs"
+          ],
+          "packages": [
+            {
+              "name": "next",
+              "releasedVersion": "15.5.31",
+              "affectedRange": null,
+              "fixedVersion": "15.5.31"
+            }
+          ],
+          "risk": "unknown",
+          "effort": "minutes",
+          "actionItems": [
+            "Проверить совместимость с 16.5.2",
+            "Обновить next до 16.5.2"
+          ],
+          "detailsConfidence": "source"
         }
       ]
     },
