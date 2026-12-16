@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T21:31:58.418Z",
+  "generatedAt": "2026-12-16T00:42:17.814Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -1645,15 +1645,15 @@
       "packageNames": [
         "next"
       ],
-      "latestVersion": "16.5.1",
-      "latestPublishedAt": "2026-12-07T13:04:29.195Z",
+      "latestVersion": "16.5.2",
+      "latestPublishedAt": "2026-12-15T18:55:01.941Z",
       "npmUrl": "https://www.npmjs.com/package/next",
       "repositoryUrl": "https://github.com/vercel/next.js",
       "packages": [
         {
           "name": "next",
-          "latestVersion": "16.5.1",
-          "latestPublishedAt": "2026-12-07T13:04:29.195Z",
+          "latestVersion": "16.5.2",
+          "latestPublishedAt": "2026-12-15T18:55:01.941Z",
           "npmUrl": "https://www.npmjs.com/package/next",
           "compatibility": [
             {
@@ -2017,9 +2017,9 @@
               "deprecated": "This version has a security vulnerability. Please upgrade to a patched version. See https://nextjs.org/blog/security-update-2025-12-11 for more details."
             },
             {
-              "range": ">=15.5.9 <=15.5.29",
+              "range": ">=15.5.9 <=15.5.31",
               "minVersion": "15.5.9",
-              "maxVersion": "15.5.29",
+              "maxVersion": "15.5.31",
               "peerDependencies": {
                 "react": "^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0",
                 "react-dom": "^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0"
@@ -2053,9 +2053,9 @@
               "deprecated": "This version has a security vulnerability. Please upgrade to a patched version. See https://nextjs.org/blog/security-update-2025-12-11 for more details."
             },
             {
-              "range": ">=16.0.10 <=16.5.1",
+              "range": ">=16.0.10 <=16.5.2",
               "minVersion": "16.0.10",
-              "maxVersion": "16.5.1",
+              "maxVersion": "16.5.2",
               "peerDependencies": {
                 "react": "^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0",
                 "react-dom": "^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0"
@@ -2066,6 +2066,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "16.5.2",
+              "publishedAt": "2026-12-15T18:55:01.941Z"
+            },
             {
               "version": "16.5.1",
               "publishedAt": "2026-12-07T13:04:29.195Z"
@@ -2269,6 +2273,10 @@
             {
               "version": "16.0.0",
               "publishedAt": "2025-10-22T00:12:16.323Z"
+            },
+            {
+              "version": "15.5.31",
+              "publishedAt": "2026-12-15T21:16:00.724Z"
             },
             {
               "version": "15.5.29",
@@ -5049,6 +5057,94 @@
       ],
       "events": [
         {
+          "id": "ce8d48e78457d2",
+          "kind": "patch",
+          "priority": "P3",
+          "version": null,
+          "title": "Новый материал от Next.js Security",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-15T21:24:17Z",
+          "source": "Next.js Security",
+          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-ccxq-p9j9-rxm5"
+        },
+        {
+          "id": "724d6cd190b55a",
+          "kind": "major",
+          "priority": 2,
+          "version": null,
+          "title": "Новый материал от Next.js Security",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-15T21:24:14Z",
+          "source": "Next.js Security",
+          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-v7pf-f7p7-pj9g"
+        },
+        {
+          "id": "e141ad21908545",
+          "kind": "minor",
+          "priority": 0,
+          "version": null,
+          "title": "Новый материал от Next.js Security",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-15T21:24:12Z",
+          "source": "Next.js Security",
+          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-7v27-pfr2-q832"
+        },
+        {
+          "id": "bd640ab65a2580",
+          "kind": "major",
+          "priority": 1,
+          "version": null,
+          "title": "Новый материал от Next.js Security",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-15T21:24:11Z",
+          "source": "Next.js Security",
+          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-8887-pcm3-cj28"
+        },
+        {
+          "id": "4d406febec8da1",
+          "kind": "major",
+          "priority": 3,
+          "version": null,
+          "title": "Новый материал от Next.js Security",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-15T21:24:09Z",
+          "source": "Next.js Security",
+          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-88fg-wmqf-r2vf"
+        },
+        {
+          "id": "c624c68f631d44",
+          "kind": "minor",
+          "priority": "P3",
+          "version": null,
+          "title": "Новый материал от Next.js Security",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-15T21:24:07Z",
+          "source": "Next.js Security",
+          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-4f2j-f7g9-g3gf"
+        },
+        {
+          "id": "a4036b8b2304a0",
+          "kind": "minor",
+          "priority": 4,
+          "version": "16.5.2",
+          "title": "Next.js Releases: выпуск v16.5.2",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-15T21:23:41Z",
+          "source": "Next.js Releases",
+          "url": "https://github.com/vercel/next.js/releases/tag/v16.5.2"
+        },
+        {
+          "id": "94e02f66248cc0",
+          "kind": "minor",
+          "priority": "P3",
+          "version": "15.5.31",
+          "title": "Next.js Releases: выпуск v15.5.31",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-15T21:23:41Z",
+          "source": "Next.js Releases",
+          "url": "https://github.com/vercel/next.js/releases/tag/v15.5.31"
+        },
+        {
           "id": "64493b894a5ccf",
           "kind": "minor",
           "priority": "P2",
@@ -5289,94 +5385,6 @@
           "publishedAt": "2026-10-14T17:47:07Z",
           "source": "Next.js Security",
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-673q-mjm6-r5xr"
-        },
-        {
-          "id": "49d40317a92e52",
-          "kind": "minor",
-          "priority": "P3",
-          "version": null,
-          "title": "Новый материал от Next.js Security",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "publishedAt": "2026-10-14T17:46:48Z",
-          "source": "Next.js Security",
-          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-2464-fhr4-w9xw"
-        },
-        {
-          "id": "fb176bf94b4aaa",
-          "kind": "major",
-          "priority": "P3",
-          "version": "16.4.0",
-          "title": "Next.js Releases: выпуск v16.4.0",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "publishedAt": "2026-10-07T10:03:29Z",
-          "source": "Next.js Releases",
-          "url": "https://github.com/vercel/next.js/releases/tag/v16.4.0"
-        },
-        {
-          "id": "c7cce1dd79d905",
-          "kind": "security",
-          "priority": "P0",
-          "version": null,
-          "title": "Server‑Side Request Forgery в оптимизации изображений Next.js",
-          "summary": "Атаки могут заставить сервер запрашивать приватные IP‑адреса, открывая внутренние сервисы.",
-          "publishedAt": "2026-09-30T16:15:36Z",
-          "source": "Next.js Security",
-          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-cjq9-62q9-8jv4"
-        },
-        {
-          "id": "ebe8790149db19",
-          "kind": "security",
-          "priority": "P0",
-          "version": null,
-          "title": "Утечка информации в маршрутах метаданных изображений Next.js App Router через dynamicParams",
-          "summary": "Атаки позволяют получить изображения метаданных для динамических сегментов, которые не включены в `generateStaticParams()`.",
-          "publishedAt": "2026-09-30T16:14:44Z",
-          "source": "Next.js Security",
-          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-f87g-xv8r-7p7x"
-        },
-        {
-          "id": "15840093215dcb",
-          "kind": "security",
-          "priority": "P3",
-          "version": null,
-          "title": "Pending `use cache` fill может раскрыть Draft Mode контент в обычные ответы",
-          "summary": "Возможна утечка контента Draft Mode без аутентификации.",
-          "publishedAt": "2026-09-30T16:14:35Z",
-          "source": "Next.js Security",
-          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-3w37-wq28-93x7"
-        },
-        {
-          "id": "1038373d4e3a88",
-          "kind": "security",
-          "priority": "P3",
-          "version": null,
-          "title": "Утечка кеша в вложенных функциях 'use cache'",
-          "summary": "Включённый cacheComponents может привести к неверному кешированию и выдаче контента для неверного root‑параметра.",
-          "publishedAt": "2026-09-30T16:14:26Z",
-          "source": "Next.js Security",
-          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-h694-7cp9-m8p3"
-        },
-        {
-          "id": "929d137c27a79b",
-          "kind": "security",
-          "priority": "P3",
-          "version": null,
-          "title": "Потеря кеша SSG и ISR в самохосте Next.js",
-          "summary": "Кеш SSG/ISR может быть перезаписан контентом другого маршрута, приводя к неверному отображению страниц.",
-          "publishedAt": "2026-09-30T16:14:22Z",
-          "source": "Next.js Security",
-          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-4jqv-mc3x-m676"
-        },
-        {
-          "id": "cfc7d13e2cab66",
-          "kind": "patch",
-          "priority": "P3",
-          "version": null,
-          "title": "Новый материал от Next.js Security",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "publishedAt": "2026-09-30T16:14:19Z",
-          "source": "Next.js Security",
-          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-mcj8-r9mp-w47p"
         }
       ]
     },
@@ -5792,15 +5800,15 @@
       "packageNames": [
         "vite"
       ],
-      "latestVersion": "8.4.3",
-      "latestPublishedAt": "2026-12-14T09:25:51.959Z",
+      "latestVersion": "8.4.4",
+      "latestPublishedAt": "2026-12-15T11:32:38.322Z",
       "npmUrl": "https://www.npmjs.com/package/vite",
       "repositoryUrl": "https://github.com/vitejs/vite",
       "packages": [
         {
           "name": "vite",
-          "latestVersion": "8.4.3",
-          "latestPublishedAt": "2026-12-14T09:25:51.959Z",
+          "latestVersion": "8.4.4",
+          "latestPublishedAt": "2026-12-15T11:32:38.322Z",
           "npmUrl": "https://www.npmjs.com/package/vite",
           "compatibility": [
             {
@@ -5822,9 +5830,9 @@
               "deprecated": null
             },
             {
-              "range": ">=7.0.0 <=8.4.3",
+              "range": ">=7.0.0 <=8.4.4",
               "minVersion": "7.0.0",
-              "maxVersion": "8.4.3",
+              "maxVersion": "8.4.4",
               "peerDependencies": {},
               "optionalPeers": [],
               "nodeRange": "^20.19.0 || >=22.12.0",
@@ -5832,6 +5840,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "8.4.4",
+              "publishedAt": "2026-12-15T11:32:38.322Z"
+            },
             {
               "version": "8.4.3",
               "publishedAt": "2026-12-14T09:25:51.959Z"
@@ -12538,15 +12550,15 @@
         "storybook",
         "@storybook/react"
       ],
-      "latestVersion": "11.0.5",
-      "latestPublishedAt": "2026-12-11T10:44:51.687Z",
+      "latestVersion": "11.0.6",
+      "latestPublishedAt": "2026-12-15T10:21:20.268Z",
       "npmUrl": "https://www.npmjs.com/package/storybook",
       "repositoryUrl": "https://github.com/storybookjs/storybook",
       "packages": [
         {
           "name": "storybook",
-          "latestVersion": "11.0.5",
-          "latestPublishedAt": "2026-12-11T10:44:51.687Z",
+          "latestVersion": "11.0.6",
+          "latestPublishedAt": "2026-12-15T10:21:20.268Z",
           "npmUrl": "https://www.npmjs.com/package/storybook",
           "compatibility": [
             {
@@ -12559,9 +12571,9 @@
               "deprecated": null
             },
             {
-              "range": ">=8.4.0 <=11.0.5",
+              "range": ">=8.4.0 <=11.0.6",
               "minVersion": "8.4.0",
-              "maxVersion": "11.0.5",
+              "maxVersion": "11.0.6",
               "peerDependencies": {
                 "prettier": "^2 || ^3"
               },
@@ -12573,6 +12585,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "11.0.6",
+              "publishedAt": "2026-12-15T10:21:20.268Z"
+            },
             {
               "version": "11.0.5",
               "publishedAt": "2026-12-11T10:44:51.687Z"
@@ -13385,8 +13401,8 @@
         },
         {
           "name": "@storybook/react",
-          "latestVersion": "11.0.5",
-          "latestPublishedAt": "2026-12-11T10:39:37.618Z",
+          "latestVersion": "11.0.6",
+          "latestPublishedAt": "2026-12-15T10:14:37.352Z",
           "npmUrl": "https://www.npmjs.com/package/@storybook/react",
           "compatibility": [
             {
@@ -16270,9 +16286,27 @@
               "optionalPeers": [],
               "nodeRange": null,
               "deprecated": null
+            },
+            {
+              "range": "11.0.6",
+              "minVersion": "11.0.6",
+              "maxVersion": "11.0.6",
+              "peerDependencies": {
+                "react": "^18.0.0 || ^19.0.0",
+                "react-dom": "^18.0.0 || ^19.0.0",
+                "storybook": "^11.0.6",
+                "typescript": "^5.9.0 || ^6.0.0 || ^7.0.0"
+              },
+              "optionalPeers": [],
+              "nodeRange": null,
+              "deprecated": null
             }
           ],
           "versions": [
+            {
+              "version": "11.0.6",
+              "publishedAt": "2026-12-15T10:14:37.352Z"
+            },
             {
               "version": "11.0.5",
               "publishedAt": "2026-12-11T10:39:37.618Z"
