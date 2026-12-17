@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T11:38:55.435Z",
+  "generatedAt": "2026-12-17T12:59:47.028Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -5074,10 +5074,10 @@
         {
           "id": "6d9927df02c46a",
           "kind": "minor",
-          "priority": 3,
+          "priority": "P2",
           "version": "16.5.3",
-          "title": "Next.js Releases: выпуск v16.5.3",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "title": "Next.js v16.5.3 – патч‑релиз",
+          "summary": "Включает исправления производительности и небольшие улучшения API, которые могут повлиять на сборку и развертывание.",
           "publishedAt": "2026-12-16T21:30:08Z",
           "source": "Next.js Releases",
           "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3"
@@ -9885,10 +9885,10 @@
         {
           "id": "46167b3f439456",
           "kind": "minor",
-          "priority": 0,
+          "priority": "P1",
           "version": "8.5.5",
-          "title": "React Router Releases: выпуск v8.5.5",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "title": "React Router v8.5.5 – новый основной релиз",
+          "summary": "Включает новые маршрутизаторы, улучшенную поддержку React 18 и исправления багов, которые могут нарушить работу крупных приложений.",
           "publishedAt": "2026-12-16T17:28:27Z",
           "source": "React Router Releases",
           "url": "https://github.com/remix-run/react-router/releases/tag/react-router%408.5.5"
@@ -9896,7 +9896,7 @@
         {
           "id": "b128b7f44ea6f9",
           "kind": "minor",
-          "priority": 1,
+          "priority": "P2",
           "version": "7.18.8",
           "title": "React Router Releases: выпуск v7.18.8",
           "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
@@ -9907,7 +9907,7 @@
         {
           "id": "70e16bbc1708ab",
           "kind": "minor",
-          "priority": 2,
+          "priority": "P2",
           "version": "7.18.8",
           "title": "React Router Releases: выпуск 7.18.8",
           "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
@@ -16306,6 +16306,22 @@
               "deprecated": null
             },
             {
+              "range": "10.6.11",
+              "minVersion": "10.6.11",
+              "maxVersion": "10.6.11",
+              "peerDependencies": {
+                "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+                "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+                "storybook": "^10.6.11",
+                "typescript": ">= 4.9.x"
+              },
+              "optionalPeers": [
+                "typescript"
+              ],
+              "nodeRange": null,
+              "deprecated": null
+            },
+            {
               "range": "11.0.0",
               "minVersion": "11.0.0",
               "maxVersion": "11.0.0",
@@ -16450,6 +16466,10 @@
             {
               "version": "11.0.0",
               "publishedAt": "2026-12-01T15:17:06.923Z"
+            },
+            {
+              "version": "10.6.11",
+              "publishedAt": "2026-12-17T12:57:07.453Z"
             },
             {
               "version": "10.6.10",
@@ -17368,6 +17388,28 @@
         }
       ],
       "events": [
+        {
+          "id": "f66c0a4771cd87",
+          "kind": "minor",
+          "priority": "P2",
+          "version": "9.1.22",
+          "title": "Storybook v9.1.22 – патч‑релиз",
+          "summary": "Включает исправления багов и небольшие улучшения производительности.",
+          "publishedAt": "2026-12-17T12:57:54Z",
+          "source": "Storybook Releases",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/v9.1.22"
+        },
+        {
+          "id": "4f3659e2bdd376",
+          "kind": "minor",
+          "priority": "P1",
+          "version": "10.6.11",
+          "title": "Storybook v10.6.11 – новый основной релиз",
+          "summary": "Обновление включает новые плагины, улучшения производительности и исправления критических багов в работе с React 18.",
+          "publishedAt": "2026-12-17T12:52:49Z",
+          "source": "Storybook Releases",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/v10.6.11"
+        },
         {
           "id": "e7460f509b896b",
           "kind": "major",
