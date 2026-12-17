@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-17",
-  "generatedAt": "2026-12-16T21:00:32.949Z",
+  "generatedAt": "2026-12-17T11:14:17.124Z",
   "timezone": "Europe/Moscow",
   "windowHours": 26,
   "sourcesChecked": 32,
@@ -13,120 +13,6 @@
   "status": "active",
   "summary": "Автоматическая подборка собрана в резервном режиме. Проверьте релизы по ссылкам на первоисточники.",
   "items": [
-    {
-      "priority": "P3",
-      "title": "Новый материал от This Week in React",
-      "source": "This Week in React",
-      "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-      "audience": "Разработчики и команды, использующие React.",
-      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-      "url": "https://thisweekinreact.com/newsletter/310",
-      "tags": [
-        "this",
-        "обновление"
-      ],
-      "changeType": "guide",
-      "technologies": [
-        "nextjs",
-        "vite",
-        "platform",
-        "react"
-      ],
-      "packages": [
-        {
-          "name": "next",
-          "releasedVersion": null,
-          "affectedRange": null,
-          "fixedVersion": null
-        },
-        {
-          "name": "@swc/core",
-          "releasedVersion": null,
-          "affectedRange": null,
-          "fixedVersion": null
-        },
-        {
-          "name": "react",
-          "releasedVersion": null,
-          "affectedRange": null,
-          "fixedVersion": null
-        }
-      ],
-      "risk": "low",
-      "effort": "minutes",
-      "actionItems": [
-        "Проверить список изменений в первоисточнике.",
-        "Протестировать обновление в отдельной ветке."
-      ],
-      "detailsConfidence": "inferred"
-    },
-    {
-      "priority": "P2",
-      "title": "Новый материал от Next.js Security",
-      "source": "Next.js Security",
-      "publishedAt": "2026-12-15T21:24:15Z",
-      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-      "audience": "Команды, которые поддерживают приложения на Next.js.",
-      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-      "url": "https://github.com/vercel/next.js/security/advisories/GHSA-v3w4-h9c5-whmh",
-      "tags": [
-        "next.js",
-        "безопасность"
-      ],
-      "changeType": "tooling",
-      "technologies": [
-        "nextjs"
-      ],
-      "packages": [
-        {
-          "name": "next",
-          "releasedVersion": null,
-          "affectedRange": null,
-          "fixedVersion": null
-        }
-      ],
-      "risk": "low",
-      "effort": "minutes",
-      "actionItems": [
-        "Проверить список изменений в первоисточнике.",
-        "Протестировать обновление в отдельной ветке."
-      ],
-      "detailsConfidence": "inferred"
-    },
-    {
-      "priority": "P2",
-      "title": "Новый материал от Next.js Security",
-      "source": "Next.js Security",
-      "publishedAt": "2026-12-15T21:24:08Z",
-      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-      "audience": "Команды, которые поддерживают приложения на Next.js.",
-      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-      "url": "https://github.com/vercel/next.js/security/advisories/GHSA-rq6j-fh97-5944",
-      "tags": [
-        "next.js",
-        "безопасность"
-      ],
-      "changeType": "tooling",
-      "technologies": [
-        "nextjs"
-      ],
-      "packages": [
-        {
-          "name": "next",
-          "releasedVersion": null,
-          "affectedRange": null,
-          "fixedVersion": null
-        }
-      ],
-      "risk": "low",
-      "effort": "minutes",
-      "actionItems": [
-        "Проверить список изменений в первоисточнике.",
-        "Протестировать обновление в отдельной ветке."
-      ],
-      "detailsConfidence": "inferred"
-    },
     {
       "priority": "P2",
       "title": "React Router Releases: выпуск v8.5.5",
@@ -206,21 +92,59 @@
         "Протестировать обновление в отдельной ветке."
       ],
       "detailsConfidence": "inferred"
-    }
-  ],
-  "readLater": [
+    },
     {
-      "priority": "P3",
-      "title": "Новый материал от Next.js Security",
-      "source": "Next.js Security",
-      "publishedAt": "2026-12-15T21:24:12Z",
+      "priority": "P2",
+      "title": "React Router Releases: выпуск 7.18.8",
+      "source": "React Router Releases",
+      "publishedAt": "2026-12-16T17:18:19Z",
+      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+      "audience": "Разработчики и команды, использующие React.",
+      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+      "url": "https://github.com/remix-run/react-router/releases/tag/react-router-dom%407.18.8",
+      "tags": [
+        "react",
+        "обновление"
+      ],
+      "changeType": "minor",
+      "technologies": [
+        "router",
+        "react"
+      ],
+      "packages": [
+        {
+          "name": "react-router",
+          "releasedVersion": "7.18.8",
+          "affectedRange": null,
+          "fixedVersion": null
+        },
+        {
+          "name": "react-router-dom",
+          "releasedVersion": null,
+          "affectedRange": null,
+          "fixedVersion": null
+        }
+      ],
+      "risk": "low",
+      "effort": "minutes",
+      "actionItems": [
+        "Проверить список изменений в первоисточнике.",
+        "Протестировать обновление в отдельной ветке."
+      ],
+      "detailsConfidence": "inferred"
+    },
+    {
+      "priority": "P2",
+      "title": "Next.js Releases: выпуск v16.5.3",
+      "source": "Next.js Releases",
+      "publishedAt": "2026-12-16T21:30:08Z",
       "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
       "audience": "Команды, которые поддерживают приложения на Next.js.",
       "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-      "url": "https://github.com/vercel/next.js/security/advisories/GHSA-7v27-pfr2-q832",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
       "tags": [
         "next.js",
-        "безопасность"
+        "обновление"
       ],
       "changeType": "minor",
       "technologies": [
@@ -229,6 +153,89 @@
       "packages": [
         {
           "name": "next",
+          "releasedVersion": "v16.5.3",
+          "affectedRange": null,
+          "fixedVersion": null
+        }
+      ],
+      "risk": "low",
+      "effort": "minutes",
+      "actionItems": [
+        "Проверить список изменений в первоисточнике.",
+        "Протестировать обновление в отдельной ветке."
+      ],
+      "detailsConfidence": "inferred"
+    },
+    {
+      "priority": "P2",
+      "title": "Puppeteer Releases: выпуск v26.3.0",
+      "source": "Puppeteer Releases",
+      "publishedAt": "2026-12-17T10:26:36Z",
+      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+      "audience": "Команды, использующие инструменты из экосистемы Puppeteer Releases.",
+      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+      "url": "https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-v26.3.0",
+      "tags": [
+        "puppeteer",
+        "обновление"
+      ],
+      "changeType": "minor",
+      "technologies": [
+        "platform"
+      ],
+      "packages": [
+        {
+          "name": "puppeteer",
+          "releasedVersion": "v26.3.0",
+          "affectedRange": null,
+          "fixedVersion": null
+        }
+      ],
+      "risk": "low",
+      "effort": "minutes",
+      "actionItems": [
+        "Проверить список изменений в первоисточнике.",
+        "Протестировать обновление в отдельной ветке."
+      ],
+      "detailsConfidence": "inferred"
+    }
+  ],
+  "readLater": [
+    {
+      "priority": "P3",
+      "title": "Новый материал от This Week in React",
+      "source": "This Week in React",
+      "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+      "audience": "Разработчики и команды, использующие React.",
+      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+      "url": "https://thisweekinreact.com/newsletter/310",
+      "tags": [
+        "this",
+        "обновление"
+      ],
+      "changeType": "guide",
+      "technologies": [
+        "nextjs",
+        "vite",
+        "platform",
+        "react"
+      ],
+      "packages": [
+        {
+          "name": "next",
+          "releasedVersion": null,
+          "affectedRange": null,
+          "fixedVersion": null
+        },
+        {
+          "name": "@swc/core",
+          "releasedVersion": null,
+          "affectedRange": null,
+          "fixedVersion": null
+        },
+        {
+          "name": "react",
           "releasedVersion": null,
           "affectedRange": null,
           "fixedVersion": null
@@ -246,16 +253,16 @@
       "priority": "P3",
       "title": "Новый материал от Next.js Security",
       "source": "Next.js Security",
-      "publishedAt": "2026-12-15T21:24:11Z",
+      "publishedAt": "2026-12-15T21:24:15Z",
       "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
       "audience": "Команды, которые поддерживают приложения на Next.js.",
       "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-      "url": "https://github.com/vercel/next.js/security/advisories/GHSA-8887-pcm3-cj28",
+      "url": "https://github.com/vercel/next.js/security/advisories/GHSA-v3w4-h9c5-whmh",
       "tags": [
         "next.js",
         "безопасность"
       ],
-      "changeType": "breaking",
+      "changeType": "tooling",
       "technologies": [
         "nextjs"
       ],
@@ -279,16 +286,16 @@
       "priority": "P3",
       "title": "Новый материал от Next.js Security",
       "source": "Next.js Security",
-      "publishedAt": "2026-12-15T21:24:14Z",
+      "publishedAt": "2026-12-15T21:24:08Z",
       "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
       "audience": "Команды, которые поддерживают приложения на Next.js.",
       "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-      "url": "https://github.com/vercel/next.js/security/advisories/GHSA-v7pf-f7p7-pj9g",
+      "url": "https://github.com/vercel/next.js/security/advisories/GHSA-rq6j-fh97-5944",
       "tags": [
         "next.js",
         "безопасность"
       ],
-      "changeType": "breaking",
+      "changeType": "tooling",
       "technologies": [
         "nextjs"
       ],

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T21:01:06.074Z",
+  "generatedAt": "2026-12-17T11:14:25.452Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -1408,7 +1408,7 @@
         {
           "id": "e2ee4973c82d1b",
           "kind": "patch",
-          "priority": 0,
+          "priority": "P3",
           "version": null,
           "title": "Новый материал от This Week in React",
           "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
@@ -1656,15 +1656,15 @@
       "packageNames": [
         "next"
       ],
-      "latestVersion": "16.5.2",
-      "latestPublishedAt": "2026-12-15T18:55:01.941Z",
+      "latestVersion": "16.5.3",
+      "latestPublishedAt": "2026-12-17T05:48:56.883Z",
       "npmUrl": "https://www.npmjs.com/package/next",
       "repositoryUrl": "https://github.com/vercel/next.js",
       "packages": [
         {
           "name": "next",
-          "latestVersion": "16.5.2",
-          "latestPublishedAt": "2026-12-15T18:55:01.941Z",
+          "latestVersion": "16.5.3",
+          "latestPublishedAt": "2026-12-17T05:48:56.883Z",
           "npmUrl": "https://www.npmjs.com/package/next",
           "compatibility": [
             {
@@ -2064,9 +2064,9 @@
               "deprecated": "This version has a security vulnerability. Please upgrade to a patched version. See https://nextjs.org/blog/security-update-2025-12-11 for more details."
             },
             {
-              "range": ">=16.0.10 <=16.5.2",
+              "range": ">=16.0.10 <=16.5.3",
               "minVersion": "16.0.10",
-              "maxVersion": "16.5.2",
+              "maxVersion": "16.5.3",
               "peerDependencies": {
                 "react": "^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0",
                 "react-dom": "^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0"
@@ -2077,6 +2077,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "16.5.3",
+              "publishedAt": "2026-12-17T05:48:56.883Z"
+            },
             {
               "version": "16.5.2",
               "publishedAt": "2026-12-15T18:55:01.941Z"
@@ -5068,9 +5072,20 @@
       ],
       "events": [
         {
+          "id": "6d9927df02c46a",
+          "kind": "minor",
+          "priority": 3,
+          "version": "16.5.3",
+          "title": "Next.js Releases: выпуск v16.5.3",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-16T21:30:08Z",
+          "source": "Next.js Releases",
+          "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3"
+        },
+        {
           "id": "e2ee4973c82d1b",
           "kind": "patch",
-          "priority": 0,
+          "priority": "P3",
           "version": null,
           "title": "Новый материал от This Week in React",
           "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
@@ -5092,7 +5107,7 @@
         {
           "id": "0026da07462ea3",
           "kind": "patch",
-          "priority": 1,
+          "priority": "P3",
           "version": null,
           "title": "Новый материал от Next.js Security",
           "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
@@ -5147,7 +5162,7 @@
         {
           "id": "73e8946bd6fa2c",
           "kind": "patch",
-          "priority": 2,
+          "priority": "P3",
           "version": null,
           "title": "Новый материал от Next.js Security",
           "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
@@ -5385,17 +5400,6 @@
           "publishedAt": "2026-10-15T20:44:37Z",
           "source": "Next.js Releases",
           "url": "https://github.com/vercel/next.js/releases/tag/v16.4.2"
-        },
-        {
-          "id": "2056cdcc51a54e",
-          "kind": "minor",
-          "priority": "P1",
-          "version": "16.4.1",
-          "title": "Next.js v16.4.1 – исправлены критические и высокорисковые уязвимости",
-          "summary": "Включает патчи для RCE в API оптимизации изображений и use cache, а также DoS в App Router.",
-          "publishedAt": "2026-10-14T17:47:59Z",
-          "source": "Next.js Releases",
-          "url": "https://github.com/vercel/next.js/releases/tag/v16.4.1"
         }
       ]
     },
@@ -9881,7 +9885,7 @@
         {
           "id": "46167b3f439456",
           "kind": "minor",
-          "priority": 3,
+          "priority": 0,
           "version": "8.5.5",
           "title": "React Router Releases: выпуск v8.5.5",
           "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
@@ -9892,13 +9896,24 @@
         {
           "id": "b128b7f44ea6f9",
           "kind": "minor",
-          "priority": 4,
+          "priority": 1,
           "version": "7.18.8",
           "title": "React Router Releases: выпуск v7.18.8",
           "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
           "publishedAt": "2026-12-16T17:20:52Z",
           "source": "React Router Releases",
           "url": "https://github.com/remix-run/react-router/releases/tag/react-router%407.18.8"
+        },
+        {
+          "id": "70e16bbc1708ab",
+          "kind": "minor",
+          "priority": 2,
+          "version": "7.18.8",
+          "title": "React Router Releases: выпуск 7.18.8",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-16T17:18:19Z",
+          "source": "React Router Releases",
+          "url": "https://github.com/remix-run/react-router/releases/tag/react-router-dom%407.18.8"
         },
         {
           "id": "6c00d637685c72",
