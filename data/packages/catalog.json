@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T11:14:25.452Z",
+  "generatedAt": "2026-12-17T11:38:55.435Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -5117,33 +5117,33 @@
         },
         {
           "id": "724d6cd190b55a",
-          "kind": "major",
-          "priority": "P3",
+          "kind": "security",
+          "priority": "P0",
           "version": null,
-          "title": "Новый материал от Next.js Security",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "title": "XSS через предзагрузку ссылок в Next.js App Router",
+          "summary": "Вредоносный скрипт может выполниться в контексте приложения без взаимодействия пользователя.",
           "publishedAt": "2026-12-15T21:24:14Z",
           "source": "Next.js Security",
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-v7pf-f7p7-pj9g"
         },
         {
           "id": "e141ad21908545",
-          "kind": "minor",
-          "priority": "P3",
+          "kind": "security",
+          "priority": "P0",
           "version": null,
-          "title": "Новый материал от Next.js Security",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "title": "Отказ в обслуживании из-за обработки PNG в self‑hosted Next.js",
+          "summary": "Обработчик изображений может исчерпать память и завершить процесс, что приводит к DoS.",
           "publishedAt": "2026-12-15T21:24:12Z",
           "source": "Next.js Security",
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-7v27-pfr2-q832"
         },
         {
           "id": "bd640ab65a2580",
-          "kind": "major",
-          "priority": "P3",
+          "kind": "security",
+          "priority": "P0",
           "version": null,
-          "title": "Новый материал от Next.js Security",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "title": "Отказ в обслуживании из-за TIFF в Next.js Image Optimization",
+          "summary": "Крафтед TIFF приводит к завершению процесса из‑за OOM, создавая DoS.",
           "publishedAt": "2026-12-15T21:24:11Z",
           "source": "Next.js Security",
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-8887-pcm3-cj28"
