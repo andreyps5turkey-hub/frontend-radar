@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T11:15:39.188Z",
+  "generatedAt": "2026-12-18T12:42:13.122Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -5106,11 +5106,11 @@
         },
         {
           "id": "0026da07462ea3",
-          "kind": "patch",
+          "kind": "security",
           "priority": "P3",
           "version": null,
-          "title": "Новый материал от Next.js Security",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "title": "Обход авторизации в Next.js middleware через дублирующие параметры запроса",
+          "summary": "Уязвимость позволяет обойти защиту middleware, открывая доступ к защищённым ресурсам.",
           "publishedAt": "2026-12-15T21:24:15Z",
           "source": "Next.js Security",
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-v3w4-h9c5-whmh"
@@ -5161,11 +5161,11 @@
         },
         {
           "id": "73e8946bd6fa2c",
-          "kind": "patch",
+          "kind": "security",
           "priority": "P3",
           "version": null,
-          "title": "Новый материал от Next.js Security",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "title": "Уязвимость в Next.js: открытие приватных артефактов через distDir",
+          "summary": "Публичный доступ к приватным файлам позволяет расшифровать Server Action ключи и получить секреты.",
           "publishedAt": "2026-12-15T21:24:08Z",
           "source": "Next.js Security",
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-rq6j-fh97-5944"
@@ -17429,10 +17429,10 @@
         {
           "id": "b2f60a3197b25f",
           "kind": "minor",
-          "priority": 1,
+          "priority": "P2",
           "version": "8.6.20",
-          "title": "Storybook Releases: выпуск v8.6.20",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "title": "Storybook 8.6.20 – обновление зависимостей и улучшения конфигурации",
+          "summary": "Небольшие улучшения в настройке и обновления зависимостей повышают стабильность сборки и совместимость с новыми версиями React.",
           "publishedAt": "2026-12-17T12:58:15Z",
           "source": "Storybook Releases",
           "url": "https://github.com/storybookjs/storybook/releases/tag/v8.6.20"
