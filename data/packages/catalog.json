@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:59:47.028Z",
+  "generatedAt": "2026-12-18T10:46:33.936Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -5411,15 +5411,15 @@
         "typescript",
         "@typescript/native-preview"
       ],
-      "latestVersion": "7.0.2",
-      "latestPublishedAt": "2026-07-08T15:55:18.431Z",
+      "latestVersion": "7.1.2",
+      "latestPublishedAt": "2026-12-17T21:07:07.951Z",
       "npmUrl": "https://www.npmjs.com/package/typescript",
       "repositoryUrl": "https://github.com/microsoft/TypeScript",
       "packages": [
         {
           "name": "typescript",
-          "latestVersion": "7.0.2",
-          "latestPublishedAt": "2026-07-08T15:55:18.431Z",
+          "latestVersion": "7.1.2",
+          "latestPublishedAt": "2026-12-17T21:07:07.951Z",
           "npmUrl": "https://www.npmjs.com/package/typescript",
           "compatibility": [
             {
@@ -5450,9 +5450,9 @@
               "deprecated": null
             },
             {
-              "range": "7.0.2",
+              "range": ">=7.0.2 <=7.1.2",
               "minVersion": "7.0.2",
-              "maxVersion": "7.0.2",
+              "maxVersion": "7.1.2",
               "peerDependencies": {},
               "optionalPeers": [],
               "nodeRange": ">=16.20.0",
@@ -5460,6 +5460,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "7.1.2",
+              "publishedAt": "2026-12-17T21:07:07.951Z"
+            },
             {
               "version": "7.0.2",
               "publishedAt": "2026-07-08T15:55:18.431Z"
@@ -9894,28 +9898,6 @@
           "url": "https://github.com/remix-run/react-router/releases/tag/react-router%408.5.5"
         },
         {
-          "id": "b128b7f44ea6f9",
-          "kind": "minor",
-          "priority": "P2",
-          "version": "7.18.8",
-          "title": "React Router Releases: выпуск v7.18.8",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "publishedAt": "2026-12-16T17:20:52Z",
-          "source": "React Router Releases",
-          "url": "https://github.com/remix-run/react-router/releases/tag/react-router%407.18.8"
-        },
-        {
-          "id": "70e16bbc1708ab",
-          "kind": "minor",
-          "priority": "P2",
-          "version": "7.18.8",
-          "title": "React Router Releases: выпуск 7.18.8",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "publishedAt": "2026-12-16T17:18:19Z",
-          "source": "React Router Releases",
-          "url": "https://github.com/remix-run/react-router/releases/tag/react-router-dom%407.18.8"
-        },
-        {
           "id": "6c00d637685c72",
           "kind": "minor",
           "priority": "P1",
@@ -10576,15 +10558,15 @@
       "packageNames": [
         "@tanstack/react-query"
       ],
-      "latestVersion": "5.108.7",
-      "latestPublishedAt": "2026-12-08T08:32:09.611Z",
+      "latestVersion": "5.108.8",
+      "latestPublishedAt": "2026-12-17T14:59:06.332Z",
       "npmUrl": "https://www.npmjs.com/package/@tanstack/react-query",
       "repositoryUrl": "https://github.com/TanStack/query",
       "packages": [
         {
           "name": "@tanstack/react-query",
-          "latestVersion": "5.108.7",
-          "latestPublishedAt": "2026-12-08T08:32:09.611Z",
+          "latestVersion": "5.108.8",
+          "latestPublishedAt": "2026-12-17T14:59:06.332Z",
           "npmUrl": "https://www.npmjs.com/package/@tanstack/react-query",
           "compatibility": [
             {
@@ -10641,9 +10623,9 @@
               "deprecated": null
             },
             {
-              "range": ">=5.52.1 <=5.108.7",
+              "range": ">=5.52.1 <=5.108.8",
               "minVersion": "5.52.1",
-              "maxVersion": "5.108.7",
+              "maxVersion": "5.108.8",
               "peerDependencies": {
                 "react": "^18 || ^19"
               },
@@ -10653,6 +10635,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "5.108.8",
+              "publishedAt": "2026-12-17T14:59:06.332Z"
+            },
             {
               "version": "5.108.7",
               "publishedAt": "2026-12-08T08:32:09.611Z"
@@ -12716,6 +12702,10 @@
               "publishedAt": "2026-12-01T15:23:53.064Z"
             },
             {
+              "version": "10.6.11",
+              "publishedAt": "2026-12-17T13:00:54.787Z"
+            },
+            {
               "version": "10.6.10",
               "publishedAt": "2026-12-01T09:33:31.390Z"
             },
@@ -13024,6 +13014,10 @@
               "publishedAt": "2025-10-28T12:38:50.693Z"
             },
             {
+              "version": "9.1.22",
+              "publishedAt": "2026-12-17T13:01:41.119Z"
+            },
+            {
               "version": "9.1.21",
               "publishedAt": "2026-10-12T19:05:06.054Z"
             },
@@ -13182,6 +13176,10 @@
             {
               "version": "9.0.0",
               "publishedAt": "2025-05-28T12:22:26.477Z"
+            },
+            {
+              "version": "8.6.20",
+              "publishedAt": "2026-12-17T12:59:32.596Z"
             },
             {
               "version": "8.6.19",
@@ -14434,6 +14432,22 @@
               "deprecated": null
             },
             {
+              "range": "8.6.20",
+              "minVersion": "8.6.20",
+              "maxVersion": "8.6.20",
+              "peerDependencies": {
+                "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0-beta",
+                "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0-beta",
+                "storybook": "^8.6.20",
+                "typescript": ">= 4.2.x"
+              },
+              "optionalPeers": [
+                "typescript"
+              ],
+              "nodeRange": ">=18.0.0",
+              "deprecated": null
+            },
+            {
               "range": "9.0.0",
               "minVersion": "9.0.0",
               "maxVersion": "9.0.0",
@@ -15065,6 +15079,22 @@
                 "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0-beta",
                 "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0-beta",
                 "storybook": "^9.1.21",
+                "typescript": ">= 4.9.x"
+              },
+              "optionalPeers": [
+                "typescript"
+              ],
+              "nodeRange": ">=20.0.0",
+              "deprecated": null
+            },
+            {
+              "range": "9.1.22",
+              "minVersion": "9.1.22",
+              "maxVersion": "9.1.22",
+              "peerDependencies": {
+                "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0-beta",
+                "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0-beta",
+                "storybook": "^9.1.22",
                 "typescript": ">= 4.9.x"
               },
               "optionalPeers": [
@@ -16780,6 +16810,10 @@
               "publishedAt": "2025-10-28T12:39:44.589Z"
             },
             {
+              "version": "9.1.22",
+              "publishedAt": "2026-12-17T13:00:17.409Z"
+            },
+            {
               "version": "9.1.21",
               "publishedAt": "2026-10-12T19:00:48.770Z"
             },
@@ -16938,6 +16972,10 @@
             {
               "version": "9.0.0",
               "publishedAt": "2025-05-28T12:23:32.087Z"
+            },
+            {
+              "version": "8.6.20",
+              "publishedAt": "2026-12-17T13:00:39.336Z"
             },
             {
               "version": "8.6.19",
@@ -17388,6 +17426,17 @@
         }
       ],
       "events": [
+        {
+          "id": "b2f60a3197b25f",
+          "kind": "minor",
+          "priority": 1,
+          "version": "8.6.20",
+          "title": "Storybook Releases: выпуск v8.6.20",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-17T12:58:15Z",
+          "source": "Storybook Releases",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/v8.6.20"
+        },
         {
           "id": "f66c0a4771cd87",
           "kind": "minor",
