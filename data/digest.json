@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T12:42:04.807Z",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T10:16:35.497Z",
   "timezone": "Europe/Moscow",
   "windowHours": 26,
   "sourcesChecked": 32,
@@ -11,64 +11,31 @@
     "failed": []
   },
   "status": "active",
-  "summary": "В окне публикаций сегодня обновления Node.js LTS и Storybook. Node.js 26.15.1 добавляет улучшения производительности и исправления, Storybook 8.6.20 – небольшие улучшения и обновления зависимостей.",
+  "summary": "В сегодняшнем выпуске Frontend Radar представлена актуальная версия core-js v3.52.0 с улучшениями URL и URLSearchParams. В разделе read later рекомендуем обратить внимание на обновление Node 26.15.1 из React Status и недельный дайджест React #310.",
   "items": [
     {
-      "priority": "P1",
-      "title": "Node.js 26.15.1 «Lithium» (LTS) – новые улучшения и исправления",
-      "source": "Node.js Releases",
-      "publishedAt": "2026-12-17T15:17:57Z",
-      "whyImportant": "Обновление LTS включает исправления производительности и безопасности, а также улучшения в работе с буферами и файловой системой.",
-      "audience": "Разработчики, использующие Node.js LTS",
-      "nextStep": "Проверьте совместимость ваших приложений с новой версией и обновите зависимости.",
-      "url": "https://github.com/nodejs/node/releases/tag/v26.15.1",
+      "priority": "P2",
+      "title": "core-js v3.52.0: улучшения URL и URLSearchParams",
+      "source": "core-js Releases",
+      "publishedAt": "2026-12-18T21:30:23Z",
+      "whyImportant": "Обновление повышает надёжность работы с URL в браузерах и Node, устраняя ошибки валидации и парсинга, которые могут привести к сбоям в тестах.",
+      "audience": "Разработчики, использующие core-js для полифилов URL/URLSearchParams",
+      "nextStep": "Обновите core-js до версии 3.52.0 и проверьте совместимость в вашем проекте.",
+      "url": "https://github.com/zloirock/core-js/releases/tag/v3.52.0",
       "tags": [
-        "Node.js",
-        "LTS",
-        "обновление"
+        "core-js",
+        "URL",
+        "URLSearchParams",
+        "polyfill"
       ],
       "changeType": "minor",
       "technologies": [
         "platform"
       ],
-      "packages": [],
-      "risk": "unknown",
-      "effort": "days",
-      "actionItems": [
-        "Проверить совместимость с текущими пакетами",
-        "Обновить node до v26.15.1",
-        "Тестировать критические пути"
-      ],
-      "detailsConfidence": "source"
-    },
-    {
-      "priority": "P2",
-      "title": "Storybook 8.6.20 – обновление зависимостей и улучшения конфигурации",
-      "source": "Storybook Releases",
-      "publishedAt": "2026-12-17T12:58:15Z",
-      "whyImportant": "Небольшие улучшения в настройке и обновления зависимостей повышают стабильность сборки и совместимость с новыми версиями React.",
-      "audience": "Разработчики, использующие Storybook",
-      "nextStep": "Обновите Storybook до версии 8.6.20 и проверьте сборку.",
-      "url": "https://github.com/storybookjs/storybook/releases/tag/v8.6.20",
-      "tags": [
-        "Storybook",
-        "обновление",
-        "React"
-      ],
-      "changeType": "minor",
-      "technologies": [
-        "storybook"
-      ],
       "packages": [
         {
-          "name": "storybook",
-          "releasedVersion": "v8.6.20",
-          "affectedRange": null,
-          "fixedVersion": null
-        },
-        {
-          "name": "@storybook/react",
-          "releasedVersion": "v8.6.20",
+          "name": "core-js",
+          "releasedVersion": "v3.52.0",
           "affectedRange": null,
           "fixedVersion": null
         }
@@ -76,78 +43,72 @@
       "risk": "unknown",
       "effort": "hours",
       "actionItems": [
-        "Обновить пакет storybook до v8.6.20",
-        "Проверить сборку и тесты"
+        "Обновить зависимость core-js до v3.52.0",
+        "Проверить работу URL/URLSearchParams в тестах",
+        "Проверить совместимость с текущими браузерами"
       ],
       "detailsConfidence": "source"
     }
   ],
   "readLater": [
     {
-      "priority": "P3",
-      "title": "Обход авторизации в Next.js middleware через дублирующие параметры запроса",
-      "source": "Next.js Security",
-      "publishedAt": "2026-12-15T21:24:15Z",
-      "whyImportant": "Уязвимость позволяет обойти защиту middleware, открывая доступ к защищённым ресурсам.",
-      "audience": "Разработчики Next.js",
-      "nextStep": "Проверить наличие этой уязвимости в своих проектах и применить патч.",
-      "url": "https://github.com/vercel/next.js/security/advisories/GHSA-v3w4-h9c5-whmh",
+      "priority": "P0",
+      "title": "React Status: обновление Node 26.15.1 и критическая уязвимость JSON.parse",
+      "source": "React Status",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 +0000",
+      "whyImportant": "Критическая уязвимость в JSON.parse может вызвать DoS и удалённое выполнение кода.",
+      "audience": "Разработчики, использующие Node 26",
+      "nextStep": "Обновите Node до 26.15.1 и проверьте логику парсинга JSON.",
+      "url": "https://react.statuscode.com/issues/502",
       "tags": [
-        "Next.js",
-        "безопасность",
-        "уязвимость"
+        "Node.js",
+        "уязвимость",
+        "JSON.parse"
       ],
       "changeType": "security",
       "technologies": [
-        "nextjs"
+        "platform",
+        "react"
       ],
-      "packages": [
-        {
-          "name": "next",
-          "releasedVersion": null,
-          "affectedRange": null,
-          "fixedVersion": null
-        }
-      ],
+      "packages": [],
       "risk": "unknown",
       "effort": "minutes",
       "actionItems": [
-        "Проверить версии next.js в проектах",
-        "Применить обновление до безопасной версии"
+        "Обновить Node до 26.15.1",
+        "Проверить наличие уязвимости в вашем коде",
+        "Проверить логику парсинга JSON"
       ],
       "detailsConfidence": "source"
     },
     {
       "priority": "P3",
-      "title": "Уязвимость в Next.js: открытие приватных артефактов через distDir",
-      "source": "Next.js Security",
-      "publishedAt": "2026-12-15T21:24:08Z",
-      "whyImportant": "Публичный доступ к приватным файлам позволяет расшифровать Server Action ключи и получить секреты.",
-      "audience": "Разработчики Next.js",
-      "nextStep": "Убедитесь, что distDir не совпадает с публичным корнем и обновите Next.js.",
-      "url": "https://github.com/vercel/next.js/security/advisories/GHSA-rq6j-fh97-5944",
+      "title": "This Week in React #310: Concurrent Stores, cache(), Suspense и другие",
+      "source": "This Week in React",
+      "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "whyImportant": "Обзор новых возможностей и изменений в экосистеме React, полезен для поддержания актуальности знаний.",
+      "audience": "Frontend-энтузиасты, работающие с React",
+      "nextStep": "Прочитать дайджест и оценить влияние новых функций на ваш проект.",
+      "url": "https://thisweekinreact.com/newsletter/310",
       "tags": [
-        "Next.js",
-        "безопасность",
-        "distDir"
+        "React",
+        "Concurrent Stores",
+        "cache",
+        "Suspense"
       ],
-      "changeType": "security",
+      "changeType": "guide",
       "technologies": [
-        "nextjs"
+        "nextjs",
+        "vite",
+        "platform",
+        "react"
       ],
-      "packages": [
-        {
-          "name": "next",
-          "releasedVersion": null,
-          "affectedRange": null,
-          "fixedVersion": null
-        }
-      ],
+      "packages": [],
       "risk": "unknown",
       "effort": "minutes",
       "actionItems": [
-        "Проверить конфигурацию distDir",
-        "Обновить next.js до безопасной версии"
+        "Прочитать дайджест",
+        "Оценить влияние новых функций на проект",
+        "Обновить зависимости при необходимости"
       ],
       "detailsConfidence": "source"
     }

@@ -1,7 +1,123 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-18T12:42:04.807Z",
+  "updatedAt": "2026-12-19T10:16:35.497Z",
   "issues": [
+    {
+      "schemaVersion": 2,
+      "date": "2026-12-19",
+      "generatedAt": "2026-12-19T10:16:35.497Z",
+      "timezone": "Europe/Moscow",
+      "windowHours": 26,
+      "sourcesChecked": 32,
+      "sourceHealth": {
+        "attempted": 32,
+        "succeeded": 32,
+        "failed": []
+      },
+      "status": "active",
+      "summary": "В сегодняшнем выпуске Frontend Radar представлена актуальная версия core-js v3.52.0 с улучшениями URL и URLSearchParams. В разделе read later рекомендуем обратить внимание на обновление Node 26.15.1 из React Status и недельный дайджест React #310.",
+      "items": [
+        {
+          "priority": "P2",
+          "title": "core-js v3.52.0: улучшения URL и URLSearchParams",
+          "source": "core-js Releases",
+          "publishedAt": "2026-12-18T21:30:23Z",
+          "whyImportant": "Обновление повышает надёжность работы с URL в браузерах и Node, устраняя ошибки валидации и парсинга, которые могут привести к сбоям в тестах.",
+          "audience": "Разработчики, использующие core-js для полифилов URL/URLSearchParams",
+          "nextStep": "Обновите core-js до версии 3.52.0 и проверьте совместимость в вашем проекте.",
+          "url": "https://github.com/zloirock/core-js/releases/tag/v3.52.0",
+          "tags": [
+            "core-js",
+            "URL",
+            "URLSearchParams",
+            "polyfill"
+          ],
+          "changeType": "minor",
+          "technologies": [
+            "platform"
+          ],
+          "packages": [
+            {
+              "name": "core-js",
+              "releasedVersion": "v3.52.0",
+              "affectedRange": null,
+              "fixedVersion": null
+            }
+          ],
+          "risk": "unknown",
+          "effort": "hours",
+          "actionItems": [
+            "Обновить зависимость core-js до v3.52.0",
+            "Проверить работу URL/URLSearchParams в тестах",
+            "Проверить совместимость с текущими браузерами"
+          ],
+          "detailsConfidence": "source"
+        }
+      ],
+      "readLater": [
+        {
+          "priority": "P0",
+          "title": "React Status: обновление Node 26.15.1 и критическая уязвимость JSON.parse",
+          "source": "React Status",
+          "publishedAt": "Fri, 18 Dec 2026 00:00:00 +0000",
+          "whyImportant": "Критическая уязвимость в JSON.parse может вызвать DoS и удалённое выполнение кода.",
+          "audience": "Разработчики, использующие Node 26",
+          "nextStep": "Обновите Node до 26.15.1 и проверьте логику парсинга JSON.",
+          "url": "https://react.statuscode.com/issues/502",
+          "tags": [
+            "Node.js",
+            "уязвимость",
+            "JSON.parse"
+          ],
+          "changeType": "security",
+          "technologies": [
+            "platform",
+            "react"
+          ],
+          "packages": [],
+          "risk": "unknown",
+          "effort": "minutes",
+          "actionItems": [
+            "Обновить Node до 26.15.1",
+            "Проверить наличие уязвимости в вашем коде",
+            "Проверить логику парсинга JSON"
+          ],
+          "detailsConfidence": "source"
+        },
+        {
+          "priority": "P3",
+          "title": "This Week in React #310: Concurrent Stores, cache(), Suspense и другие",
+          "source": "This Week in React",
+          "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
+          "whyImportant": "Обзор новых возможностей и изменений в экосистеме React, полезен для поддержания актуальности знаний.",
+          "audience": "Frontend-энтузиасты, работающие с React",
+          "nextStep": "Прочитать дайджест и оценить влияние новых функций на ваш проект.",
+          "url": "https://thisweekinreact.com/newsletter/310",
+          "tags": [
+            "React",
+            "Concurrent Stores",
+            "cache",
+            "Suspense"
+          ],
+          "changeType": "guide",
+          "technologies": [
+            "nextjs",
+            "vite",
+            "platform",
+            "react"
+          ],
+          "packages": [],
+          "risk": "unknown",
+          "effort": "minutes",
+          "actionItems": [
+            "Прочитать дайджест",
+            "Оценить влияние новых функций на проект",
+            "Обновить зависимости при необходимости"
+          ],
+          "detailsConfidence": "source"
+        }
+      ]
+    },
     {
       "schemaVersion": 2,
       "date": "2026-12-18",
