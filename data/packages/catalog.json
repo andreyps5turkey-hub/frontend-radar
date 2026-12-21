@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T10:23:31.892Z",
+  "generatedAt": "2026-12-21T12:17:32.280Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -1405,6 +1405,17 @@
         }
       ],
       "events": [
+        {
+          "id": "7169c7b338bb4e",
+          "kind": "patch",
+          "priority": "P3",
+          "version": null,
+          "title": "Новый материал от React Status",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "Mon, 21 Dec 2026 00:00:00 +0000",
+          "source": "React Status",
+          "url": "https://react.statuscode.com/issues/502"
+        },
         {
           "id": "06878de0dc043f",
           "kind": "major",
@@ -5106,22 +5117,22 @@
         },
         {
           "id": "e141ad21908545",
-          "kind": "security",
-          "priority": "P0",
+          "kind": "minor",
+          "priority": "P3",
           "version": null,
-          "title": "Отказ в обслуживании из-за обработки PNG в self‑hosted Next.js",
-          "summary": "Обработчик изображений может исчерпать память и завершить процесс, что приводит к DoS.",
+          "title": "Новый материал от Next.js Security",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
           "publishedAt": "2026-12-15T21:24:12Z",
           "source": "Next.js Security",
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-7v27-pfr2-q832"
         },
         {
           "id": "bd640ab65a2580",
-          "kind": "security",
-          "priority": "P0",
+          "kind": "major",
+          "priority": "P3",
           "version": null,
-          "title": "Отказ в обслуживании из-за TIFF в Next.js Image Optimization",
-          "summary": "Крафтед TIFF приводит к завершению процесса из‑за OOM, создавая DoS.",
+          "title": "Новый материал от Next.js Security",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
           "publishedAt": "2026-12-15T21:24:11Z",
           "source": "Next.js Security",
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-8887-pcm3-cj28"
@@ -5808,15 +5819,15 @@
       "packageNames": [
         "vite"
       ],
-      "latestVersion": "8.4.4",
-      "latestPublishedAt": "2026-12-15T11:32:38.322Z",
+      "latestVersion": "8.4.5",
+      "latestPublishedAt": "2026-12-21T08:26:27.367Z",
       "npmUrl": "https://www.npmjs.com/package/vite",
       "repositoryUrl": "https://github.com/vitejs/vite",
       "packages": [
         {
           "name": "vite",
-          "latestVersion": "8.4.4",
-          "latestPublishedAt": "2026-12-15T11:32:38.322Z",
+          "latestVersion": "8.4.5",
+          "latestPublishedAt": "2026-12-21T08:26:27.367Z",
           "npmUrl": "https://www.npmjs.com/package/vite",
           "compatibility": [
             {
@@ -5838,9 +5849,9 @@
               "deprecated": null
             },
             {
-              "range": ">=7.0.0 <=8.4.4",
+              "range": ">=7.0.0 <=8.4.5",
               "minVersion": "7.0.0",
-              "maxVersion": "8.4.4",
+              "maxVersion": "8.4.5",
               "peerDependencies": {},
               "optionalPeers": [],
               "nodeRange": "^20.19.0 || >=22.12.0",
@@ -5848,6 +5859,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "8.4.5",
+              "publishedAt": "2026-12-21T08:26:27.367Z"
+            },
             {
               "version": "8.4.4",
               "publishedAt": "2026-12-15T11:32:38.322Z"
@@ -7659,6 +7674,39 @@
       ],
       "events": [
         {
+          "id": "60918a37ccd04e",
+          "kind": "major",
+          "priority": 1,
+          "version": "9.4.2",
+          "title": "Vite Releases: выпуск 9.4.2",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-21T08:39:02Z",
+          "source": "Vite Releases",
+          "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.2"
+        },
+        {
+          "id": "c9cab952cd567e",
+          "kind": "major",
+          "priority": 2,
+          "version": "8.2.6",
+          "title": "Vite Releases: выпуск 8.2.6",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-21T08:25:13Z",
+          "source": "Vite Releases",
+          "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.6"
+        },
+        {
+          "id": "825cd33e4db954",
+          "kind": "major",
+          "priority": 3,
+          "version": "8.4.5",
+          "title": "Vite Releases: выпуск v8.4.5",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-21T08:22:18Z",
+          "source": "Vite Releases",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5"
+        },
+        {
           "id": "0a9532d1de2d55",
           "kind": "minor",
           "priority": "P2",
@@ -7954,39 +8002,6 @@
           "publishedAt": "2026-10-01T10:14:36Z",
           "source": "Vite Releases",
           "url": "https://github.com/vitejs/vite/releases/tag/v8.3.2"
-        },
-        {
-          "id": "54b311940695a8",
-          "kind": "major",
-          "priority": "P3",
-          "version": "8.3.1",
-          "title": "Vite Releases: выпуск v8.3.1",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "publishedAt": "2026-09-24T12:23:55Z",
-          "source": "Vite Releases",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.3.1"
-        },
-        {
-          "id": "f885e46ff3d751",
-          "kind": "major",
-          "priority": "P2",
-          "version": "9.2.1",
-          "title": "Создание Vite 9.2.1 – обновление зависимостей",
-          "summary": "Обновлены все не‑мажорные зависимости, повышая совместимость и безопасность проекта.",
-          "publishedAt": "2026-09-10T11:41:17Z",
-          "source": "Vite Releases",
-          "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.2.1"
-        },
-        {
-          "id": "27d92b9e24d11a",
-          "kind": "minor",
-          "priority": "P2",
-          "version": "8.3.0",
-          "title": "Vite 8.3.0 – исправления и улучшения производительности",
-          "summary": "Включены исправления CRLF, улучшения кэширования и оптимизации серверного кода, повышающие стабильность сборки.",
-          "publishedAt": "2026-09-10T11:25:16Z",
-          "source": "Vite Releases",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.3.0"
         }
       ]
     },
