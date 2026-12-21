@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T12:55:44.121Z",
+  "generatedAt": "2026-12-21T21:04:38.370Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -1405,17 +1405,6 @@
         }
       ],
       "events": [
-        {
-          "id": "7169c7b338bb4e",
-          "kind": "patch",
-          "priority": "P3",
-          "version": null,
-          "title": "Новый материал от React Status",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "publishedAt": "Mon, 21 Dec 2026 00:00:00 +0000",
-          "source": "React Status",
-          "url": "https://react.statuscode.com/issues/502"
-        },
         {
           "id": "06878de0dc043f",
           "kind": "major",
@@ -5117,22 +5106,22 @@
         },
         {
           "id": "e141ad21908545",
-          "kind": "minor",
-          "priority": "P3",
+          "kind": "security",
+          "priority": "P0",
           "version": null,
-          "title": "Новый материал от Next.js Security",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "title": "Отказ в обслуживании из-за обработки PNG в self‑hosted Next.js",
+          "summary": "Обработчик изображений может исчерпать память и завершить процесс, что приводит к DoS.",
           "publishedAt": "2026-12-15T21:24:12Z",
           "source": "Next.js Security",
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-7v27-pfr2-q832"
         },
         {
           "id": "bd640ab65a2580",
-          "kind": "major",
-          "priority": "P3",
+          "kind": "security",
+          "priority": "P0",
           "version": null,
-          "title": "Новый материал от Next.js Security",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "title": "Отказ в обслуживании из-за TIFF в Next.js Image Optimization",
+          "summary": "Крафтед TIFF приводит к завершению процесса из‑за OOM, создавая DoS.",
           "publishedAt": "2026-12-15T21:24:11Z",
           "source": "Next.js Security",
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-8887-pcm3-cj28"
@@ -5733,6 +5722,17 @@
       ],
       "advisories": [],
       "events": [
+        {
+          "id": "4068e42de8fb0c",
+          "kind": "minor",
+          "priority": "P3",
+          "version": "7.1",
+          "title": "TypeScript Blog: выпуск 7.1",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "Thu, 17 Dec 2026 21:19:39 +0000",
+          "source": "TypeScript Blog",
+          "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/"
+        },
         {
           "id": "3240ed185883d6",
           "kind": "minor",
@@ -12522,6 +12522,17 @@
       ],
       "advisories": [],
       "events": [
+        {
+          "id": "ba7c3cd62b6f19",
+          "kind": "minor",
+          "priority": "P1",
+          "version": null,
+          "title": "Релиз 2026-12-21 18:12",
+          "summary": "Добавлена возможность отображения каждого чанка streamedQuery во время выполнения запроса, что повышает отклик UI.",
+          "publishedAt": "2026-12-21T18:12:32Z",
+          "source": "TanStack Query Releases",
+          "url": "https://github.com/TanStack/query/releases/tag/release-2026-12-21-1812"
+        },
         {
           "id": "bdb924a79d06c3",
           "kind": "minor",
