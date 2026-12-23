@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T21:04:38.370Z",
+  "generatedAt": "2026-12-23T12:15:55.947Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -3027,6 +3027,39 @@
       ],
       "advisories": [
         {
+          "ghsaId": "GHSA-f82v-jwr5-mffw",
+          "cveId": "CVE-2025-29927",
+          "severity": "critical",
+          "cvss": 9.1,
+          "title": "Уязвимость GHSA-f82v-jwr5-mffw в next",
+          "summary": "Проверьте установленную версию next и обновитесь до исправленного релиза, если она входит в затронутый диапазон.",
+          "publishedAt": "2025-03-21T15:20:12Z",
+          "updatedAt": "2026-12-22T16:50:18Z",
+          "url": "https://github.com/advisories/GHSA-f82v-jwr5-mffw",
+          "vulnerabilities": [
+            {
+              "packageName": "next",
+              "vulnerableRange": ">= 13.0.0, < 13.5.9",
+              "fixedVersion": null
+            },
+            {
+              "packageName": "next",
+              "vulnerableRange": ">= 14.0.0, < 14.2.25",
+              "fixedVersion": null
+            },
+            {
+              "packageName": "next",
+              "vulnerableRange": ">= 15.0.0, < 15.2.3",
+              "fixedVersion": null
+            },
+            {
+              "packageName": "next",
+              "vulnerableRange": ">= 12.0.0, < 12.3.5",
+              "fixedVersion": null
+            }
+          ]
+        },
+        {
           "ghsaId": "GHSA-f3mh-rxg3-f5g2",
           "cveId": "CVE-2026-119346",
           "severity": "medium",
@@ -4144,39 +4177,6 @@
             {
               "packageName": "next",
               "vulnerableRange": ">= 9.5.0, < 15.5.13",
-              "fixedVersion": null
-            }
-          ]
-        },
-        {
-          "ghsaId": "GHSA-f82v-jwr5-mffw",
-          "cveId": "CVE-2025-29927",
-          "severity": "critical",
-          "cvss": 9.1,
-          "title": "Уязвимость GHSA-f82v-jwr5-mffw в next",
-          "summary": "Проверьте установленную версию next и обновитесь до исправленного релиза, если она входит в затронутый диапазон.",
-          "publishedAt": "2025-03-21T15:20:12Z",
-          "updatedAt": "2026-03-02T16:59:05Z",
-          "url": "https://github.com/advisories/GHSA-f82v-jwr5-mffw",
-          "vulnerabilities": [
-            {
-              "packageName": "next",
-              "vulnerableRange": ">= 13.0.0, < 13.5.9",
-              "fixedVersion": null
-            },
-            {
-              "packageName": "next",
-              "vulnerableRange": ">= 14.0.0, < 14.2.25",
-              "fixedVersion": null
-            },
-            {
-              "packageName": "next",
-              "vulnerableRange": ">= 15.0.0, < 15.2.3",
-              "fixedVersion": null
-            },
-            {
-              "packageName": "next",
-              "vulnerableRange": ">= 12.0.0, < 12.3.5",
               "fixedVersion": null
             }
           ]
@@ -7674,6 +7674,17 @@
       ],
       "events": [
         {
+          "id": "cb89a978454489",
+          "kind": "minor",
+          "priority": "P3",
+          "version": "8.2.7",
+          "title": "Vite plugin‑legacy 8.2.7: Исправлена проблема с DOM‑клоуберингом",
+          "summary": "Баг, приводящий к перезаписи DOM‑элементов, теперь устранён, что повышает надёжность сборки.",
+          "publishedAt": "2026-12-22T10:39:51Z",
+          "source": "Vite Releases",
+          "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.7"
+        },
+        {
           "id": "60918a37ccd04e",
           "kind": "major",
           "priority": "P3",
@@ -7991,17 +8002,6 @@
           "publishedAt": "2026-10-06T05:45:15Z",
           "source": "Vite Releases",
           "url": "https://github.com/vitejs/vite/releases/tag/v6.4.4"
-        },
-        {
-          "id": "2ea857e7b3cce0",
-          "kind": "major",
-          "priority": "P2",
-          "version": "8.3.2",
-          "title": "Vite v8.3.2: исправления багов и обновления зависимостей",
-          "summary": "Обновляет внутренние зависимости и исправляет проблемы с CSS и sourcemaps.",
-          "publishedAt": "2026-10-01T10:14:36Z",
-          "source": "Vite Releases",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.3.2"
         }
       ]
     },
@@ -10141,15 +10141,15 @@
       "packageNames": [
         "@reduxjs/toolkit"
       ],
-      "latestVersion": "2.16.0",
-      "latestPublishedAt": "2026-11-29T22:19:00.091Z",
+      "latestVersion": "2.17.0",
+      "latestPublishedAt": "2026-12-22T23:04:49.942Z",
       "npmUrl": "https://www.npmjs.com/package/@reduxjs/toolkit",
       "repositoryUrl": "https://github.com/reduxjs/redux-toolkit",
       "packages": [
         {
           "name": "@reduxjs/toolkit",
-          "latestVersion": "2.16.0",
-          "latestPublishedAt": "2026-11-29T22:19:00.091Z",
+          "latestVersion": "2.17.0",
+          "latestPublishedAt": "2026-12-22T23:04:49.942Z",
           "npmUrl": "https://www.npmjs.com/package/@reduxjs/toolkit",
           "compatibility": [
             {
@@ -10201,9 +10201,9 @@
               "deprecated": null
             },
             {
-              "range": ">=2.5.0 <=2.16.0",
+              "range": ">=2.5.0 <=2.17.0",
               "minVersion": "2.5.0",
-              "maxVersion": "2.16.0",
+              "maxVersion": "2.17.0",
               "peerDependencies": {
                 "react": "^16.9.0 || ^17.0.0 || ^18 || ^19"
               },
@@ -10215,6 +10215,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "2.17.0",
+              "publishedAt": "2026-12-22T23:04:49.942Z"
+            },
             {
               "version": "2.16.0",
               "publishedAt": "2026-11-29T22:19:00.091Z"
@@ -10520,6 +10524,17 @@
       ],
       "advisories": [],
       "events": [
+        {
+          "id": "2163c7d0e44642",
+          "kind": "minor",
+          "priority": "P1",
+          "version": "2.17.0",
+          "title": "Redux Toolkit 2.17.0: Улучшения производительности и исправления RTK Query",
+          "summary": "Обновление Immer и Reselect, ускорение RTK Query, исправление багов с rehydration и mutations.",
+          "publishedAt": "2026-12-22T23:05:30Z",
+          "source": "Redux Toolkit Releases",
+          "url": "https://github.com/reduxjs/redux-toolkit/releases/tag/v2.17.0"
+        },
         {
           "id": "a9d5c7eb3e9021",
           "kind": "major",
@@ -12675,15 +12690,15 @@
         "storybook",
         "@storybook/react"
       ],
-      "latestVersion": "11.0.7",
-      "latestPublishedAt": "2026-12-16T15:57:08.503Z",
+      "latestVersion": "11.1.0",
+      "latestPublishedAt": "2026-12-22T14:49:13.502Z",
       "npmUrl": "https://www.npmjs.com/package/storybook",
       "repositoryUrl": "https://github.com/storybookjs/storybook",
       "packages": [
         {
           "name": "storybook",
-          "latestVersion": "11.0.7",
-          "latestPublishedAt": "2026-12-16T15:57:08.503Z",
+          "latestVersion": "11.1.0",
+          "latestPublishedAt": "2026-12-22T14:49:13.502Z",
           "npmUrl": "https://www.npmjs.com/package/storybook",
           "compatibility": [
             {
@@ -12696,9 +12711,9 @@
               "deprecated": null
             },
             {
-              "range": ">=8.4.0 <=11.0.7",
+              "range": ">=8.4.0 <=11.1.0",
               "minVersion": "8.4.0",
-              "maxVersion": "11.0.7",
+              "maxVersion": "11.1.0",
               "peerDependencies": {
                 "prettier": "^2 || ^3"
               },
@@ -12710,6 +12725,14 @@
             }
           ],
           "versions": [
+            {
+              "version": "11.1.0",
+              "publishedAt": "2026-12-22T14:49:13.502Z"
+            },
+            {
+              "version": "11.0.8",
+              "publishedAt": "2026-12-22T10:40:32.928Z"
+            },
             {
               "version": "11.0.7",
               "publishedAt": "2026-12-16T15:57:08.503Z"
@@ -13542,8 +13565,8 @@
         },
         {
           "name": "@storybook/react",
-          "latestVersion": "11.0.7",
-          "latestPublishedAt": "2026-12-16T15:49:26.192Z",
+          "latestVersion": "11.1.0",
+          "latestPublishedAt": "2026-12-22T14:44:29.664Z",
           "npmUrl": "https://www.npmjs.com/package/@storybook/react",
           "compatibility": [
             {
@@ -16503,9 +16526,45 @@
               "optionalPeers": [],
               "nodeRange": null,
               "deprecated": null
+            },
+            {
+              "range": "11.0.8",
+              "minVersion": "11.0.8",
+              "maxVersion": "11.0.8",
+              "peerDependencies": {
+                "react": "^18.0.0 || ^19.0.0",
+                "react-dom": "^18.0.0 || ^19.0.0",
+                "storybook": "^11.0.8",
+                "typescript": "^5.9.0 || ^6.0.0 || ^7.0.0"
+              },
+              "optionalPeers": [],
+              "nodeRange": null,
+              "deprecated": null
+            },
+            {
+              "range": "11.1.0",
+              "minVersion": "11.1.0",
+              "maxVersion": "11.1.0",
+              "peerDependencies": {
+                "react": "^18.0.0 || ^19.0.0",
+                "react-dom": "^18.0.0 || ^19.0.0",
+                "storybook": "^11.1.0",
+                "typescript": "^5.9.0 || ^6.0.0 || ^7.0.0"
+              },
+              "optionalPeers": [],
+              "nodeRange": null,
+              "deprecated": null
             }
           ],
           "versions": [
+            {
+              "version": "11.1.0",
+              "publishedAt": "2026-12-22T14:44:29.664Z"
+            },
+            {
+              "version": "11.0.8",
+              "publishedAt": "2026-12-22T10:34:49.566Z"
+            },
             {
               "version": "11.0.7",
               "publishedAt": "2026-12-16T15:49:26.192Z"
@@ -17467,6 +17526,28 @@
         }
       ],
       "events": [
+        {
+          "id": "088dfa47b097ca",
+          "kind": "minor",
+          "priority": "P1",
+          "version": "11.1.0",
+          "title": "Storybook 11.1.0: TypeScript 7.1, быстрый боковой список и лёгкий сервер",
+          "summary": "Поддержка TypeScript 7.1 для React и Svelte, ускорение боковой панели и снижение потребления памяти при idle‑режиме сервера.",
+          "publishedAt": "2026-12-22T14:51:05Z",
+          "source": "Storybook Releases",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/v11.1.0"
+        },
+        {
+          "id": "384a6d7d0523ce",
+          "kind": "major",
+          "priority": "P3",
+          "version": "11.0.8",
+          "title": "Storybook Releases: выпуск v11.0.8",
+          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "publishedAt": "2026-12-22T10:34:50Z",
+          "source": "Storybook Releases",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.8"
+        },
         {
           "id": "b2f60a3197b25f",
           "kind": "minor",

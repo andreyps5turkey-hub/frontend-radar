@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T12:15:49.225Z",
+  "timezone": "Europe/Moscow",
+  "windowHours": 26,
+  "sourcesChecked": 32,
+  "sourceHealth": {
+    "attempted": 32,
+    "succeeded": 32,
+    "failed": []
+  },
+  "status": "active",
+  "summary": "Сегодня в окне релизов появились обновления Storybook 11.1.0 и Redux Toolkit 2.17.0, которые содержат значимые улучшения и исправления. Также стоит обратить внимание на Vite plugin‑legacy 8.2.7, где исправлена проблема с DOM‑клоуберингом.",
+  "items": [
+    {
+      "priority": "P1",
+      "title": "Storybook 11.1.0: TypeScript 7.1, быстрый боковой список и лёгкий сервер",
+      "source": "Storybook Releases",
+      "publishedAt": "2026-12-22T14:51:05Z",
+      "whyImportant": "Поддержка TypeScript 7.1 для React и Svelte, ускорение боковой панели и снижение потребления памяти при idle‑режиме сервера.",
+      "audience": "Разработчики, использующие Storybook",
+      "nextStep": "Обновить Storybook до версии 11.1.0 и проверить совместимость с текущими Addons.",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.1.0",
+      "tags": [
+        "Storybook",
+        "TypeScript",
+        "DevServer"
+      ],
+      "changeType": "minor",
+      "technologies": [
+        "typescript",
+        "storybook",
+        "react"
+      ],
+      "packages": [
+        {
+          "name": "storybook",
+          "releasedVersion": "v11.1.0",
+          "affectedRange": null,
+          "fixedVersion": null
+        },
+        {
+          "name": "@storybook/react",
+          "releasedVersion": "v11.1.0",
+          "affectedRange": null,
+          "fixedVersion": null
+        }
+      ],
+      "risk": "unknown",
+      "effort": "days",
+      "actionItems": [
+        "Проверить совместимость с текущими Addons",
+        "Обновить конфигурацию TypeScript",
+        "Тестировать производительность боковой панели"
+      ],
+      "detailsConfidence": "source"
+    },
+    {
+      "priority": "P1",
+      "title": "Redux Toolkit 2.17.0: Улучшения производительности и исправления RTK Query",
+      "source": "Redux Toolkit Releases",
+      "publishedAt": "2026-12-22T23:05:30Z",
+      "whyImportant": "Обновление Immer и Reselect, ускорение RTK Query, исправление багов с rehydration и mutations.",
+      "audience": "Разработчики, использующие Redux Toolkit",
+      "nextStep": "Обновить @reduxjs/toolkit до версии 2.17.0 и проверить работу RTK Query.",
+      "url": "https://github.com/reduxjs/redux-toolkit/releases/tag/v2.17.0",
+      "tags": [
+        "Redux",
+        "RTK",
+        "Immer",
+        "Reselect"
+      ],
+      "changeType": "minor",
+      "technologies": [
+        "redux"
+      ],
+      "packages": [
+        {
+          "name": "@reduxjs/toolkit",
+          "releasedVersion": "v2.17.0",
+          "affectedRange": null,
+          "fixedVersion": null
+        }
+      ],
+      "risk": "unknown",
+      "effort": "days",
+      "actionItems": [
+        "Обновить пакет @reduxjs/toolkit",
+        "Проверить работу RTK Query после обновления",
+        "Тестировать производительность обновлений"
+      ],
+      "detailsConfidence": "source"
+    }
+  ],
+  "readLater": [
+    {
+      "priority": "P3",
+      "title": "Vite plugin‑legacy 8.2.7: Исправлена проблема с DOM‑клоуберингом",
+      "source": "Vite Releases",
+      "publishedAt": "2026-12-22T10:39:51Z",
+      "whyImportant": "Баг, приводящий к перезаписи DOM‑элементов, теперь устранён, что повышает надёжность сборки.",
+      "audience": "Разработчики, использующие Vite plugin‑legacy",
+      "nextStep": "Обновить plugin‑legacy до версии 8.2.7 и проверить корректность рендеринга.",
+      "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.7",
+      "tags": [
+        "Vite",
+        "plugin-legacy",
+        "DOM"
+      ],
+      "changeType": "minor",
+      "technologies": [
+        "vite"
+      ],
+      "packages": [
+        {
+          "name": "vite",
+          "releasedVersion": null,
+          "affectedRange": null,
+          "fixedVersion": null
+        },
+        {
+          "name": "@vitejs/plugin-legacy",
+          "releasedVersion": "v8.2.7",
+          "affectedRange": null,
+          "fixedVersion": null
+        }
+      ],
+      "risk": "unknown",
+      "effort": "minutes",
+      "actionItems": [
+        "Обновить пакет @vitejs/plugin-legacy",
+        "Проверить рендеринг старых компонентов"
+      ],
+      "detailsConfidence": "source"
+    },
+    {
+      "priority": "P3",
+      "title": "Storybook Releases: выпуск v11.0.8",
+      "source": "Storybook Releases",
+      "publishedAt": "2026-12-22T10:34:50Z",
+      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+      "audience": "Команды, использующие инструменты из экосистемы Storybook Releases.",
+      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.0.8",
+      "tags": [
+        "storybook",
+        "обновление"
+      ],
+      "changeType": "breaking",
+      "technologies": [
+        "storybook"
+      ],
+      "packages": [
+        {
+          "name": "storybook",
+          "releasedVersion": "v11.0.8",
+          "affectedRange": null,
+          "fixedVersion": null
+        },
+        {
+          "name": "@storybook/react",
+          "releasedVersion": null,
+          "affectedRange": null,
+          "fixedVersion": null
+        }
+      ],
+      "risk": "low",
+      "effort": "minutes",
+      "actionItems": [
+        "Проверить список изменений в первоисточнике.",
+        "Протестировать обновление в отдельной ветке."
+      ],
+      "detailsConfidence": "inferred"
+    }
+  ]
+}
