@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T11:55:23.136Z",
+  "generatedAt": "2026-12-24T12:24:03.579Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -7680,10 +7680,10 @@
         {
           "id": "66cc6720c98133",
           "kind": "minor",
-          "priority": 1,
+          "priority": "P1",
           "version": "8.4.6",
-          "title": "Vite Releases: выпуск v8.4.6",
-          "summary": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+          "title": "Vite 8.4.6 – исправления и обновления зависимостей",
+          "summary": "Выполнено исправление багов, связанных с кешированием URL, обновлены зависимости rolldown и улучшена работа с Windows.",
           "publishedAt": "2026-12-24T05:12:18Z",
           "source": "Vite Releases",
           "url": "https://github.com/vitejs/vite/releases/tag/v8.4.6"

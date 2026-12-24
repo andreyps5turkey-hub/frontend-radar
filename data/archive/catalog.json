@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T11:55:13.518Z",
+  "updatedAt": "2026-12-24T12:23:42.624Z",
   "issues": [
     {
       "schemaVersion": 2,
       "date": "2026-12-24",
-      "generatedAt": "2026-12-24T11:55:13.518Z",
+      "generatedAt": "2026-12-24T12:23:42.624Z",
       "timezone": "Europe/Moscow",
       "windowHours": 26,
       "sourcesChecked": 32,
@@ -15,20 +15,21 @@
         "failed": []
       },
       "status": "active",
-      "summary": "Автоматическая подборка собрана в резервном режиме. Проверьте релизы по ссылкам на первоисточники.",
+      "summary": "В окне дня обновились Stylelint и Vite. Обе версии содержат исправления и небольшие улучшения, но не требуют срочных действий.",
       "items": [
         {
-          "priority": "P2",
-          "title": "Stylelint Releases: выпуск 18.3.0",
+          "priority": "P1",
+          "title": "Stylelint 18.3.0 – новые опции и исправления",
           "source": "Stylelint Releases",
           "publishedAt": "2026-12-23T12:19:19Z",
-          "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "audience": "Команды, использующие инструменты из экосистемы Stylelint Releases.",
-          "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+          "whyImportant": "Добавлена новая опция `except: [\"with-alpha-component\"]` в правило `color-function-alias-notation` и исправлено 8 ошибок, включая проблемы с кешированием и автокоррекцией.",
+          "audience": "Разработчики, использующие Stylelint",
+          "nextStep": "Проверьте совместимость с текущими конфигурациями и обновите до версии 18.3.0.",
           "url": "https://github.com/stylelint/stylelint/releases/tag/18.3.0",
           "tags": [
             "stylelint",
-            "обновление"
+            "linting",
+            "css"
           ],
           "changeType": "minor",
           "technologies": [
@@ -42,31 +43,32 @@
               "fixedVersion": null
             }
           ],
-          "risk": "low",
-          "effort": "minutes",
+          "risk": "unknown",
+          "effort": "days",
           "actionItems": [
-            "Проверить список изменений в первоисточнике.",
-            "Протестировать обновление в отдельной ветке."
+            "Проверить наличие конфликта с текущими правилами",
+            "Обновить пакет stylelint до 18.3.0",
+            "Запустить тесты linting"
           ],
-          "detailsConfidence": "inferred"
+          "detailsConfidence": "source"
         },
         {
-          "priority": "P2",
-          "title": "Vite Releases: выпуск v8.4.6",
+          "priority": "P1",
+          "title": "Vite 8.4.6 – исправления и обновления зависимостей",
           "source": "Vite Releases",
           "publishedAt": "2026-12-24T05:12:18Z",
-          "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "audience": "Команды, использующие инструменты из экосистемы Vite Releases.",
-          "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+          "whyImportant": "Выполнено исправление багов, связанных с кешированием URL, обновлены зависимости rolldown и улучшена работа с Windows.",
+          "audience": "Разработчики, использующие Vite",
+          "nextStep": "Обновите Vite до версии 8.4.6 и проверьте сборку проекта.",
           "url": "https://github.com/vitejs/vite/releases/tag/v8.4.6",
           "tags": [
             "vite",
-            "обновление"
+            "build",
+            "js"
           ],
           "changeType": "minor",
           "technologies": [
-            "vite",
-            "platform"
+            "vite"
           ],
           "packages": [
             {
@@ -77,18 +79,18 @@
             },
             {
               "name": "@vitejs/plugin-legacy",
-              "releasedVersion": null,
+              "releasedVersion": "v8.4.6",
               "affectedRange": null,
               "fixedVersion": null
             }
           ],
-          "risk": "low",
-          "effort": "minutes",
+          "risk": "unknown",
+          "effort": "days",
           "actionItems": [
-            "Проверить список изменений в первоисточнике.",
-            "Протестировать обновление в отдельной ветке."
+            "Обновить пакет vite до 8.4.6",
+            "Проверить сборку проекта на Windows"
           ],
-          "detailsConfidence": "inferred"
+          "detailsConfidence": "source"
         }
       ],
       "readLater": [
@@ -134,39 +136,6 @@
           "audience": "Команды, которые поддерживают приложения на Next.js.",
           "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
           "url": "https://github.com/vercel/next.js/security/advisories/GHSA-8887-pcm3-cj28",
-          "tags": [
-            "next.js",
-            "безопасность"
-          ],
-          "changeType": "breaking",
-          "technologies": [
-            "nextjs"
-          ],
-          "packages": [
-            {
-              "name": "next",
-              "releasedVersion": null,
-              "affectedRange": null,
-              "fixedVersion": null
-            }
-          ],
-          "risk": "low",
-          "effort": "minutes",
-          "actionItems": [
-            "Проверить список изменений в первоисточнике.",
-            "Протестировать обновление в отдельной ветке."
-          ],
-          "detailsConfidence": "inferred"
-        },
-        {
-          "priority": "P3",
-          "title": "Новый материал от Next.js Security",
-          "source": "Next.js Security",
-          "publishedAt": "2026-12-15T21:24:14Z",
-          "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "audience": "Команды, которые поддерживают приложения на Next.js.",
-          "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-          "url": "https://github.com/vercel/next.js/security/advisories/GHSA-v7pf-f7p7-pj9g",
           "tags": [
             "next.js",
             "безопасность"
