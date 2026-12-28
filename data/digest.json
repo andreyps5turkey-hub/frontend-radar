@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T13:39:21.208Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-28T22:23:33.222Z",
   "timezone": "Europe/Moscow",
   "windowHours": 26,
   "sourcesChecked": 32,
@@ -11,37 +11,36 @@
     "failed": []
   },
   "status": "active",
-  "summary": "Storybook v11.1.1 вышел с несколькими исправлениями и улучшениями.",
+  "summary": "В сегодняшнем выпуске Frontend Radar обновления Storybook и typescript-eslint. Обновления включают исправления и новые возможности. Проверьте совместимость и обновите зависимости.",
   "items": [
     {
       "priority": "P1",
-      "title": "Storybook v11.1.1 – обновление с исправлениями",
+      "title": "Storybook v11.1.2 – обновления и исправления",
       "source": "Storybook Releases",
-      "publishedAt": "2026-12-28T08:18:35Z",
-      "whyImportant": "Обновление устраняет несколько багов, повышая стабильность и корректность работы Storybook.",
-      "audience": "frontend разработчики, работающие с Storybook",
-      "nextStep": "Обновить Storybook до версии 11.1.1 и проверить работу компонентов в проекте.",
-      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.1.1",
+      "publishedAt": "2026-12-28T14:14:50Z",
+      "whyImportant": "Включены исправления в Addon A11y, Vitest и Docs, а также улучшения для Angular.",
+      "audience": "frontend‑разработчики, использующие Storybook",
+      "nextStep": "Обновите пакет storybook до версии 11.1.2 и проверьте работу автотестов и документации.",
+      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.1.2",
       "tags": [
         "Storybook",
-        "release"
+        "UI",
+        "документация"
       ],
       "changeType": "minor",
       "technologies": [
-        "vite",
-        "storybook",
-        "react"
+        "storybook"
       ],
       "packages": [
         {
           "name": "storybook",
-          "releasedVersion": "v11.1.1",
+          "releasedVersion": "11.1.2",
           "affectedRange": null,
           "fixedVersion": null
         },
         {
           "name": "@storybook/react",
-          "releasedVersion": "v11.1.1",
+          "releasedVersion": "11.1.2",
           "affectedRange": null,
           "fixedVersion": null
         }
@@ -49,9 +48,51 @@
       "risk": "unknown",
       "effort": "days",
       "actionItems": [
-        "Проверить совместимость с текущими компонентами",
-        "Обновить зависимость в package.json",
-        "Запустить тесты"
+        "Проверить совместимость с текущими Addons",
+        "Запустить автотесты",
+        "Обновить зависимость в package.json"
+      ],
+      "detailsConfidence": "source"
+    },
+    {
+      "priority": "P1",
+      "title": "typescript-eslint v8.79.0 – новые возможности и исправления",
+      "source": "typescript-eslint Releases",
+      "publishedAt": "2026-12-28T20:50:17Z",
+      "whyImportant": "Добавлены новые возможности в typescript-estree и исправлены ошибки в работе с native backends.",
+      "audience": "frontend‑разработчики, использующие ESLint с TypeScript",
+      "nextStep": "Обновите @typescript-eslint/parser до версии 8.79.0 и проверьте конфигурацию линтера.",
+      "url": "https://github.com/typescript-eslint/typescript-eslint/releases/tag/v8.79.0",
+      "tags": [
+        "ESLint",
+        "TypeScript",
+        "linting"
+      ],
+      "changeType": "minor",
+      "technologies": [
+        "typescript",
+        "quality"
+      ],
+      "packages": [
+        {
+          "name": "typescript-eslint",
+          "releasedVersion": "8.79.0",
+          "affectedRange": null,
+          "fixedVersion": null
+        },
+        {
+          "name": "@typescript-eslint/parser",
+          "releasedVersion": "8.79.0",
+          "affectedRange": null,
+          "fixedVersion": null
+        }
+      ],
+      "risk": "unknown",
+      "effort": "days",
+      "actionItems": [
+        "Обновить пакет @typescript-eslint/parser",
+        "Проверить конфигурацию ESLint",
+        "Запустить тесты линтера"
       ],
       "detailsConfidence": "source"
     }

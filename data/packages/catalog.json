@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T13:39:30.339Z",
+  "generatedAt": "2026-12-28T22:23:41.350Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -12706,15 +12706,15 @@
         "storybook",
         "@storybook/react"
       ],
-      "latestVersion": "11.1.1",
-      "latestPublishedAt": "2026-12-28T08:16:27.400Z",
+      "latestVersion": "11.1.2",
+      "latestPublishedAt": "2026-12-28T14:13:26.842Z",
       "npmUrl": "https://www.npmjs.com/package/storybook",
       "repositoryUrl": "https://github.com/storybookjs/storybook",
       "packages": [
         {
           "name": "storybook",
-          "latestVersion": "11.1.1",
-          "latestPublishedAt": "2026-12-28T08:16:27.400Z",
+          "latestVersion": "11.1.2",
+          "latestPublishedAt": "2026-12-28T14:13:26.842Z",
           "npmUrl": "https://www.npmjs.com/package/storybook",
           "compatibility": [
             {
@@ -12727,9 +12727,9 @@
               "deprecated": null
             },
             {
-              "range": ">=8.4.0 <=11.1.1",
+              "range": ">=8.4.0 <=11.1.2",
               "minVersion": "8.4.0",
-              "maxVersion": "11.1.1",
+              "maxVersion": "11.1.2",
               "peerDependencies": {
                 "prettier": "^2 || ^3"
               },
@@ -12741,6 +12741,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "11.1.2",
+              "publishedAt": "2026-12-28T14:13:26.842Z"
+            },
             {
               "version": "11.1.1",
               "publishedAt": "2026-12-28T08:16:27.400Z"
@@ -13585,8 +13589,8 @@
         },
         {
           "name": "@storybook/react",
-          "latestVersion": "11.1.1",
-          "latestPublishedAt": "2026-12-28T08:13:03.387Z",
+          "latestVersion": "11.1.2",
+          "latestPublishedAt": "2026-12-28T14:09:05.260Z",
           "npmUrl": "https://www.npmjs.com/package/@storybook/react",
           "compatibility": [
             {
@@ -16588,9 +16592,27 @@
               "optionalPeers": [],
               "nodeRange": null,
               "deprecated": null
+            },
+            {
+              "range": "11.1.2",
+              "minVersion": "11.1.2",
+              "maxVersion": "11.1.2",
+              "peerDependencies": {
+                "react": "^18.0.0 || ^19.0.0",
+                "react-dom": "^18.0.0 || ^19.0.0",
+                "storybook": "^11.1.2",
+                "typescript": "^5.9.0 || ^6.0.0 || ^7.0.0"
+              },
+              "optionalPeers": [],
+              "nodeRange": null,
+              "deprecated": null
             }
           ],
           "versions": [
+            {
+              "version": "11.1.2",
+              "publishedAt": "2026-12-28T14:09:05.260Z"
+            },
             {
               "version": "11.1.1",
               "publishedAt": "2026-12-28T08:13:03.387Z"
@@ -17564,6 +17586,17 @@
         }
       ],
       "events": [
+        {
+          "id": "0ea2928bf9352a",
+          "kind": "minor",
+          "priority": "P1",
+          "version": "11.1.2",
+          "title": "Storybook v11.1.2 – обновления и исправления",
+          "summary": "Включены исправления в Addon A11y, Vitest и Docs, а также улучшения для Angular.",
+          "publishedAt": "2026-12-28T14:14:50Z",
+          "source": "Storybook Releases",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/v11.1.2"
+        },
         {
           "id": "5fd26ec6984425",
           "kind": "minor",
