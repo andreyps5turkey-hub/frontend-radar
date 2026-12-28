@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T18:02:29.447Z",
+  "generatedAt": "2026-12-28T13:39:30.339Z",
   "sourceHealth": {
     "attempted": 28,
     "succeeded": 28,
@@ -10603,15 +10603,15 @@
       "packageNames": [
         "@tanstack/react-query"
       ],
-      "latestVersion": "5.108.11",
-      "latestPublishedAt": "2026-12-27T07:49:35.854Z",
+      "latestVersion": "5.109.0",
+      "latestPublishedAt": "2026-12-27T20:30:29.657Z",
       "npmUrl": "https://www.npmjs.com/package/@tanstack/react-query",
       "repositoryUrl": "https://github.com/TanStack/query",
       "packages": [
         {
           "name": "@tanstack/react-query",
-          "latestVersion": "5.108.11",
-          "latestPublishedAt": "2026-12-27T07:49:35.854Z",
+          "latestVersion": "5.109.0",
+          "latestPublishedAt": "2026-12-27T20:30:29.657Z",
           "npmUrl": "https://www.npmjs.com/package/@tanstack/react-query",
           "compatibility": [
             {
@@ -10668,9 +10668,9 @@
               "deprecated": null
             },
             {
-              "range": ">=5.52.1 <=5.108.11",
+              "range": ">=5.52.1 <=5.109.0",
               "minVersion": "5.52.1",
-              "maxVersion": "5.108.11",
+              "maxVersion": "5.109.0",
               "peerDependencies": {
                 "react": "^18 || ^19"
               },
@@ -10680,6 +10680,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "5.109.0",
+              "publishedAt": "2026-12-27T20:30:29.657Z"
+            },
             {
               "version": "5.108.11",
               "publishedAt": "2026-12-27T07:49:35.854Z"
@@ -12702,15 +12706,15 @@
         "storybook",
         "@storybook/react"
       ],
-      "latestVersion": "11.1.0",
-      "latestPublishedAt": "2026-12-22T14:49:13.502Z",
+      "latestVersion": "11.1.1",
+      "latestPublishedAt": "2026-12-28T08:16:27.400Z",
       "npmUrl": "https://www.npmjs.com/package/storybook",
       "repositoryUrl": "https://github.com/storybookjs/storybook",
       "packages": [
         {
           "name": "storybook",
-          "latestVersion": "11.1.0",
-          "latestPublishedAt": "2026-12-22T14:49:13.502Z",
+          "latestVersion": "11.1.1",
+          "latestPublishedAt": "2026-12-28T08:16:27.400Z",
           "npmUrl": "https://www.npmjs.com/package/storybook",
           "compatibility": [
             {
@@ -12723,9 +12727,9 @@
               "deprecated": null
             },
             {
-              "range": ">=8.4.0 <=11.1.0",
+              "range": ">=8.4.0 <=11.1.1",
               "minVersion": "8.4.0",
-              "maxVersion": "11.1.0",
+              "maxVersion": "11.1.1",
               "peerDependencies": {
                 "prettier": "^2 || ^3"
               },
@@ -12737,6 +12741,10 @@
             }
           ],
           "versions": [
+            {
+              "version": "11.1.1",
+              "publishedAt": "2026-12-28T08:16:27.400Z"
+            },
             {
               "version": "11.1.0",
               "publishedAt": "2026-12-22T14:49:13.502Z"
@@ -13577,8 +13585,8 @@
         },
         {
           "name": "@storybook/react",
-          "latestVersion": "11.1.0",
-          "latestPublishedAt": "2026-12-22T14:44:29.664Z",
+          "latestVersion": "11.1.1",
+          "latestPublishedAt": "2026-12-28T08:13:03.387Z",
           "npmUrl": "https://www.npmjs.com/package/@storybook/react",
           "compatibility": [
             {
@@ -16566,9 +16574,27 @@
               "optionalPeers": [],
               "nodeRange": null,
               "deprecated": null
+            },
+            {
+              "range": "11.1.1",
+              "minVersion": "11.1.1",
+              "maxVersion": "11.1.1",
+              "peerDependencies": {
+                "react": "^18.0.0 || ^19.0.0",
+                "react-dom": "^18.0.0 || ^19.0.0",
+                "storybook": "^11.1.1",
+                "typescript": "^5.9.0 || ^6.0.0 || ^7.0.0"
+              },
+              "optionalPeers": [],
+              "nodeRange": null,
+              "deprecated": null
             }
           ],
           "versions": [
+            {
+              "version": "11.1.1",
+              "publishedAt": "2026-12-28T08:13:03.387Z"
+            },
             {
               "version": "11.1.0",
               "publishedAt": "2026-12-22T14:44:29.664Z"
@@ -17538,6 +17564,17 @@
         }
       ],
       "events": [
+        {
+          "id": "5fd26ec6984425",
+          "kind": "minor",
+          "priority": "P1",
+          "version": "11.1.1",
+          "title": "Storybook v11.1.1 – обновление с исправлениями",
+          "summary": "Обновление устраняет несколько багов, повышая стабильность и корректность работы Storybook.",
+          "publishedAt": "2026-12-28T08:18:35Z",
+          "source": "Storybook Releases",
+          "url": "https://github.com/storybookjs/storybook/releases/tag/v11.1.1"
+        },
         {
           "id": "088dfa47b097ca",
           "kind": "minor",
