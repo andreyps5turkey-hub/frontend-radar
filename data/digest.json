@@ -1,124 +1,42 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-28T22:23:33.222Z",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T12:14:04.470Z",
   "timezone": "Europe/Moscow",
   "windowHours": 26,
-  "sourcesChecked": 32,
+  "sourcesChecked": 31,
   "sourceHealth": {
     "attempted": 32,
-    "succeeded": 32,
-    "failed": []
+    "succeeded": 31,
+    "failed": [
+      "Веб-стандарты"
+    ]
   },
   "status": "active",
-  "summary": "В сегодняшнем выпуске Frontend Radar обновления Storybook и typescript-eslint. Обновления включают исправления и новые возможности. Проверьте совместимость и обновите зависимости.",
+  "summary": "Автоматическая подборка собрана в резервном режиме. Проверьте релизы по ссылкам на первоисточники.",
   "items": [
     {
-      "priority": "P1",
-      "title": "Storybook v11.1.2 – обновления и исправления",
-      "source": "Storybook Releases",
-      "publishedAt": "2026-12-28T14:14:50Z",
-      "whyImportant": "Включены исправления в Addon A11y, Vitest и Docs, а также улучшения для Angular.",
-      "audience": "frontend‑разработчики, использующие Storybook",
-      "nextStep": "Обновите пакет storybook до версии 11.1.2 и проверьте работу автотестов и документации.",
-      "url": "https://github.com/storybookjs/storybook/releases/tag/v11.1.2",
+      "priority": "P2",
+      "title": "SWC Releases: выпуск v0.1.29",
+      "source": "SWC Releases",
+      "publishedAt": "2026-12-30T08:21:46Z",
+      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+      "audience": "Команды, использующие инструменты из экосистемы SWC Releases.",
+      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+      "url": "https://github.com/swc-project/swc/releases/tag/%40swc%2Ftypes%40v0.1.29",
       "tags": [
-        "Storybook",
-        "UI",
-        "документация"
-      ],
-      "changeType": "minor",
-      "technologies": [
-        "storybook"
-      ],
-      "packages": [
-        {
-          "name": "storybook",
-          "releasedVersion": "11.1.2",
-          "affectedRange": null,
-          "fixedVersion": null
-        },
-        {
-          "name": "@storybook/react",
-          "releasedVersion": "11.1.2",
-          "affectedRange": null,
-          "fixedVersion": null
-        }
-      ],
-      "risk": "unknown",
-      "effort": "days",
-      "actionItems": [
-        "Проверить совместимость с текущими Addons",
-        "Запустить автотесты",
-        "Обновить зависимость в package.json"
-      ],
-      "detailsConfidence": "source"
-    },
-    {
-      "priority": "P1",
-      "title": "typescript-eslint v8.79.0 – новые возможности и исправления",
-      "source": "typescript-eslint Releases",
-      "publishedAt": "2026-12-28T20:50:17Z",
-      "whyImportant": "Добавлены новые возможности в typescript-estree и исправлены ошибки в работе с native backends.",
-      "audience": "frontend‑разработчики, использующие ESLint с TypeScript",
-      "nextStep": "Обновите @typescript-eslint/parser до версии 8.79.0 и проверьте конфигурацию линтера.",
-      "url": "https://github.com/typescript-eslint/typescript-eslint/releases/tag/v8.79.0",
-      "tags": [
-        "ESLint",
-        "TypeScript",
-        "linting"
+        "swc",
+        "обновление"
       ],
       "changeType": "minor",
       "technologies": [
         "typescript",
-        "quality"
+        "vite"
       ],
       "packages": [
         {
-          "name": "typescript-eslint",
-          "releasedVersion": "8.79.0",
-          "affectedRange": null,
-          "fixedVersion": null
-        },
-        {
-          "name": "@typescript-eslint/parser",
-          "releasedVersion": "8.79.0",
-          "affectedRange": null,
-          "fixedVersion": null
-        }
-      ],
-      "risk": "unknown",
-      "effort": "days",
-      "actionItems": [
-        "Обновить пакет @typescript-eslint/parser",
-        "Проверить конфигурацию ESLint",
-        "Запустить тесты линтера"
-      ],
-      "detailsConfidence": "source"
-    }
-  ],
-  "readLater": [
-    {
-      "priority": "P3",
-      "title": "Новый материал от Next.js Security",
-      "source": "Next.js Security",
-      "publishedAt": "2026-12-15T21:24:12Z",
-      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-      "audience": "Команды, которые поддерживают приложения на Next.js.",
-      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-      "url": "https://github.com/vercel/next.js/security/advisories/GHSA-7v27-pfr2-q832",
-      "tags": [
-        "next.js",
-        "безопасность"
-      ],
-      "changeType": "minor",
-      "technologies": [
-        "nextjs"
-      ],
-      "packages": [
-        {
-          "name": "next",
-          "releasedVersion": null,
+          "name": "@swc/core",
+          "releasedVersion": "v0.1.29",
           "affectedRange": null,
           "fixedVersion": null
         }
@@ -130,32 +48,79 @@
         "Протестировать обновление в отдельной ветке."
       ],
       "detailsConfidence": "inferred"
+    }
+  ],
+  "readLater": [
+    {
+      "priority": "P3",
+      "title": "Node.js Releases: выпуск 26.15.0",
+      "source": "Node.js Releases",
+      "publishedAt": "2026-12-09T08:56:45Z",
+      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+      "audience": "Команды, использующие инструменты из экосистемы Node.js Releases.",
+      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+      "url": "https://github.com/nodejs/node/releases/tag/v26.15.0",
+      "tags": [
+        "node.js",
+        "обновление"
+      ],
+      "changeType": "minor",
+      "technologies": [
+        "platform"
+      ],
+      "packages": [],
+      "risk": "low",
+      "effort": "minutes",
+      "actionItems": [
+        "Проверить список изменений в первоисточнике.",
+        "Протестировать обновление в отдельной ветке."
+      ],
+      "detailsConfidence": "inferred"
     },
     {
       "priority": "P3",
-      "title": "Новый материал от Next.js Security",
-      "source": "Next.js Security",
-      "publishedAt": "2026-12-15T21:24:11Z",
+      "title": "Node.js Releases: выпуск 24.24.0",
+      "source": "Node.js Releases",
+      "publishedAt": "2026-12-09T08:56:39Z",
       "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-      "audience": "Команды, которые поддерживают приложения на Next.js.",
+      "audience": "Команды, использующие инструменты из экосистемы Node.js Releases.",
       "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-      "url": "https://github.com/vercel/next.js/security/advisories/GHSA-8887-pcm3-cj28",
+      "url": "https://github.com/nodejs/node/releases/tag/v24.24.0",
       "tags": [
-        "next.js",
-        "безопасность"
+        "node.js",
+        "обновление"
       ],
-      "changeType": "breaking",
+      "changeType": "minor",
       "technologies": [
-        "nextjs"
+        "platform"
       ],
-      "packages": [
-        {
-          "name": "next",
-          "releasedVersion": null,
-          "affectedRange": null,
-          "fixedVersion": null
-        }
+      "packages": [],
+      "risk": "low",
+      "effort": "minutes",
+      "actionItems": [
+        "Проверить список изменений в первоисточнике.",
+        "Протестировать обновление в отдельной ветке."
       ],
+      "detailsConfidence": "inferred"
+    },
+    {
+      "priority": "P3",
+      "title": "Node.js Releases: выпуск 22.24.0",
+      "source": "Node.js Releases",
+      "publishedAt": "2026-12-09T08:56:33Z",
+      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+      "audience": "Команды, использующие инструменты из экосистемы Node.js Releases.",
+      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+      "url": "https://github.com/nodejs/node/releases/tag/v22.24.0",
+      "tags": [
+        "node.js",
+        "обновление"
+      ],
+      "changeType": "minor",
+      "technologies": [
+        "platform"
+      ],
+      "packages": [],
       "risk": "low",
       "effort": "minutes",
       "actionItems": [
