@@ -1,32 +1,31 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T12:14:04.470Z",
+  "generatedAt": "2026-12-30T14:16:52.395Z",
   "timezone": "Europe/Moscow",
   "windowHours": 26,
-  "sourcesChecked": 31,
+  "sourcesChecked": 32,
   "sourceHealth": {
     "attempted": 32,
-    "succeeded": 31,
-    "failed": [
-      "Веб-стандарты"
-    ]
+    "succeeded": 32,
+    "failed": []
   },
   "status": "active",
-  "summary": "Автоматическая подборка собрана в резервном режиме. Проверьте релизы по ссылкам на первоисточники.",
+  "summary": "В течение дня обновление типов SWC до версии 0.1.29, чтобы они соответствовали новому AST от @swc/core.",
   "items": [
     {
       "priority": "P2",
-      "title": "SWC Releases: выпуск v0.1.29",
+      "title": "Обновление @swc/types до версии 0.1.29",
       "source": "SWC Releases",
       "publishedAt": "2026-12-30T08:21:46Z",
-      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-      "audience": "Команды, использующие инструменты из экосистемы SWC Releases.",
-      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+      "whyImportant": "Обновление типов, чтобы они соответствовали новому AST от @swc/core, предотвращая несоответствия при работе с TypeScript.",
+      "audience": "Разработчики, использующие SWC",
+      "nextStep": "Обновить пакет @swc/types до версии 0.1.29 и проверить типы в проекте.",
       "url": "https://github.com/swc-project/swc/releases/tag/%40swc%2Ftypes%40v0.1.29",
       "tags": [
-        "swc",
-        "обновление"
+        "SWC",
+        "AST",
+        "TypeScript"
       ],
       "changeType": "minor",
       "technologies": [
@@ -36,18 +35,18 @@
       "packages": [
         {
           "name": "@swc/core",
-          "releasedVersion": "v0.1.29",
+          "releasedVersion": null,
           "affectedRange": null,
           "fixedVersion": null
         }
       ],
-      "risk": "low",
-      "effort": "minutes",
+      "risk": "unknown",
+      "effort": "hours",
       "actionItems": [
-        "Проверить список изменений в первоисточнике.",
-        "Протестировать обновление в отдельной ветке."
+        "Проверить совместимость с текущим кодом",
+        "Обновить пакет @swc/types до 0.1.29"
       ],
-      "detailsConfidence": "inferred"
+      "detailsConfidence": "source"
     }
   ],
   "readLater": [
@@ -86,32 +85,6 @@
       "audience": "Команды, использующие инструменты из экосистемы Node.js Releases.",
       "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
       "url": "https://github.com/nodejs/node/releases/tag/v24.24.0",
-      "tags": [
-        "node.js",
-        "обновление"
-      ],
-      "changeType": "minor",
-      "technologies": [
-        "platform"
-      ],
-      "packages": [],
-      "risk": "low",
-      "effort": "minutes",
-      "actionItems": [
-        "Проверить список изменений в первоисточнике.",
-        "Протестировать обновление в отдельной ветке."
-      ],
-      "detailsConfidence": "inferred"
-    },
-    {
-      "priority": "P3",
-      "title": "Node.js Releases: выпуск 22.24.0",
-      "source": "Node.js Releases",
-      "publishedAt": "2026-12-09T08:56:33Z",
-      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-      "audience": "Команды, использующие инструменты из экосистемы Node.js Releases.",
-      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-      "url": "https://github.com/nodejs/node/releases/tag/v22.24.0",
       "tags": [
         "node.js",
         "обновление"
