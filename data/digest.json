@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T14:16:52.395Z",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T12:41:12.109Z",
   "timezone": "Europe/Moscow",
   "windowHours": 26,
   "sourcesChecked": 32,
@@ -11,42 +11,40 @@
     "failed": []
   },
   "status": "active",
-  "summary": "В течение дня обновление типов SWC до версии 0.1.29, чтобы они соответствовали новому AST от @swc/core.",
+  "summary": "Автоматическая подборка собрана в резервном режиме. Проверьте релизы по ссылкам на первоисточники.",
   "items": [
     {
       "priority": "P2",
-      "title": "Обновление @swc/types до версии 0.1.29",
-      "source": "SWC Releases",
-      "publishedAt": "2026-12-30T08:21:46Z",
-      "whyImportant": "Обновление типов, чтобы они соответствовали новому AST от @swc/core, предотвращая несоответствия при работе с TypeScript.",
-      "audience": "Разработчики, использующие SWC",
-      "nextStep": "Обновить пакет @swc/types до версии 0.1.29 и проверить типы в проекте.",
-      "url": "https://github.com/swc-project/swc/releases/tag/%40swc%2Ftypes%40v0.1.29",
+      "title": "DOMPurify Releases: выпуск 3.5.3",
+      "source": "DOMPurify Releases",
+      "publishedAt": "2026-12-31T11:55:59Z",
+      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+      "audience": "Команды, использующие инструменты из экосистемы DOMPurify Releases.",
+      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+      "url": "https://github.com/cure53/DOMPurify/releases/tag/3.5.3",
       "tags": [
-        "SWC",
-        "AST",
-        "TypeScript"
+        "dompurify",
+        "обновление"
       ],
       "changeType": "minor",
       "technologies": [
-        "typescript",
-        "vite"
+        "platform"
       ],
       "packages": [
         {
-          "name": "@swc/core",
-          "releasedVersion": null,
+          "name": "dompurify",
+          "releasedVersion": "3.5.3",
           "affectedRange": null,
           "fixedVersion": null
         }
       ],
-      "risk": "unknown",
-      "effort": "hours",
+      "risk": "low",
+      "effort": "minutes",
       "actionItems": [
-        "Проверить совместимость с текущим кодом",
-        "Обновить пакет @swc/types до 0.1.29"
+        "Проверить список изменений в первоисточнике.",
+        "Протестировать обновление в отдельной ветке."
       ],
-      "detailsConfidence": "source"
+      "detailsConfidence": "inferred"
     }
   ],
   "readLater": [
@@ -85,6 +83,32 @@
       "audience": "Команды, использующие инструменты из экосистемы Node.js Releases.",
       "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
       "url": "https://github.com/nodejs/node/releases/tag/v24.24.0",
+      "tags": [
+        "node.js",
+        "обновление"
+      ],
+      "changeType": "minor",
+      "technologies": [
+        "platform"
+      ],
+      "packages": [],
+      "risk": "low",
+      "effort": "minutes",
+      "actionItems": [
+        "Проверить список изменений в первоисточнике.",
+        "Протестировать обновление в отдельной ветке."
+      ],
+      "detailsConfidence": "inferred"
+    },
+    {
+      "priority": "P3",
+      "title": "Node.js Releases: выпуск 22.24.0",
+      "source": "Node.js Releases",
+      "publishedAt": "2026-12-09T08:56:33Z",
+      "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
+      "audience": "Команды, использующие инструменты из экосистемы Node.js Releases.",
+      "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+      "url": "https://github.com/nodejs/node/releases/tag/v22.24.0",
       "tags": [
         "node.js",
         "обновление"
