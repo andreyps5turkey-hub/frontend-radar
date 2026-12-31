@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T12:41:12.109Z",
+  "updatedAt": "2026-12-31T13:02:31.694Z",
   "issues": [
     {
       "schemaVersion": 2,
       "date": "2026-12-31",
-      "generatedAt": "2026-12-31T12:41:12.109Z",
+      "generatedAt": "2026-12-31T13:02:31.694Z",
       "timezone": "Europe/Moscow",
       "windowHours": 26,
       "sourcesChecked": 32,
@@ -15,20 +15,21 @@
         "failed": []
       },
       "status": "active",
-      "summary": "Автоматическая подборка собрана в резервном режиме. Проверьте релизы по ссылкам на первоисточники.",
+      "summary": "В течение дня в репозитории DOMPurify было опубликовано обновление 3.5.3, включающее исправления багов, повышающих стабильность и безопасность.",
       "items": [
         {
           "priority": "P2",
-          "title": "DOMPurify Releases: выпуск 3.5.3",
+          "title": "DOMPurify 3.5.3 – обновление",
           "source": "DOMPurify Releases",
           "publishedAt": "2026-12-31T11:55:59Z",
-          "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "audience": "Команды, использующие инструменты из экосистемы DOMPurify Releases.",
-          "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
+          "whyImportant": "Исправлены ошибки, влияющие на корректную работу очистки HTML, что повышает надёжность и безопасность приложений.",
+          "audience": "Frontend‑разработчики, работающие с DOMPurify",
+          "nextStep": "Обновите пакет до версии 3.5.3 и проверьте, что ваши тесты проходят.",
           "url": "https://github.com/cure53/DOMPurify/releases/tag/3.5.3",
           "tags": [
-            "dompurify",
-            "обновление"
+            "DOMPurify",
+            "обновление",
+            "патч"
           ],
           "changeType": "minor",
           "technologies": [
@@ -42,13 +43,14 @@
               "fixedVersion": null
             }
           ],
-          "risk": "low",
-          "effort": "minutes",
+          "risk": "unknown",
+          "effort": "hours",
           "actionItems": [
-            "Проверить список изменений в первоисточнике.",
-            "Протестировать обновление в отдельной ветке."
+            "Проверьте, что версия 3.5.3 установлена в проекте",
+            "Запустите тесты, связанные с очисткой HTML",
+            "Проверьте, что нет конфликтов с кастомными элементами"
           ],
-          "detailsConfidence": "inferred"
+          "detailsConfidence": "source"
         }
       ],
       "readLater": [
@@ -87,32 +89,6 @@
           "audience": "Команды, использующие инструменты из экосистемы Node.js Releases.",
           "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
           "url": "https://github.com/nodejs/node/releases/tag/v24.24.0",
-          "tags": [
-            "node.js",
-            "обновление"
-          ],
-          "changeType": "minor",
-          "technologies": [
-            "platform"
-          ],
-          "packages": [],
-          "risk": "low",
-          "effort": "minutes",
-          "actionItems": [
-            "Проверить список изменений в первоисточнике.",
-            "Протестировать обновление в отдельной ветке."
-          ],
-          "detailsConfidence": "inferred"
-        },
-        {
-          "priority": "P3",
-          "title": "Node.js Releases: выпуск 22.24.0",
-          "source": "Node.js Releases",
-          "publishedAt": "2026-12-09T08:56:33Z",
-          "whyImportant": "Источник опубликовал обновление, которое может затронуть рабочую сборку или инструменты команды.",
-          "audience": "Команды, использующие инструменты из экосистемы Node.js Releases.",
-          "nextStep": "Просмотреть changelog и проверить обновление в отдельной ветке перед внедрением.",
-          "url": "https://github.com/nodejs/node/releases/tag/v22.24.0",
           "tags": [
             "node.js",
             "обновление"
